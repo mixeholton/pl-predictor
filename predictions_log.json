@@ -335,7 +335,59 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "3-0",
+   "outcome": 0,
+   "correct": true,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.082,
+   "provisional": true,
+   "strong": [
+    {
+     "key": "result",
+     "market": "Result",
+     "pick": "Leeds win",
+     "p": 0.623,
+     "p_any": 0.623,
+     "tie": null,
+     "side": null,
+     "fair": 1.61,
+     "fair_any": 1.61,
+     "early": false,
+     "status": "won",
+     "hit": true
+    },
+    {
+     "key": "dc",
+     "market": "Double chance",
+     "pick": "Leeds or draw",
+     "p": 0.854,
+     "p_any": 0.854,
+     "tie": null,
+     "side": null,
+     "fair": 1.17,
+     "fair_any": 1.17,
+     "early": false,
+     "status": "won",
+     "hit": true
+    },
+    {
+     "key": "sot",
+     "market": "More shots on target",
+     "pick": "Leeds",
+     "p": 0.753,
+     "p_any": 0.661,
+     "tie": 0.122,
+     "side": "home",
+     "fair": 1.33,
+     "fair_any": 1.51,
+     "early": false,
+     "status": "pending",
+     "hit": null
+    }
+   ]
+  }
  },
  "118": {
   "fpl_id": 118,
@@ -392,7 +444,45 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "0-4",
+   "outcome": 2,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.344,
+   "provisional": true,
+   "strong": [
+    {
+     "key": "sot",
+     "market": "More shots on target",
+     "pick": "Man United",
+     "p": 0.789,
+     "p_any": 0.705,
+     "tie": 0.107,
+     "side": "home",
+     "fair": 1.27,
+     "fair_any": 1.42,
+     "early": false,
+     "status": "pending",
+     "hit": null
+    },
+    {
+     "key": "corners",
+     "market": "More corners",
+     "pick": "Man United",
+     "p": 0.754,
+     "p_any": 0.682,
+     "tie": 0.096,
+     "side": "home",
+     "fair": 1.33,
+     "fair_any": 1.47,
+     "early": false,
+     "status": "pending",
+     "hit": null
+    }
+   ]
+  }
  },
  "116": {
   "fpl_id": 116,
@@ -424,7 +514,16 @@
    "p": 0.726
   },
   "strong": [],
-  "result": null
+  "result": {
+   "score": "2-2",
+   "outcome": 1,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.155,
+   "provisional": true,
+   "strong": []
+  }
  },
  "114": {
   "fpl_id": 114,
@@ -477,7 +576,7 @@
   "home": "Brighton",
   "away": "Newcastle",
   "kickoff": "2026-11-29T14:05:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
    0.567,
@@ -485,8 +584,8 @@
    0.2
   ],
   "model_probs": [
-   0.523,
-   0.242,
+   0.522,
+   0.243,
    0.235
   ],
   "blend": true,
@@ -534,17 +633,17 @@
   "home": "Crystal Palace",
   "away": "Hull",
   "kickoff": "2026-11-29T14:05:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
-   0.455,
+   0.454,
    0.287,
    0.259
   ],
   "model_probs": [
-   0.406,
-   0.292,
-   0.302
+   0.405,
+   0.293,
+   0.303
   ],
   "blend": true,
   "pick_score": "1-0",
@@ -579,28 +678,28 @@
   "home": "Fulham",
   "away": "Bournemouth",
   "kickoff": "2026-11-29T14:05:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
-   0.339,
-   0.28,
-   0.381
+   0.329,
+   0.285,
+   0.386
   ],
   "model_probs": [
-   0.336,
-   0.28,
-   0.384
+   0.314,
+   0.284,
+   0.402
   ],
   "blend": true,
   "pick_score": "0-1",
   "top3": [
    "1-1",
    "0-1",
-   "1-0"
+   "0-0"
   ],
   "safe": {
    "label": "Bournemouth win or draw",
-   "p": 0.661
+   "p": 0.671
   },
   "strong": [],
   "result": null
@@ -611,15 +710,15 @@
   "home": "Sunderland",
   "away": "Tottenham",
   "kickoff": "2026-11-29T14:05:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
    0.291,
-   0.303,
+   0.304,
    0.406
   ],
   "model_probs": [
-   0.355,
+   0.354,
    0.306,
    0.34
   ],
@@ -656,17 +755,17 @@
   "home": "Arsenal",
   "away": "Man City",
   "kickoff": "2026-11-29T16:30:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
    0.452,
-   0.281,
-   0.266
+   0.282,
+   0.267
   ],
   "model_probs": [
-   0.431,
+   0.43,
    0.284,
-   0.285
+   0.286
   ],
   "blend": true,
   "pick_score": "1-0",
@@ -677,7 +776,7 @@
   ],
   "safe": {
    "label": "Arsenal win or draw",
-   "p": 0.734
+   "p": 0.733
   },
   "strong": [
    {
@@ -701,36 +800,36 @@
   "home": "Coventry",
   "away": "Ipswich",
   "kickoff": "2026-12-01T20:00:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
-   0.436,
-   0.26,
-   0.303
+   0.4,
+   0.261,
+   0.339
   ],
   "model_probs": [
-   0.436,
-   0.26,
-   0.303
+   0.4,
+   0.261,
+   0.339
   ],
   "blend": false,
   "pick_score": "2-1",
   "top3": [
    "1-1",
    "2-1",
-   "1-0"
+   "1-2"
   ],
   "safe": {
    "label": "Coventry win or draw",
-   "p": 0.697
+   "p": 0.661
   },
   "strong": [
    {
     "key": "corners",
     "market": "More corners",
     "pick": "Coventry",
-    "p": 0.692,
-    "p_any": 0.606,
+    "p": 0.691,
+    "p_any": 0.605,
     "tie": 0.124,
     "side": "home",
     "fair": 1.45,
@@ -746,17 +845,17 @@
   "home": "Chelsea",
   "away": "Crystal Palace",
   "kickoff": "2026-12-02T19:30:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
-   0.504,
+   0.503,
    0.243,
-   0.253
+   0.254
   ],
   "model_probs": [
-   0.504,
+   0.503,
    0.243,
-   0.253
+   0.254
   ],
   "blend": false,
   "pick_score": "2-1",
@@ -767,7 +866,7 @@
   ],
   "safe": {
    "label": "Chelsea win or draw",
-   "p": 0.747
+   "p": 0.746
   },
   "strong": [
    {
@@ -803,17 +902,17 @@
   "home": "Hull",
   "away": "Nott'm Forest",
   "kickoff": "2026-12-02T19:30:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
-   0.273,
+   0.271,
    0.285,
-   0.442
+   0.444
   ],
   "model_probs": [
-   0.273,
+   0.271,
    0.285,
-   0.442
+   0.444
   ],
   "blend": false,
   "pick_score": "0-1",
@@ -824,7 +923,7 @@
   ],
   "safe": {
    "label": "Nott'm Forest win or draw",
-   "p": 0.727
+   "p": 0.729
   },
   "strong": [
    {
@@ -848,15 +947,15 @@
   "home": "Liverpool",
   "away": "Sunderland",
   "kickoff": "2026-12-02T19:30:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
-   0.603,
+   0.605,
    0.234,
    0.162
   ],
   "model_probs": [
-   0.603,
+   0.605,
    0.234,
    0.162
   ],
@@ -873,20 +972,20 @@
     "key": "result",
     "market": "Result",
     "pick": "Liverpool win",
-    "p": 0.603,
-    "p_any": 0.603,
+    "p": 0.605,
+    "p_any": 0.605,
     "tie": null,
     "side": null,
-    "fair": 1.66,
-    "fair_any": 1.66,
+    "fair": 1.65,
+    "fair_any": 1.65,
     "early": true
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Liverpool or draw",
-    "p": 0.837,
-    "p_any": 0.837,
+    "p": 0.839,
+    "p_any": 0.839,
     "tie": null,
     "side": null,
     "fair": 1.19,
@@ -897,11 +996,11 @@
     "key": "sot",
     "market": "More shots on target",
     "pick": "Liverpool",
-    "p": 0.871,
-    "p_any": 0.791,
-    "tie": 0.092,
+    "p": 0.874,
+    "p_any": 0.795,
+    "tie": 0.09,
     "side": "home",
-    "fair": 1.15,
+    "fair": 1.14,
     "fair_any": 1.26,
     "early": false
    },
@@ -926,17 +1025,17 @@
   "home": "Man City",
   "away": "Leeds",
   "kickoff": "2026-12-02T19:30:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
-   0.554,
-   0.246,
-   0.201
+   0.568,
+   0.242,
+   0.19
   ],
   "model_probs": [
-   0.554,
-   0.246,
-   0.201
+   0.568,
+   0.242,
+   0.19
   ],
   "blend": false,
   "pick_score": "1-0",
@@ -947,43 +1046,43 @@
   ],
   "safe": {
    "label": "Man City win or draw",
-   "p": 0.799
+   "p": 0.81
   },
   "strong": [
    {
     "key": "result",
     "market": "Result",
     "pick": "Man City win",
-    "p": 0.554,
-    "p_any": 0.554,
+    "p": 0.568,
+    "p_any": 0.568,
     "tie": null,
     "side": null,
-    "fair": 1.81,
-    "fair_any": 1.81,
+    "fair": 1.76,
+    "fair_any": 1.76,
     "early": true
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Man City or draw",
-    "p": 0.8,
-    "p_any": 0.8,
+    "p": 0.81,
+    "p_any": 0.81,
     "tie": null,
     "side": null,
-    "fair": 1.25,
-    "fair_any": 1.25,
+    "fair": 1.23,
+    "fair_any": 1.23,
     "early": true
    },
    {
     "key": "sot",
     "market": "More shots on target",
     "pick": "Man City",
-    "p": 0.807,
-    "p_any": 0.724,
-    "tie": 0.103,
+    "p": 0.831,
+    "p_any": 0.749,
+    "tie": 0.099,
     "side": "home",
-    "fair": 1.24,
-    "fair_any": 1.38,
+    "fair": 1.2,
+    "fair_any": 1.33,
     "early": false
    },
    {
@@ -1007,17 +1106,17 @@
   "home": "Aston Villa",
   "away": "Everton",
   "kickoff": "2026-12-02T20:15:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
-   0.497,
+   0.492,
    0.255,
-   0.249
+   0.253
   ],
   "model_probs": [
-   0.497,
+   0.492,
    0.255,
-   0.249
+   0.253
   ],
   "blend": false,
   "pick_score": "2-1",
@@ -1028,7 +1127,7 @@
   ],
   "safe": {
    "label": "Aston Villa win or draw",
-   "p": 0.751
+   "p": 0.747
   },
   "strong": [
    {
@@ -1052,17 +1151,17 @@
   "home": "Bournemouth",
   "away": "Brighton",
   "kickoff": "2026-12-02T20:15:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
-   0.445,
+   0.444,
    0.26,
-   0.295
+   0.296
   ],
   "model_probs": [
-   0.445,
+   0.444,
    0.26,
-   0.295
+   0.296
   ],
   "blend": false,
   "pick_score": "2-1",
@@ -1073,7 +1172,7 @@
   ],
   "safe": {
    "label": "Bournemouth win or draw",
-   "p": 0.705
+   "p": 0.704
   },
   "strong": [
    {
@@ -1097,17 +1196,17 @@
   "home": "Brentford",
   "away": "Arsenal",
   "kickoff": "2026-12-02T20:15:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
-   0.274,
-   0.292,
-   0.434
+   0.297,
+   0.294,
+   0.408
   ],
   "model_probs": [
-   0.274,
-   0.292,
-   0.434
+   0.297,
+   0.294,
+   0.408
   ],
   "blend": false,
   "pick_score": "0-1",
@@ -1118,7 +1217,7 @@
   ],
   "safe": {
    "label": "Arsenal win or draw",
-   "p": 0.726
+   "p": 0.703
   },
   "strong": [
    {
@@ -1154,17 +1253,17 @@
   "home": "Newcastle",
   "away": "Man United",
   "kickoff": "2026-12-02T20:15:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
-   0.416,
-   0.245,
-   0.339
+   0.473,
+   0.236,
+   0.291
   ],
   "model_probs": [
-   0.416,
-   0.245,
-   0.339
+   0.473,
+   0.236,
+   0.291
   ],
   "blend": false,
   "pick_score": "2-1",
@@ -1175,7 +1274,7 @@
   ],
   "safe": {
    "label": "Newcastle win or draw",
-   "p": 0.661
+   "p": 0.709
   },
   "strong": [],
   "result": null
@@ -1186,17 +1285,17 @@
   "home": "Tottenham",
   "away": "Fulham",
   "kickoff": "2026-12-03T20:00:00Z",
-  "made_at": "2026-11-28T16:26:33.296813Z",
+  "made_at": "2026-11-29T13:05:34.970406Z",
   "model": "dc-2",
   "probs": [
-   0.388,
-   0.295,
-   0.316
+   0.401,
+   0.299,
+   0.3
   ],
   "model_probs": [
-   0.388,
-   0.295,
-   0.316
+   0.401,
+   0.299,
+   0.3
   ],
   "blend": false,
   "pick_score": "1-0",
@@ -1207,7 +1306,7 @@
   ],
   "safe": {
    "label": "Tottenham win or draw",
-   "p": 0.684
+   "p": 0.7
   },
   "strong": [
    {
