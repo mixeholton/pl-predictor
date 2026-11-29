@@ -308,9 +308,39 @@ table.pc tr.st-good td:first-child, table.pc tr.st-meh td:first-child, table.pc 
   .pick-row .pr-right { grid-column: 2; text-align: left; justify-items: start; grid-auto-flow: column; align-items: center; gap: 8px; margin-top: 4px; }
 }
 @media (prefers-reduced-motion: reduce) { .chev { transition: none; } }
+
+/* league bar */
+nav.leagues { display: flex; gap: 6px; overflow-x: auto; padding: 14px 0 2px; scrollbar-width: none; }
+nav.leagues::-webkit-scrollbar { display: none; }
+.lg-btn { display: inline-flex; align-items: center; gap: 7px; flex: 0 0 auto; padding: 7px 13px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.lg-btn::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--lc); }
+.lg-btn[aria-pressed="true"] { background: var(--lc); border-color: var(--lc); color: #fff; }
+.lg-btn[aria-pressed="true"]::before { background: #fff; }
+.lg-btn:focus-visible { outline: 2px solid var(--lc); outline-offset: 2px; }
+
+/* one colour scheme per league (light, then dark) */
+:root[data-league="laliga"] { --accent: #c2410c; --home: #c2410c; --bg: #f7eee6; --sunk: #fbf5f0; --chip: #f0e0d3; --line: #e6d4c5; }
+:root[data-league="bundesliga"] { --accent: #c8102e; --home: #c8102e; --bg: #f8ebed; --sunk: #fcf4f5; --chip: #f1d9dd; --line: #e8d1d5; }
+:root[data-league="seriea"] { --accent: #1d4ed8; --home: #1d4ed8; --bg: #eaf0fb; --sunk: #f5f7fc; --chip: #dbe4f6; --line: #d1dbef; }
+:root[data-league="ligue1"] { --accent: #6d28d9; --home: #6d28d9; --bg: #f1ecfa; --sunk: #f8f5fc; --chip: #e4daf6; --line: #dcd1ef; }
+:root[data-league="superliga"] { --accent: #a16207; --home: #a16207; --bg: #f8f2e2; --sunk: #fcf9f0; --chip: #efe3c4; --line: #e6d9b8; }
+@media (prefers-color-scheme: dark) {
+  :root[data-league="laliga"]:not([data-theme="light"]) { --accent: #fb8b4b; --home: #f9773a; --bg: #170f0a; --surface: #21160f; --sunk: #1b120c; --chip: #2e2016; --line: #3c2a1d; }
+  :root[data-league="bundesliga"]:not([data-theme="light"]) { --accent: #ff6b7d; --home: #f2546a; --bg: #170a0c; --surface: #221114; --sunk: #1c0d10; --chip: #301a1e; --line: #3e2328; }
+  :root[data-league="seriea"]:not([data-theme="light"]) { --accent: #7aa2ff; --home: #5b8bf5; --bg: #0a0e17; --surface: #121a28; --sunk: #0e1420; --chip: #1b2638; --line: #26334a; }
+  :root[data-league="ligue1"]:not([data-theme="light"]) { --accent: #b38cff; --home: #9d6cf5; --bg: #100b17; --surface: #1a1326; --sunk: #150f1f; --chip: #251b36; --line: #332547; }
+  :root[data-league="superliga"]:not([data-theme="light"]) { --accent: #e0b44a; --home: #d1a336; --bg: #14100a; --surface: #201a10; --sunk: #1a150c; --chip: #2d2516; --line: #3b311d; }
+}
+:root[data-theme="dark"][data-league="laliga"] { --accent: #fb8b4b; --home: #f9773a; --bg: #170f0a; --surface: #21160f; --sunk: #1b120c; --chip: #2e2016; --line: #3c2a1d; }
+:root[data-theme="dark"][data-league="bundesliga"] { --accent: #ff6b7d; --home: #f2546a; --bg: #170a0c; --surface: #221114; --sunk: #1c0d10; --chip: #301a1e; --line: #3e2328; }
+:root[data-theme="dark"][data-league="seriea"] { --accent: #7aa2ff; --home: #5b8bf5; --bg: #0a0e17; --surface: #121a28; --sunk: #0e1420; --chip: #1b2638; --line: #26334a; }
+:root[data-theme="dark"][data-league="ligue1"] { --accent: #b38cff; --home: #9d6cf5; --bg: #100b17; --surface: #1a1326; --sunk: #150f1f; --chip: #251b36; --line: #332547; }
+:root[data-theme="dark"][data-league="superliga"] { --accent: #e0b44a; --home: #d1a336; --bg: #14100a; --surface: #201a10; --sunk: #1a150c; --chip: #2d2516; --line: #3b311d; }
 </style>
 
 <div class="wrap">
+  <nav class="leagues" id="leagues" aria-label="Leagues"></nav>
   <header class="top">
     <div class="eyebrow" id="eyebrow">Premier League 2026-27</div>
     <h1>Premier League <span>Predictor</span></h1>
@@ -655,6 +685,7 @@ function formBlock(name, F, venue) {
 }
 
 function newsBlock(name, av) {
+  if (D.league && !D.league.has_news) return `<div><b>${esc(name)}</b><p class="small" style="margin:4px 0 0">No team news for ${esc(leagueName())}: the free injury data only covers the Premier League. Check the club's own news before you bet.</p></div>`;
   const ps = av.players;
   const rows = ps.length ? ps.map(p => {
     const cls = p.impact >= 0.08 ? "big" : p.impact >= 0.03 ? "mid" : "low";
@@ -678,6 +709,7 @@ function h2hBlock(f) {
 }
 
 function playedStrip() {
+  if (D.league) return "";
   const cur = D.current_gw;
   const rows = D.track.backtest.filter(r => r.gw === cur);
   if (!rows.length) return "";
@@ -787,6 +819,7 @@ const STAKE_MIN = 20, STAKE_MAX = 100, MARGIN = 1.05, COOL_HOURS = 72;
 const minOdds = fair => (Math.ceil(fair * MARGIN * 100 - 1e-9) / 100).toFixed(2);   // lowest odds worth taking, rounded up
 const DEF_LIMITS = { weekly_budget: 200, monthly_loss_limit: 300 };
 const ODDSET_PL = "https://danskespil.dk/oddset/sports/competition/14853/fodbold/england/england-premier-league/matches";
+const oddsetHome = () => (D && D.data_as_of && D.data_as_of.oddset_url) || "https://danskespil.dk/oddset/sport/12/fodbold/matches";
 const MARKET_DK = { result: "Kampvinder", dc: "Dobbeltchance", sot: "Skud på mål", corners: "Hjørnespark" };
 // Oddset spells some clubs out in full ("Manchester United"); the search works on the first word too
 const ODDSET_NAMES = { "Man United": "Manchester United", "Man City": "Manchester City", "Nott'm Forest": "Nottingham Forest" };
@@ -815,7 +848,7 @@ function routeHtml(f, s, stake) {
   const search = oddsetName(f, "home"), url = f.oddset && f.oddset.url;
   return `<ol class="route">
     ${url ? `<li><a href="${esc(url)}" target="_blank" rel="noopener"><b>Open ${esc(oddsetName(f, "home"))} – ${esc(oddsetName(f, "away"))} on Oddset</b></a> (or search <code>${esc(search)}</code><button type="button" class="copy-btn" data-copy="${esc(search)}">Copy</button> in the app)</li>`
-      : `<li><a href="${ODDSET_PL}" target="_blank" rel="noopener"><b>Open Oddset</b></a>, or the Oddset app, and search <code>${esc(search)}</code><button type="button" class="copy-btn" data-copy="${esc(search)}">Copy</button></li>
+      : `<li><a href="${oddsetHome()}" target="_blank" rel="noopener"><b>Open Oddset</b></a>, or the Oddset app, and search <code>${esc(search)}</code><button type="button" class="copy-btn" data-copy="${esc(search)}">Copy</button></li>
     <li>Tap <b>${esc(oddsetName(f, "home"))} – ${esc(oddsetName(f, "away"))}</b></li>`}
     <li>${esc(MARKET_PATH[s.key] || s.market)} → tap <b>${esc(oddsetSelection(f, s))}</b>${s.key === "corners" ? " (a tie, Uafgjort, loses this bet)" : ""}</li>
     <li>Check the odds are at least <b class="oc-min2">${minOdds(s.fair)}</b>, type <b class="oc-stk">${stake} kr</b> and press bet</li>
@@ -925,6 +958,8 @@ const onBreak = e => !!(e.break_until && Date.parse(e.break_until) > Date.now())
 const betBreak = () => BET_STATE === "ready" && onBreak(effLimits());
 
 function liveFor(b) {
+  const r = RESULTS && RESULTS[String(b.fixture_id)];
+  if (r) return r;
   return (D.track.live || []).find(e => (e.fpl_id != null ? e.fpl_id === b.fixture_id : (e.home === b.home && e.away === b.away)));
 }
 function betStatus(b) {
@@ -1005,7 +1040,7 @@ function betSlip() {
   </div>`;
 }
 function slipCard({ id, f, s }, stake) {
-  const url = (f.oddset && f.oddset.url) || ODDSET_PL;
+  const url = (f.oddset && f.oddset.url) || oddsetHome();
   const pr = oddsetPrice(f, s);
   const rule = store.get("tie", {})[id] || defaultRule(s);
   return `<div class="slip" id="slip-${id}" data-id="${id}">
@@ -1373,7 +1408,7 @@ function renderFixtures() {
   D.fixtures.forEach(f => (byGw[f.gw] ||= []).push(f));
   Object.keys(byGw).sort((a, b) => a - b).forEach((gw, idx) => {
     const fs = byGw[gw];
-    h += `<div class="gw-head"><h2>Gameweek ${gw}${+gw === D.current_gw ? " · still to play" : ""}</h2><span class="sub">${fs.length} matches · tap a match for the evidence</span></div>`;
+    h += `<div class="gw-head"><h2>${D.league ? `Round ${gw}` : `Gameweek ${gw}${+gw === D.current_gw ? " · still to play" : ""}`}</h2><span class="sub">${fs.length} matches · tap a match for the evidence</span></div>`;
     let lastDay = "";
     fs.forEach(f => {
       const dk = dayKey(f.kickoff);
@@ -1382,6 +1417,7 @@ function renderFixtures() {
     });
     if (idx === 0) h += playedStrip();
   });
+  if (!D.fixtures.length) h += `<div class="card"><p style="margin:0"><b>No upcoming ${esc(leagueName())} matches in the data yet.</b></p><p class="small" style="margin-bottom:0">The free fixtures file from football-data.co.uk only lists the next few days, and it's updated on Tuesdays and Fridays. The next round appears here after that. The table, form and track record are already up to date.</p></div>`;
   el.innerHTML = h;
   ocWire();
   el.querySelectorAll("details.fx").forEach(d => d.addEventListener("toggle", () => {
@@ -1554,6 +1590,7 @@ function renderTable() {
 function renderMethod() {
   const M = D.model, A = D.data_as_of;
   $("#v-method").innerHTML = `<div class="prose">
+  ${D.league ? `<div class="card" style="margin-top:12px"><p style="margin:0"><b>${esc(leagueName())}</b> uses the same model as the Premier League, fed only by football-data.co.uk${D.league.has_stats ? " (results, xG, shots, corners, cards and odds)" : " (results and bookmaker closing odds: no xG, shots, corners or cards, so only result and goal predictions)"}. There's no team news, goalscorers, player ratings or line-up check here: that data only exists for the Premier League. The strongest-pick cut-offs were set on the Premier League; the Track record tab shows how they did in ${esc(leagueName())} this season.${D.league.key === "superliga" ? " The backtest blends with closing odds, the only odds in the Superliga file, so it flatters the blend a little." : ""}</p></div>` : ""}
   <h2>How a prediction is made</h2>
   <ol>
     <li><b>Team ratings.</b> Every team gets an attack rating (how many goals it tends to score) and a defence rating (how many it lets in), fitted to ${M.matches_used} Premier League games from the last two seasons. Recent games count more: a game from ${Math.round(M.half_life / 30)} months ago counts half as much as one from today. This season's games use a blend of ${Math.round(M.xg_weight * 100)}% xG and ${Math.round((1 - M.xg_weight) * 100)}% real goals, because xG is a steadier read of how well a team played.</li>
@@ -1567,10 +1604,10 @@ function renderMethod() {
   <ul>
     <li><b>Goal lines, both teams to score, clean sheets, margins, first goal</b> all come from the same scoreline chances as the result, so they always agree with each other.</li>
     <li><b>Half-time.</b> About ${Math.round(M.ht_share * 100)}% of goals come before the break. Each half is modelled with its share of the expected goals, which gives half-time and half-time/full-time chances.</li>
-    <li><b>Corners</b> get their own team ratings (corners won and corners conceded), fitted like goals with recent games counting more. Premier League games currently average ${M.corners_avg.toFixed(1)} corners. Counts are spread a bit wider than a plain Poisson to match how much corners vary.</li>
-    <li><b>Shots on target</b> get team ratings the same way as corners (on target for, on target against), scaled down when attackers are missing. Average: ${M.sot_avg.toFixed(1)} a game.</li>
+    <li><b>Corners</b> get their own team ratings (corners won and corners conceded), fitted like goals with recent games counting more. ${esc(leagueName())} games currently average ${fx1(M.corners_avg)} corners. Counts are spread a bit wider than a plain Poisson to match how much corners vary.</li>
+    <li><b>Shots on target</b> get team ratings the same way as corners (on target for, on target against), scaled down when attackers are missing. Average: ${fx1(M.sot_avg)} a game.</li>
     <li><b>Goalscorers.</b> Each player has a scoring rate per 90 minutes, mostly from his xG (85%) plus a little from real goals, pulled towards a typical rate for his position until he has played about five full games. His expected minutes come from his team's last four games and the season, times his chance of playing. The team's expected goals are shared out by rate × minutes, with about 3% left for own goals. Anytime = 1 − e<sup>−x</sup> for a player expected to score x goals; first scorer = his share of all expected goals × the chance there is a goal.</li>
-    <li><b>Cards</b> (yellow and red each count 1) get team ratings too, plus a referee adjustment. ${M.referees_rated} referees are rated from their games in the data, shrunk towards average until they have enough games. Referees are usually only announced a few days before a match. Average: ${M.cards_avg.toFixed(1)} cards a game.</li>
+    <li><b>Cards</b> (yellow and red each count 1) get team ratings too, plus a referee adjustment. ${M.referees_rated} referees are rated from their games in the data, shrunk towards average until they have enough games. Referees are usually only announced a few days before a match. Average: ${fx1(M.cards_avg)} cards a game.</li>
   </ul>
   <h2>Player ratings and line-ups</h2>
   <p>Every outfield player gets our own attack rating (45–99): how his xG + 0.7 × xA per 90 minutes ranks among players in his position, pulled towards what his FPL starting price suggests until he has played about five full games. This is built from the official Fantasy Premier League per-match stats. FIFA / EA Sports FC Ultimate Team ratings aren't used: they belong to EA and aren't licensed for reuse. A team's line-up strength is its players' attack values (per 90) weighted by expected minutes, compared with its usual line-up this season. The team ratings already reflect the usual line-up, so only the difference moves the prediction.</p>
@@ -1610,11 +1647,14 @@ function renderMethod() {
 
 /* ------------------------------------------------------------------ shell */
 function header() {
-  const A = D.data_as_of;
-  $("#eyebrow").textContent = `Premier League 2026-27 · Gameweeks ${D.gameweeks.join(" & ")}`;
+  const A = D.data_as_of, lg = leagueName();
+  document.title = `${lg} Predictor`;
+  $("header.top h1").innerHTML = `${esc(lg)} <span>Predictor</span>`;
+  $("header.top .note").textContent = `Probabilities come from a goals model fed with results, ${D.league && !D.league.has_xg ? "" : "xG, "}recent form${D.league ? "" : " and team news"}, blended with bookmaker odds once those are out. ${D.league ? "Team news, goalscorers and the line-up check exist only for the Premier League (that data is Premier League only). " : ""}Football is noisy: a 60% favourite still fails to win 4 times in 10. This is for fun and discussion, not betting advice.`;
+  $("#eyebrow").textContent = D.gameweeks && D.gameweeks.length ? `${lg} 2026-27 · ${D.league ? "Rounds" : "Gameweeks"} ${D.gameweeks.join(" & ")}` : `${lg} 2026-27`;
   $("#asof").innerHTML = `<span>Built <b>${when(D.generated_at)}</b></span>
     <span>Results &amp; xG to <b>${A.results_csv_last_match ? dtf(A.results_csv_last_match, { day: "numeric", month: "short" }) : "–"}</b>${A.fpl_results_added.length ? ` + ${A.fpl_results_added.length} newer scores` : ""}</span>
-    <span>Team news as of <b>${when(A.fpl_fetched)}</b></span>
+    ${A.fpl_fetched ? `<span>Team news as of <b>${when(A.fpl_fetched)}</b></span>` : ""}
     ${A.odds_updated ? `<span>Odds taken <b>${when(A.odds_updated)}</b></span>` : ""}`;
 }
 
@@ -1626,9 +1666,56 @@ function route() {
   document.querySelectorAll("nav.tabs a").forEach(a => { if (a.dataset.view === cur) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
 }
 
+const LEAGUES = [
+  { key: "pl", name: "Premier League", file: "data.json", color: "#0b6e4f" },
+  { key: "laliga", name: "La Liga", file: "data_laliga.json", color: "#c2410c" },
+  { key: "bundesliga", name: "Bundesliga", file: "data_bundesliga.json", color: "#c8102e" },
+  { key: "seriea", name: "Serie A", file: "data_seriea.json", color: "#1d4ed8" },
+  { key: "ligue1", name: "Ligue 1", file: "data_ligue1.json", color: "#6d28d9" },
+  { key: "superliga", name: "Superliga", file: "data_superliga.json", color: "#a16207" },
+];
+let LEAGUE = "pl", RESULTS = null;
+const LCACHE = {};
+const fx1 = x => (x == null ? "–" : Number(x).toFixed(1));
+const leagueName = () => (D && D.league ? D.league.name : "Premier League");
+async function leagueData(key) {
+  if (LCACHE[key]) return LCACHE[key];
+  if (key === "pl" && EMBED) return (LCACHE.pl = EMBED);
+  const L = LEAGUES.find(l => l.key === key);
+  const r = await fetch(L.file, { cache: "no-cache" });
+  if (!r.ok) throw new Error(r.status);
+  return (LCACHE[key] = await r.json());
+}
+function renderLeagueBar() {
+  const nav = $("#leagues"); if (!nav) return;
+  nav.innerHTML = LEAGUES.map(l => `<button type="button" class="lg-btn" style="--lc:${l.color}" data-league="${l.key}" aria-pressed="${l.key === LEAGUE}">${esc(l.name)}</button>`).join("");
+}
+function renderAll() {
+  header(); renderFixtures(); renderPicks(); renderRecord(); renderBets(); renderTable(); renderMethod(); route();
+}
+async function switchLeague(key) {
+  if (key === LEAGUE) return;
+  const btn = $(`#leagues [data-league="${key}"]`); if (btn) btn.style.opacity = ".6";
+  try { D = await leagueData(key); }
+  catch (e) {
+    if (btn) btn.style.opacity = "";
+    alert(location.protocol === "file:" ? "Other leagues load on the website (https://mixeholton.github.io/pl-predictor/), not in a copy opened from a folder." : "Couldn't load that league. Try again in a moment.");
+    return;
+  }
+  LEAGUE = key; store.set("league", key);
+  document.documentElement.dataset.league = key;
+  const u = new URL(location.href); u.searchParams.set("league", key); history.replaceState(null, "", u);
+  renderLeagueBar(); renderAll();
+  window.scrollTo({ top: 0 });
+}
 async function start() {
+  try { const r = await fetch("results.json", { cache: "no-cache" }); if (r.ok) RESULTS = await r.json(); } catch (e) { /* bets then use this league's own results */ }
+  let want = new URLSearchParams(location.search).get("league") || store.get("league", "pl");
+  if (!LEAGUES.some(l => l.key === want)) want = "pl";
+  try { D = await leagueData(want); LEAGUE = want; }
+  catch (e) { if (want !== "pl") { try { D = await leagueData("pl"); LEAGUE = "pl"; } catch (e2) { D = null; } } }
   try {
-    D = EMBED || await (await fetch("data.json")).json();
+    if (!D) throw new Error("no data");
   } catch (e) {
     // Opened as a file (file://): browsers won't let the page read data.json next to it, so let the viewer pick it
     $("#v-fixtures").innerHTML = `<div class="card"><p style="margin-top:0"><b>The prediction data didn't load.</b> Opened straight from a folder, the browser won't let this page read <code>data.json</code> by itself.</p>
@@ -1717,7 +1804,10 @@ function wireLogin(el) {
   if (b) b.addEventListener("click", () => go(true));
 }
 function begin() {
-  header(); renderFixtures(); renderPicks(); renderRecord(); renderBets(); renderTable(); renderMethod(); route();
+  document.documentElement.dataset.league = LEAGUE;
+  renderLeagueBar();
+  $("#leagues").addEventListener("click", e => { const b = e.target.closest("[data-league]"); if (b) switchLeague(b.dataset.league); });
+  renderAll();
   window.addEventListener("hashchange", route);
   sbInit().catch(() => {}).then(initBets);
 }

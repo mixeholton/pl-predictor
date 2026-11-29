@@ -113,8 +113,7 @@ def strong_soon(data, days=4):
 
 
 def cmd_done():
-    with open(DATA, encoding="utf-8") as fh:
-        n = len(strong_soon(json.load(fh)))
+    n = sum(len(strong_soon(d)) for _, d in all_leagues())
     update("job", {"status": "done", "done_at": now_iso(),
                    "summary": f"Predictions refreshed and page republished. {n} strong picks in the next 4 days."})
     notify.send(f"Predictions refreshed: {n} strong picks in the next 4 days. Open the page to see them.")
@@ -140,12 +139,33 @@ def effective_limits(docs):
     return e
 
 
+def all_leagues():
+    """(league name, data) for the Premier League and every other league file in out/."""
+    out = []
+    with open(DATA, encoding="utf-8") as fh:
+        out.append(("Premier League", json.load(fh)))
+    for name in sorted(os.listdir(os.path.dirname(DATA))):
+        if name.startswith("data_") and name.endswith(".json"):
+            with open(os.path.join(os.path.dirname(DATA), name), encoding="utf-8") as fh:
+                d = json.load(fh)
+            out.append((d.get("league", {}).get("name", name), d))
+    return out
+
+
+def all_results(leagues):
+    path = os.path.join(os.path.dirname(DATA), "results.json")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            return [{"fpl_id": k, **v} for k, v in json.load(fh).items()]
+    return [e for _, d in leagues for e in (d["track"].get("live") or [])]
+
+
 def bet_status(b, live):
     if b.get("status") != "placed":
         return "skipped"
     if b.get("manual_result"):
         return b["manual_result"]
-    e = next((x for x in live if x.get("fpl_id") == b.get("fixture_id")), None)
+    e = next((x for x in live if str(x.get("fpl_id")) == str(b.get("fixture_id"))), None)
     res = e and e.get("result")
     key = b.get("key")
     if key in ("result", "dc", "score"):
@@ -191,16 +211,16 @@ def room_left(docs, live):
 
 
 def cmd_matchday():
-    with open(DATA, encoding="utf-8") as fh:
-        data = json.load(fh)
+    leagues = all_leagues()
     today = datetime.now(LOCAL).date()
     now = datetime.now(timezone.utc)
-    todays = [f for f in data["fixtures"] if parse(f["kickoff"]).astimezone(LOCAL).date() == today and parse(f["kickoff"]) > now]
+    todays = [(lg, f) for lg, d in leagues for f in d["fixtures"]
+              if parse(f["kickoff"]).astimezone(LOCAL).date() == today and parse(f["kickoff"]) > now]
     if not todays:
-        print("No Premier League match today.")
+        print("No match today in any league.")
         return
     docs = feed()
-    week_left, loss_left, e = room_left(docs, data["track"].get("live") or [])
+    week_left, loss_left, e = room_left(docs, all_results(leagues))
     if e.get("break_until") and parse(e["break_until"]) > now:
         print("On a break: no notification.")
         return
@@ -208,7 +228,8 @@ def cmd_matchday():
         print("A limit is reached: no notification.")
         return
     picks = []
-    for f in todays:
+    many = len({lg for lg, _ in todays}) > 1
+    for lg, f in todays:
         for s in f.get("strong") or []:
             if s["key"] == "sot" or f"limits/bets/{f['fpl_id']}_{s['key']}" in docs:
                 continue
@@ -216,7 +237,7 @@ def cmd_matchday():
             need = math.ceil(fair * MARGIN * 100 - 1e-9) / 100
             label = f"{s['pick']} more corners" if s["key"] == "corners" else s["pick"]
             when = parse(f["kickoff"]).astimezone(LOCAL).strftime("%H:%M")
-            picks.append(f"{label} {when}, worth it at {need:.2f}+")
+            picks.append(f"{label} {when}{f' ({lg})' if many and lg != 'Premier League' else ''}, worth it at {need:.2f}+")
     if not picks:
         print("No strong picks left to notify today.")
         return

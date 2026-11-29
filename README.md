@@ -37,6 +37,7 @@ the walk-forward test used to pick the model settings.
 | `squad.py` | Player attack ratings, form and line-up strength |
 | `tune_squad.py` | Walk-forward test of squad strength and line-ups |
 | `local_copies.json` | Folders that get a fresh copy of the page after every build (e.g. a Desktop folder) |
+| `leagues.py` | La Liga, Bundesliga, Serie A, Ligue 1 and Superliga predictions |
 | `jobs.py` | Cloud job helper: page buttons and match-day notifications |
 | `.github/workflows/predictor.yml` | The GitHub Actions schedule |
 | `notify.py` | Phone notifications through ntfy (`python notify.py --test`); topic in `notify_config.json` (keep private) |
@@ -141,3 +142,15 @@ GitHub secrets the workflow needs: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `FEED_TO
 `site_config.json` holds the public page URL and Supabase anon key (safe to publish).
 Oddset prices still come only from what you type, or from asking Claude to check by hand:
 nothing reads Oddset automatically (Danske Spil's terms forbid robots).
+
+## Other leagues
+
+`leagues.py` builds La Liga, Bundesliga, Serie A, Ligue 1 and the Danish Superliga with the same
+model, markets, strong picks and track record, from football-data.co.uk only (results, xG, shots,
+corners, cards and odds; the Superliga file has results and closing odds only, so it gets result and
+goal predictions only). There is no team news, goalscorers or line-up check for them: that data comes
+from Fantasy Premier League. Output: `out/data_<league>.json`, `predictions_log_<league>.json`, and
+`out/results.json` (graded predictions of every league, used by the bet log and the match-day
+notification). The page has a league bar at the top with one colour scheme per league; upcoming
+matches come from football-data's fixtures file, which covers the next few days and is updated on
+Tuesdays and Fridays.

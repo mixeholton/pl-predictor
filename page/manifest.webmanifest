@@ -1,6 +1,6 @@
 {
- "name": "Premier League Predictor",
- "short_name": "PL Predictor",
+ "name": "Football Predictor",
+ "short_name": "Predictor",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",

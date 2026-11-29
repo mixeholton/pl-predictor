@@ -1,0 +1,98 @@
+{
+ "seriea-20261129-como-juventus": {
+  "fpl_id": "seriea-20261129-como-juventus",
+  "gw": 13,
+  "home": "Como",
+  "away": "Juventus",
+  "kickoff": "2026-11-29T19:45:00Z",
+  "made_at": "2026-11-29T19:42:13.419315Z",
+  "model": "dc-2",
+  "probs": [
+   0.448,
+   0.267,
+   0.285
+  ],
+  "model_probs": [
+   0.398,
+   0.271,
+   0.33
+  ],
+  "blend": true,
+  "pick_score": "1-0",
+  "top3": [
+   "1-0",
+   "1-1",
+   "0-1"
+  ],
+  "safe": {
+   "label": "Como win or draw",
+   "p": 0.715
+  },
+  "strong": [],
+  "result": null
+ },
+ "seriea-20261130-lecce-atalanta": {
+  "fpl_id": "seriea-20261130-lecce-atalanta",
+  "gw": 13,
+  "home": "Lecce",
+  "away": "Atalanta",
+  "kickoff": "2026-11-30T17:30:00Z",
+  "made_at": "2026-11-29T19:42:13.419315Z",
+  "model": "dc-2",
+  "probs": [
+   0.251,
+   0.24,
+   0.509
+  ],
+  "model_probs": [
+   0.255,
+   0.241,
+   0.504
+  ],
+  "blend": true,
+  "pick_score": "0-1",
+  "top3": [
+   "0-1",
+   "1-1",
+   "1-2"
+  ],
+  "safe": {
+   "label": "Atalanta win or draw",
+   "p": 0.749
+  },
+  "strong": [],
+  "result": null
+ },
+ "seriea-20261130-cagliari-milan": {
+  "fpl_id": "seriea-20261130-cagliari-milan",
+  "gw": 13,
+  "home": "Cagliari",
+  "away": "Milan",
+  "kickoff": "2026-11-30T19:45:00Z",
+  "made_at": "2026-11-29T19:42:13.419315Z",
+  "model": "dc-2",
+  "probs": [
+   0.224,
+   0.239,
+   0.537
+  ],
+  "model_probs": [
+   0.253,
+   0.245,
+   0.503
+  ],
+  "blend": true,
+  "pick_score": "0-1",
+  "top3": [
+   "0-1",
+   "1-1",
+   "0-2"
+  ],
+  "safe": {
+   "label": "Milan win or draw",
+   "p": 0.776
+  },
+  "strong": [],
+  "result": null
+ }
+}

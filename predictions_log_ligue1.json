@@ -1,0 +1,47 @@
+{
+ "ligue1-20261129-lyon-monaco": {
+  "fpl_id": "ligue1-20261129-lyon-monaco",
+  "gw": 12,
+  "home": "Lyon",
+  "away": "Monaco",
+  "kickoff": "2026-11-29T19:45:00Z",
+  "made_at": "2026-11-29T19:42:13.419315Z",
+  "model": "dc-2",
+  "probs": [
+   0.434,
+   0.259,
+   0.308
+  ],
+  "model_probs": [
+   0.471,
+   0.255,
+   0.275
+  ],
+  "blend": true,
+  "pick_score": "2-1",
+  "top3": [
+   "1-1",
+   "2-1",
+   "1-0"
+  ],
+  "safe": {
+   "label": "Lyon win or draw",
+   "p": 0.692
+  },
+  "strong": [
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Lyon",
+    "p": 0.651,
+    "p_any": 0.57,
+    "tie": 0.124,
+    "side": "home",
+    "fair": 1.54,
+    "fair_any": 1.75,
+    "early": false
+   }
+  ],
+  "result": null
+ }
+}

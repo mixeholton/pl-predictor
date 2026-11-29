@@ -206,10 +206,20 @@
    "url": "https://danskespil.dk/oddset/sports/event/10524927/fodbold/england/england-premier-league/tottenham-arsenal"
   }
  },
- "notes": [
-  "Wednesday's 20:15 games and Thursday's Tottenham v Fulham: Oddset hadn't opened \"Hvem får flest hjørnespark\" yet.",
-  "Saturday's and Sunday's corners picks: Oddset hadn't opened those corners markets yet.",
-  "Newcastle v Sunderland double chance: Oddset only shows the main markets for that game so far.",
-  "\"More shots on target\" picks: Oddset has no such market."
- ]
+ "notes": {
+  "pl": [
+   "Wednesday's 20:15 games and Thursday's Tottenham v Fulham: Oddset hadn't opened \"Hvem får flest hjørnespark\" yet.",
+   "Saturday's and Sunday's corners picks: Oddset hadn't opened those corners markets yet.",
+   "Newcastle v Sunderland double chance: Oddset only shows the main markets for that game so far.",
+   "\"More shots on target\" picks: Oddset has no such market."
+  ]
+ },
+ "competitions": {
+  "pl": "https://danskespil.dk/oddset/sports/competition/14853/fodbold/england/england-premier-league/matches",
+  "laliga": "https://danskespil.dk/oddset/sports/competition/16752/fodbold/spanien/spanien-la-liga/matches",
+  "seriea": "https://danskespil.dk/oddset/sports/competition/17167/fodbold/italien/italien-serie-a/matches",
+  "superliga": "https://danskespil.dk/oddset/sports/competition/23746/fodbold/danmark/danmark-superligaen/matches",
+  "bundesliga": null,
+  "ligue1": null
+ }
 }

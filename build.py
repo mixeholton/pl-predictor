@@ -758,7 +758,8 @@ def update_log(log, fixtures_out, D, now):
                         "pick_score": f["calls"]["call_score"]["s"], "top3": [s["s"] for s in f["scores"][:3]],
                         "safe": f["calls"]["safe"], "strong": f["strong"], "result": None}
     for key, e in log.items():
-        e.setdefault("fpl_id", int(key))   # older entries were saved without it
+        if "fpl_id" not in e:   # older entries were saved without it
+            e["fpl_id"] = int(key) if key.isdigit() else key
         m = res.get((e["home"], e["away"]))
         if m:
             o = result_idx(m["hg"], m["ag"])
@@ -776,7 +777,7 @@ COPIES_PATH = os.path.join(HERE, "local_copies.json")
 SITE_CONF = os.path.join(HERE, "site_config.json")
 
 
-def copy_to_folders():
+def copy_to_folders(extra=()):
     """Copy the finished page (data built in) to the folders listed in local_copies.json,
     e.g. a Desktop folder, so a copy opened from there is always current."""
     if not os.path.exists(COPIES_PATH):
@@ -792,7 +793,9 @@ def copy_to_folders():
             if not os.path.isdir(folder):
                 print(f"  ! copy folder missing, skipped: {folder}")
                 continue
-            for name in ("index.html", "data.json"):
+            for name in ("index.html", "data.json", *extra):
+                if not os.path.exists(os.path.join(OUT, name)):
+                    continue
                 shutil.copyfile(os.path.join(OUT, name), os.path.join(folder, name))
             print(f"  copied the page to {folder}")
         except OSError as e:   # a locked or offline folder must not fail the build
@@ -1012,7 +1015,7 @@ def main():
             "odds_updated": odds_lm,
             "oddset_url": oddset.get("competition_url"),
             "oddset_checked": oddset.get("checked_at"),
-            "oddset_notes": oddset.get("notes", []),
+            "oddset_notes": (oddset.get("notes") or {}).get("pl", []) if isinstance(oddset.get("notes"), dict) else oddset.get("notes", []),
             "fpl_results_added": [{"home": m["home"], "away": m["away"], "score": f"{m['hg']}-{m['ag']}",
                                    "kickoff": iso(m["kickoff"]), "provisional": "provisional" in m["src"]} for m in fpl_extra],
         },

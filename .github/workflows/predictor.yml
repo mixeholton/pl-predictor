@@ -55,12 +55,16 @@ jobs:
         if: steps.plan.outputs.build == 'true'
         run: python build.py
 
+      - name: Build the other leagues
+        if: steps.plan.outputs.build == 'true'
+        run: python leagues.py
+
       - name: Save the prediction log
         if: steps.plan.outputs.build == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add predictions_log.json
+          git add predictions_log.json predictions_log_*.json
           git diff --cached --quiet || git commit -m "Update prediction log"
           git pull --rebase --autostash && git push || echo "Could not push the log this time"
 
@@ -68,7 +72,7 @@ jobs:
         if: steps.plan.outputs.build == 'true'
         run: |
           mkdir -p site
-          cp out/index.html out/data.json page/manifest.webmanifest page/icon-192.png page/icon-512.png site/
+          cp out/index.html out/data.json out/data_*.json out/results.json page/manifest.webmanifest page/icon-192.png page/icon-512.png site/
 
       - uses: actions/configure-pages@v5
         if: steps.plan.outputs.build == 'true'

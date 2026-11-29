@@ -1,0 +1,92 @@
+{
+ "laliga-20261129-sociedad-sevilla": {
+  "fpl_id": "laliga-20261129-sociedad-sevilla",
+  "gw": 14,
+  "home": "Sociedad",
+  "away": "Sevilla",
+  "kickoff": "2026-11-29T20:00:00Z",
+  "made_at": "2026-11-29T19:42:13.419315Z",
+  "model": "dc-2",
+  "probs": [
+   0.466,
+   0.245,
+   0.289
+  ],
+  "model_probs": [
+   0.489,
+   0.242,
+   0.27
+  ],
+  "blend": true,
+  "pick_score": "2-1",
+  "top3": [
+   "1-1",
+   "2-1",
+   "1-0"
+  ],
+  "safe": {
+   "label": "Sociedad win or draw",
+   "p": 0.711
+  },
+  "strong": [
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Sociedad",
+    "p": 0.715,
+    "p_any": 0.639,
+    "tie": 0.106,
+    "side": "home",
+    "fair": 1.4,
+    "fair_any": 1.56,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261130-espanol-getafe": {
+  "fpl_id": "laliga-20261130-espanol-getafe",
+  "gw": 14,
+  "home": "Espanol",
+  "away": "Getafe",
+  "kickoff": "2026-11-30T20:00:00Z",
+  "made_at": "2026-11-29T19:42:13.419315Z",
+  "model": "dc-2",
+  "probs": [
+   0.439,
+   0.326,
+   0.235
+  ],
+  "model_probs": [
+   0.434,
+   0.327,
+   0.239
+  ],
+  "blend": true,
+  "pick_score": "1-0",
+  "top3": [
+   "1-0",
+   "0-0",
+   "1-1"
+  ],
+  "safe": {
+   "label": "Espanol win or draw",
+   "p": 0.765
+  },
+  "strong": [
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Espanol",
+    "p": 0.726,
+    "p_any": 0.63,
+    "tie": 0.132,
+    "side": "home",
+    "fair": 1.38,
+    "fair_any": 1.59,
+    "early": false
+   }
+  ],
+  "result": null
+ }
+}
