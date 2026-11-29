@@ -6,7 +6,7 @@ on:
   schedule:
     - cron: "0 8 * * *"         # every morning: refresh, and notify today's strong picks on match days
     - cron: "10 12 * * 2,5"     # Tue and Fri, after football-data.co.uk posts new odds
-    - cron: "*/15 7-21 * * *"   # page buttons: "Refresh predictions" / "Send test notification"
+    - cron: "*/10 4-22 * * *"   # page buttons: "Refresh predictions" / "Send test notification" (05:00-23:50 Danish winter time)
   workflow_dispatch:            # "Run workflow" button on GitHub
 
 permissions:
@@ -45,7 +45,7 @@ jobs:
       - name: Decide whether to build
         id: plan
         run: |
-          if [ "${{ github.event.schedule }}" = "*/15 7-21 * * *" ] && [ "${{ steps.jobs.outputs.build }}" != "true" ]; then
+          if [ "${{ github.event.schedule }}" = "*/10 4-22 * * *" ] && [ "${{ steps.jobs.outputs.build }}" != "true" ]; then
             echo "build=false" >> "$GITHUB_OUTPUT"
           else
             echo "build=true" >> "$GITHUB_OUTPUT"

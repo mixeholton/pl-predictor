@@ -130,7 +130,7 @@ The page is published at https://mixeholton.github.io/pl-predictor/ by GitHub Ac
 - every morning at 08:00 UTC: refresh, then notify today's strong picks on match days
   (`python jobs.py matchday`, which respects your break and limits);
 - Tuesdays and Fridays at 12:10 UTC: refresh after the new bookmaker odds;
-- every 15 minutes 07:00-21:45 UTC: answer the page's "Refresh predictions" and "Send test
+- every 10 minutes 04:00-22:50 UTC: answer the page's "Refresh predictions" and "Send test
   notification" buttons (`python jobs.py check`).
 
 Your bet log, limits and break are saved in a free Supabase project (table `docs`, one row per

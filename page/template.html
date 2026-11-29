@@ -246,6 +246,11 @@ table.oc select { font: inherit; font-size: 12px; border: 1px solid var(--line);
 .badge.meh { background: color-mix(in oklab, var(--warn) 22%, var(--surface)); color: var(--warn); }
 .badge.bad { background: color-mix(in oklab, var(--bad) 16%, var(--surface)); color: var(--bad); }
 .badge.none, .badge.na { background: var(--chip); color: var(--muted); }
+.o1x2 { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 5px; font-size: 12px; color: var(--muted); }
+.o1x2 .oo { padding: 1px 7px; border-radius: 6px; background: var(--chip); color: var(--ink); white-space: nowrap; }
+.o1x2 .oo.st-good { background: color-mix(in oklab, var(--good) 20%, var(--surface)); color: var(--good); font-weight: 700; }
+.o1x2 .oo.st-meh { background: color-mix(in oklab, var(--warn) 22%, var(--surface)); color: var(--warn); }
+.o1x2 .oo.st-bad { color: var(--muted); }
 details.fx.st-good, details.fx.st-meh, details.fx.st-bad, details.fx.st-none, details.fx.st-na { border-left: 6px solid var(--stc); }
 .legend-st { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--muted); padding: 10px 14px 4px; }
 .legend-st span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--stc); margin-right: 5px; vertical-align: -1px; }
@@ -399,6 +404,7 @@ function fixtureRow(f) {
         <div class="teams"><span>${esc(f.home)}</span><span class="aw">${esc(f.away)}</span></div>
         ${bar(f.probs)}
         <div class="legend"><span>Home win</span><span>Draw</span><span>Away win</span></div>
+        ${oddset1x2(f)}
         <div class="facts">${f.markets.goals.expected_total.toFixed(1)} goals${f.markets.corners ? ` · ${f.markets.corners.expected_total.toFixed(1)} corners` : ""}${f.markets.sot ? ` · ${f.markets.sot.expected_total.toFixed(1)} on target` : ""}${f.markets.cards ? ` · ${f.markets.cards.expected_total.toFixed(1)} cards` : ""} expected</div>
       </div>
       <div class="call">
@@ -412,6 +418,20 @@ function fixtureRow(f) {
     </summary>
     <div class="sheet"></div>
   </details>`;
+}
+
+/* Oddset's 1/X/2 prices for a match, each coloured by value against our fair odds (1 / our chance) */
+function oddset1x2(f, long) {
+  const r = f.oddset && f.oddset.result;
+  if (!r || !notStarted(f) || betBreak()) return "";
+  const cells = ["1", "X", "2"].map((k, i) => {
+    const pr = r[k], fair = 1 / f.probs[i];
+    if (!pr) return `<span class="oo">${k} –</span>`;
+    const st = statusOf(pr, fair);
+    return `<span class="oo st-${st}" title="${STATUS[st].label}: fair odds ${fair.toFixed(2)}, good from ${minOdds(fair)}">${k} ${pr.toFixed(2)}${st === "good" ? " ✓" : ""}${long ? ` <small>(fair ${fair.toFixed(2)})</small>` : ""}</span>`;
+  }).join("");
+  const url = f.oddset.url;
+  return `<div class="o1x2"><span>Oddset${long && f.oddset.checked_at ? `, checked ${esc(when(f.oddset.checked_at))}` : ""}</span>${cells}${long && url ? `<a href="${esc(url)}" target="_blank" rel="noopener">Open on Oddset ↗</a>` : ""}</div>`;
 }
 
 function sheet(f) {
@@ -438,6 +458,7 @@ function sheet(f) {
     ${f.strong && f.strong.length && !betBreak() ? `<p style="margin-top:12px"><span class="star">★ Strong pick${f.strong.length > 1 ? "s" : ""}</span> ${f.strong.map(s => `${esc(s.pick)} <span class="small">(${esc(s.market.toLowerCase())}, ${pc(s.p)}${s.early ? ", before odds" : ""})</span>`).join(" · ")}</p>` : ""}
     ${ml.s !== c.call_score.s ? `<p class="small" style="margin-top:10px">The single most likely scoreline is ${esc(ml.s)} (${pc(ml.p)}). Draws stack up on one score while wins spread over many, so we pick the best score that matches the likeliest result.</p>` : ""}
     ${mk}
+    ${oddset1x2(f, true) ? `<div style="margin-top:12px"><div class="small">Oddset's prices for the result. Green ✓ = above our fair odds + 5%, yellow = only just above fair, grey = below fair. Not betting advice.</div>${oddset1x2(f, true)}</div>` : ""}
   </div>
   <div class="panel wide"><h3>More predictions</h3>${marketsBlock(f)}</div>
   ${f.scorers ? `<div class="panel wide"><h3>Goalscorers</h3>${scorersBlock(f)}</div>` : ""}
@@ -793,12 +814,12 @@ function priceCheckCard() {
   return `<div class="gw-head"><h2>Oddset price check</h2><span class="sub">${A.oddset_checked ? `Prices read on Oddset ${esc(when(A.oddset_checked))}. Prices move, so check before you bet.` : "No Oddset prices checked yet."}</span></div>
   <div class="card overview">
     <div class="pc-sum" style="padding:12px 14px 0">${n("good") ? `<span class="badge good">✓ ${n("good")} good</span>` : ""}${n("meh") ? `<span class="badge meh">≈ ${n("meh")} borderline</span>` : ""}${n("bad") ? `<span class="badge bad">✗ ${n("bad")} not worth it</span>` : ""}${n("none") ? `<span class="badge none">– ${n("none")} without a price yet</span>` : ""}</div>
-    <div class="refresh-row" style="padding:10px 14px 2px"><button type="button" class="btn" id="req-odds">↻ Check Oddset prices</button><span class="small" id="req-status">${reqText()}</span></div>
+    <div class="refresh-row" style="padding:10px 14px 2px"><button type="button" class="btn" id="req-odds">↻ Check Oddset prices + refresh</button><span class="small" id="req-status">${reqText()}</span></div>
     ${priced.length ? priced.map(row).join("") : `<p class="small" style="padding:0 14px">No strong pick has an Oddset price yet.</p>`}
     ${waiting.length ? `<details><summary class="small" style="cursor:pointer;font-weight:600;padding:10px 14px">– ${waiting.length} pick${waiting.length > 1 ? "s" : ""} without an Oddset price yet</summary>${waiting.map(row).join("")}</details>` : ""}
     <div style="padding:4px 14px 12px">
     ${(A.oddset_notes || []).length ? `<ul class="pc-notes">${A.oddset_notes.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
-    <p class="small" style="margin-bottom:0">Good from = fair odds (1 ÷ our chance) + 5%. Tap a pick to open its match on Oddset. These are prices Claude read by hand; nothing checks Oddset automatically. Type a newer price into the bet slip to update the colours. Not betting advice.</p></div>
+    <p class="small" style="margin-bottom:0">Good from = fair odds (1 ÷ our chance) + 5%. Tap a pick to open its match on Oddset. The button reads Oddset's 1/X/2 price for every match in all six leagues (shown on each match below), double chance and corners for the strong picks, then refreshes the predictions. Claude reads them by hand when you press it; nothing checks Oddset automatically. Type a newer price into the bet slip to update the colours. Not betting advice.</p></div>
   </div>`;
 }
 function strongCard() {
@@ -862,8 +883,8 @@ const store = {
 let BETDB = null, BETS = {}, LIM = null, BET_STATE = "loading";   // loading | slow | ready | off
 let lastBreak = false;
 let REQ = null, REQREF = null;   // "check Oddset prices" request, answered by a scheduled task
-const REQ_WAIT_MIN = 15;
-const JOB_HOURS = "08:00–22:45";
+const REQ_WAIT_MIN = 10;
+const JOB_HOURS = "05:30–00:00";
 let JOB = null, JOBREF = null;
 const JOB_LABEL = { refresh: "Refresh predictions", test_notify: "Send test notification" };
 function jobText() {
@@ -900,7 +921,7 @@ function reqText() {
   const base = lc ? `Oddset prices last checked ${esc(when(lc))}.` : "No Oddset prices checked yet.";
   if (BET_STATE === "off" || !REQREF) return `${base} <a href="#bets">Sign in on My bets</a> to use the button.`;
   if (!REQ || !REQ.status) return base;
-  if (REQ.status === "waiting") return `Requested ${esc(when(REQ.requested_at))}. Claude on your PC checks within 30 minutes (09:00–22:30, PC on with the Claude app open), updates the prices here and sends you a notification.`;
+  if (REQ.status === "waiting") return `Requested ${esc(when(REQ.requested_at))}. Claude on your PC starts within ${REQ_WAIT_MIN} minutes (${JOB_HOURS}, PC on with the Claude app open). It reads the prices for every match in all six leagues, refreshes the predictions and sends you a notification when it's done.`;
   if (REQ.status === "checking") return reqStale() ? `${base} The last check got stuck. Press the button to try again.` : `Claude is checking Oddset now…`;
   if (REQ.status === "done") return `${base}${REQ.summary ? " " + esc(REQ.summary) : ""} Reload the page if the prices look old.`;
   if (REQ.status === "failed") return `${base} The last check didn't work${REQ.summary ? `: ${esc(REQ.summary)}` : ""}. Try again later.`;
