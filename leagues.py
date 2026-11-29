@@ -11,7 +11,9 @@ Writes out/data_<league>.json and predictions_log_<league>.json, then out/result
 Usage: python leagues.py [--offline]
 """
 import csv
+import difflib
 import io
+import unicodedata
 import json
 import math
 import os
@@ -36,6 +38,45 @@ UK = ZoneInfo("Europe/London")   # football-data.co.uk times are UK local time
 FD = "https://www.football-data.co.uk"
 SEASONS = ["2425", "2526", "2627"]
 CURRENT = "2627"
+# openfootball (public domain, CC0): the whole season's fixture list, for matches beyond the few days
+# football-data's fixtures file covers. Kickoff times are often missing far ahead ("time TBC").
+OPENFOOTBALL = "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/{}.json"
+OF_CODE = {"SP1": "es.1", "D1": "de.1", "I1": "it.1", "F1": "fr.1"}
+OF_TZ = {"SP1": "Europe/Madrid", "D1": "Europe/Berlin", "I1": "Europe/Rome", "F1": "Europe/Paris"}
+ROUNDS_AHEAD = 2
+# openfootball club name (accents removed, lower case) -> football-data name
+OF_NAMES = {
+    # La Liga
+    "athletic club": "Ath Bilbao", "ca osasuna": "Osasuna", "club atletico de madrid": "Ath Madrid", "deportivo alaves": "Alaves",
+    "elche cf": "Elche", "fc barcelona": "Barcelona", "getafe cf": "Getafe", "levante ud": "Levante", "malaga cf": "Malaga",
+    "rc celta de vigo": "Celta", "rc deportivo la coruna": "La Coruna", "rcd espanyol de barcelona": "Espanol",
+    "rayo vallecano de madrid": "Vallecano", "real betis balompie": "Betis", "real madrid cf": "Real Madrid",
+    "real racing club de santander": "Santander", "real sociedad de futbol": "Sociedad", "sevilla fc": "Sevilla",
+    "valencia cf": "Valencia", "villarreal cf": "Villarreal", "real oviedo": "Oviedo", "girona fc": "Girona",
+    "rcd mallorca": "Mallorca", "ud las palmas": "Las Palmas", "cd leganes": "Leganes", "real valladolid cf": "Valladolid",
+    # Bundesliga
+    "1. fc koln": "FC Koln", "1. fc union berlin": "Union Berlin", "1. fsv mainz 05": "Mainz", "bayer 04 leverkusen": "Leverkusen",
+    "borussia dortmund": "Dortmund", "borussia monchengladbach": "M'gladbach", "eintracht frankfurt": "Ein Frankfurt",
+    "fc augsburg": "Augsburg", "fc bayern munchen": "Bayern Munich", "fc schalke 04": "Schalke 04", "hamburger sv": "Hamburg",
+    "rb leipzig": "RB Leipzig", "sc freiburg": "Freiburg", "sc paderborn 07": "Paderborn", "sv 07 elversberg": "Elversberg",
+    "sv werder bremen": "Werder Bremen", "tsg 1899 hoffenheim": "Hoffenheim", "vfb stuttgart": "Stuttgart",
+    "vfl wolfsburg": "Wolfsburg", "1. fc heidenheim 1846": "Heidenheim", "fc st. pauli": "St Pauli", "vfl bochum 1848": "Bochum",
+    "holstein kiel": "Holstein Kiel",
+    # Serie A
+    "ac milan": "Milan", "ac monza": "Monza", "acf fiorentina": "Fiorentina", "as roma": "Roma", "atalanta bc": "Atalanta",
+    "bologna fc 1909": "Bologna", "cagliari calcio": "Cagliari", "como 1907": "Como", "fc internazionale milano": "Inter",
+    "frosinone calcio": "Frosinone", "genoa cfc": "Genoa", "juventus fc": "Juventus", "parma calcio 1913": "Parma",
+    "ss lazio": "Lazio", "ssc napoli": "Napoli", "torino fc": "Torino", "us lecce": "Lecce", "us sassuolo calcio": "Sassuolo",
+    "udinese calcio": "Udinese", "venezia fc": "Venezia", "hellas verona fc": "Verona", "empoli fc": "Empoli", "pisa sc": "Pisa",
+    "us cremonese": "Cremonese",
+    # Ligue 1
+    "aj auxerre": "Auxerre", "as monaco fc": "Monaco", "angers sco": "Angers", "es troyes ac": "Troyes", "fc lorient": "Lorient",
+    "le havre ac": "Le Havre", "le mans fc": "Le Mans", "lille osc": "Lille", "ogc nice": "Nice", "olympique lyonnais": "Lyon",
+    "olympique de marseille": "Marseille", "paris fc": "Paris FC", "paris saint-germain fc": "Paris SG",
+    "rc strasbourg alsace": "Strasbourg", "racing club de lens": "Lens", "stade brestois 29": "Brest",
+    "stade rennais fc 1901": "Rennes", "toulouse fc": "Toulouse", "fc nantes": "Nantes", "as saint-etienne": "St Etienne",
+    "montpellier hsc": "Montpellier", "stade de reims": "Reims", "fc metz": "Metz",
+}
 
 LEAGUES = {
     "laliga": {"name": "La Liga", "country": "Spain", "code": "SP1",
@@ -78,6 +119,7 @@ def fetch_all(offline):
         else:
             for s in SEASONS:
                 fetch(f"{FD}/mmz4281/{s}/{L['code']}.csv", f"{L['code']}_{s}.csv", s == CURRENT, offline)
+            fetch(OPENFOOTBALL.format(OF_CODE[L["code"]]), f"of_{L['code']}.json", True, offline)
     fetch(f"{FD}/fixtures.csv", "fd_fixtures.csv", True, offline)
     fetch(f"{FD}/new_league_fixtures.csv", "fd_new_fixtures.csv", True, offline)
 
@@ -122,6 +164,71 @@ def load_matches(L):
                         "hc": None, "ac": None, "hcards": None, "acards": None, "referee": None,
                         "src": "football-data.co.uk"})
     return out
+
+
+def plain(s):
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower().strip()
+
+
+def map_name(name, teams):
+    """openfootball club name -> football-data name (explicit table, then a fuzzy match)."""
+    n = plain(name)
+    if n in OF_NAMES and OF_NAMES[n] in teams:
+        return OF_NAMES[n]
+    stop = {"fc", "cf", "ac", "as", "sc", "sv", "us", "ss", "ssc", "cd", "ud", "rc", "rcd", "ogc", "afc", "calcio", "club", "de", "1.", "real"}
+    core = " ".join(w for w in re.split(r"[\s-]+", n) if w not in stop and not w.isdigit())
+    best = max(teams, key=lambda t: difflib.SequenceMatcher(None, core, plain(t)).ratio(), default=None)
+    if best and difflib.SequenceMatcher(None, core, plain(best)).ratio() >= 0.6:
+        return best
+    return None
+
+
+def load_openfootball(L, teams, now):
+    """Upcoming matches from openfootball's full season list: [{home, away, kickoff, round, tbc}]."""
+    p = os.path.join(RAW, f"of_{L['code']}.json")
+    if L["code"] not in OF_CODE or not os.path.exists(p):
+        return []
+    with open(p, encoding="utf-8") as fh:
+        ms = json.load(fh).get("matches", [])
+    tz = ZoneInfo(OF_TZ[L["code"]])
+    out, unknown = [], set()
+    for m in ms:
+        if m.get("score"):
+            continue
+        h, a = map_name(m["team1"], teams), map_name(m["team2"], teams)
+        if not h or not a:
+            unknown |= {x for x, y in ((m["team1"], h), (m["team2"], a)) if not y}
+            continue
+        d = datetime.strptime(m["date"], "%Y-%m-%d")
+        t = m.get("time")
+        if t:
+            hh, mm = (int(x) for x in t.split(":")[:2])
+            ko, tbc = d.replace(hour=hh, minute=mm, tzinfo=tz).astimezone(timezone.utc), False
+        else:   # time not set yet: noon local, marked with :59 seconds so the page shows "time TBC"
+            ko, tbc = d.replace(hour=12, minute=0, second=59, tzinfo=tz).astimezone(timezone.utc), True
+        if ko <= now:
+            continue
+        rnd = re.search(r"(\d+)", m.get("round", ""))
+        out.append({"home": h, "away": a, "kickoff": ko, "round": int(rnd.group(1)) if rnd else None, "tbc": tbc})
+    if unknown:
+        print(f"  ! {L['name']}: no name match for {sorted(unknown)}")
+    return sorted(out, key=lambda f: f["kickoff"])
+
+
+def merge_fixtures(fd, of, now):
+    """The next ROUNDS_AHEAD rounds from openfootball, with football-data's exact times and odds where it has them."""
+    rounds = sorted({f["round"] for f in of if f["round"] is not None})[:ROUNDS_AHEAD]
+    by_pair = {(f["home"], f["away"]): f for f in of}
+    out, seen = [], set()
+    for f in fd:   # football-data first: exact kickoff and bookmaker odds
+        o = by_pair.get((f["home"], f["away"]))
+        out.append({**f, "round": o["round"] if o else None, "tbc": False})
+        seen.add((f["home"], f["away"]))
+    for f in of:
+        if f["round"] in rounds and (f["home"], f["away"]) not in seen:
+            out.append({**f, "odds": None, "ou25": None})
+            seen.add((f["home"], f["away"]))
+    return sorted(out, key=lambda f: f["kickoff"])
 
 
 def load_fixtures(L, now):
@@ -286,7 +393,9 @@ def build_league(key, L, now, oddset):
     cur = [m for m in allm if m["season"] == CURRENT]
     last = {m["home"] for m in allm if m["season"] == SEASONS[-2]}
     fixtures = load_fixtures(L, now)
-    teams = sorted({m["home"] for m in cur} | {m["away"] for m in cur} | {f["home"] for f in fixtures} | {f["away"] for f in fixtures})
+    season_teams = {m["home"] for m in cur} | {m["away"] for m in cur}
+    fixtures = merge_fixtures(fixtures, load_openfootball(L, season_teams, now), now)
+    teams = sorted(season_teams | {f["home"] for f in fixtures} | {f["away"] for f in fixtures})
     promoted = set(teams) - last
     mod, mods = fit_models(allm, promoted, now)
     side = side_models(allm, now)
@@ -304,7 +413,8 @@ def build_league(key, L, now, oddset):
         pr, used = B.blended(mod, pr_model, fx["odds"], h, a)
         mk = B.market_probs(fx["odds"])
         f = {
-            "fpl_id": fixture_id(key, fx), "gw": matchday(cur, h, a), "kickoff": B.iso(fx["kickoff"]), "started": False,
+            "fpl_id": fixture_id(key, fx), "gw": fx.get("round") or matchday(cur, h, a), "kickoff": B.iso(fx["kickoff"]), "started": False,
+            "time_tbc": bool(fx.get("tbc")),
             "home": h, "away": a, "home_full": h, "away_full": a, "home_short": short[h], "away_short": short[a],
             "probs": [B.r3(x) for x in pr["p"]], "xg": [B.r3(pr["lh"]), B.r3(pr["la"])],
             "model_probs": [B.r3(x) for x in pr_model["p"]], "model_xg": [B.r3(pr_model["lh"]), B.r3(pr_model["la"])],
@@ -385,8 +495,10 @@ def build_league(key, L, now, oddset):
             "live_summary": B.summarize_track([{**e, **e["result"], "market": None, "outcome": e["result"]["outcome"]} for e in live]) if live else None,
         },
         "sources": [{"name": "football-data.co.uk", "url": "https://www.football-data.co.uk/data.php",
-                     "what": f"{L['name']} results{', xG, shots, corners, cards' if has_stats else ''} and bookmaker odds, plus upcoming fixtures with odds. Free CSV downloads.",
-                     "fetched": B.iso(now)}],
+                     "what": f"{L['name']} results{', xG, shots, corners, cards' if has_stats else ''} and bookmaker odds, plus the next few days' fixtures with kickoff times and odds. Free CSV downloads.",
+                     "fetched": B.iso(now)}] + ([{"name": "openfootball (public domain, CC0)", "url": "https://github.com/openfootball/football.json",
+                     "what": "The full season's fixture list, for the coming rounds beyond the next few days. Kickoff times far ahead are often not set yet (shown as time TBC).",
+                     "fetched": B.iso(now)}] if L["code"] in OF_CODE else []),
     }
     with open(os.path.join(OUT, f"data_{key}.json"), "w", encoding="utf-8") as fh:
         json.dump(data, fh, indent=1, ensure_ascii=False)

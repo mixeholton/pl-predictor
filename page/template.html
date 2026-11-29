@@ -375,9 +375,10 @@ const pc = x => Math.round(x * 100) + "%";
 const f2 = x => (x == null ? "–" : Number(x).toFixed(2));
 const sgn = x => (Math.abs(x) < 0.005 ? "±" : x > 0 ? "+" : "−") + Math.abs(x).toFixed(2);
 const dtf = (iso, o) => new Date(iso).toLocaleString(undefined, o);
-const when = iso => dtf(iso, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+const tbc = iso => typeof iso === "string" && /:59(\.0+)?Z$/.test(iso);   // kickoff time not set yet
+const when = iso => (tbc(iso) ? dtf(iso, { day: "numeric", month: "short" }) + ", time TBC" : dtf(iso, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }));
 const dayKey = iso => dtf(iso, { weekday: "long", day: "numeric", month: "long" });
-const time = iso => dtf(iso, { hour: "2-digit", minute: "2-digit" });
+const time = iso => (tbc(iso) ? "TBC" : dtf(iso, { hour: "2-digit", minute: "2-digit" }));
 const short = t => (D.short && D.short[t]) || t;
 
 function bar(p, thin) {
