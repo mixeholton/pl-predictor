@@ -1011,6 +1011,8 @@ def main():
             "odds_fetched": meta.get("fd_fixtures.csv", {}).get("fetched_at"),
             "odds_updated": odds_lm,
             "oddset_url": oddset.get("competition_url"),
+            "oddset_checked": oddset.get("checked_at"),
+            "oddset_notes": oddset.get("notes", []),
             "fpl_results_added": [{"home": m["home"], "away": m["away"], "score": f"{m['hg']}-{m['ag']}",
                                    "kickoff": iso(m["kickoff"]), "provisional": "provisional" in m["src"]} for m in fpl_extra],
         },

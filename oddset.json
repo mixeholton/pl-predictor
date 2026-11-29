@@ -1,6 +1,6 @@
 {
  "about": "Oddset odds and match links, read by hand on danskespil.dk when the user asked. A snapshot: prices change and nothing updates this file automatically (Danske Spil's terms forbid robots). Corners markets ('Hjørne' tab) only open on match day; Oddset has no 'which team gets more shots on target' market.",
- "checked_at": "2026-11-29T19:25:00Z",
+ "checked_at": "2026-11-29T19:15:00Z",
  "competition_url": "https://danskespil.dk/oddset/sports/competition/14853/fodbold/england/england-premier-league/matches",
  "events": {
   "Liverpool|Man United": {
@@ -69,7 +69,7 @@
     "X": 6.75,
     "2": 2.54
    },
-   "checked_at": "2026-11-29T19:25:00Z"
+   "checked_at": "2026-11-29T19:15:00Z"
   },
   "Hull|Nott'm Forest": {
    "url": "https://danskespil.dk/oddset/sports/event/10505251/fodbold/england/england-premier-league/hull-nottingham-forest"
@@ -86,7 +86,7 @@
     "X2": 3.15,
     "12": 1.12
    },
-   "checked_at": "2026-11-29T19:25:00Z"
+   "checked_at": "2026-11-29T19:15:00Z"
   },
   "Chelsea|Crystal Palace": {
    "url": "https://danskespil.dk/oddset/sports/event/10505248/fodbold/england/england-premier-league/chelsea-crystal-palace"
@@ -103,7 +103,7 @@
     "X2": 2.1,
     "12": 1.21
    },
-   "checked_at": "2026-11-29T19:25:00Z"
+   "checked_at": "2026-11-29T19:15:00Z"
   },
   "Brentford|Arsenal": {
    "url": "https://danskespil.dk/oddset/sports/event/10505394/fodbold/england/england-premier-league/brentford-arsenal"
@@ -135,7 +135,7 @@
     "X2": 2.6,
     "12": 1.18
    },
-   "checked_at": "2026-11-29T19:25:00Z"
+   "checked_at": "2026-11-29T19:15:00Z"
   },
   "Aston Villa|Crystal Palace": {
    "url": "https://danskespil.dk/oddset/sports/event/10524933/fodbold/england/england-premier-league/aston-villa-crystal-palace",
@@ -144,7 +144,7 @@
     "X": 4.25,
     "2": 5.0
    },
-   "checked_at": "2026-11-29T19:25:00Z"
+   "checked_at": "2026-11-29T19:15:00Z"
   },
   "Man United|Coventry": {
    "url": "https://danskespil.dk/oddset/sports/event/10524931/fodbold/england/england-premier-league/manchester-united-coventry",
@@ -158,7 +158,7 @@
     "X2": 2.2,
     "12": 1.2
    },
-   "checked_at": "2026-11-29T19:25:00Z"
+   "checked_at": "2026-11-29T19:15:00Z"
   },
   "Bournemouth|Hull": {
    "url": "https://danskespil.dk/oddset/sports/event/10548848/fodbold/england/england-premier-league/bournemouth-hull",
@@ -172,7 +172,7 @@
     "X2": 2.8,
     "12": 1.16
    },
-   "checked_at": "2026-11-29T19:25:00Z"
+   "checked_at": "2026-11-29T19:15:00Z"
   },
   "Nott'm Forest|Brighton": {
    "url": "https://danskespil.dk/oddset/sports/event/10524921/fodbold/england/england-premier-league/nottingham-forest-brighton"
@@ -189,5 +189,10 @@
   "Tottenham|Arsenal": {
    "url": "https://danskespil.dk/oddset/sports/event/10524927/fodbold/england/england-premier-league/tottenham-arsenal"
   }
- }
+ },
+ "notes": [
+  "Wednesday's corners picks: Oddset only had over/under corners, not \"Hvem får flest hjørnespark\", yet.",
+  "Saturday's and Sunday's corners picks: Oddset hadn't opened those corners markets yet.",
+  "\"More shots on target\" picks: Oddset has no such market."
+ ]
 }

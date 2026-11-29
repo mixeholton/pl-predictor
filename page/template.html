@@ -283,6 +283,13 @@ details.how > summary, details.poor-group > summary { cursor: pointer; font-size
 details.how .route { margin-top: 6px; }
 .poor-group { margin: 4px 0 12px; }
 .poor-group > summary { color: var(--bad); }
+.pc-sum { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+table.pc td { vertical-align: middle; }
+table.pc td.num { font-variant-numeric: tabular-nums; font-weight: 700; }
+table.pc .when { white-space: nowrap; color: var(--muted); font-size: 12.5px; }
+table.pc tr.st-good td:first-child, table.pc tr.st-meh td:first-child, table.pc tr.st-bad td:first-child, table.pc tr.st-none td:first-child { box-shadow: inset 4px 0 0 var(--stc); }
+.pc-notes { margin: 10px 0 0; padding-left: 18px; font-size: 12.5px; color: var(--muted); }
+@media (max-width: 720px) { table.pc .hide-sm { display: none; } }
 .refresh-row { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 12px 14px 4px; }
 .combo-tick { display: flex; align-items: center; gap: 6px; }
 
@@ -727,6 +734,38 @@ function overviewRow(f, s) {
     <span class="dot"></span>
     <span><b>${esc(pickLabel(s))}</b><small>${esc(f.home)} v ${esc(f.away)} · ${esc(when(f.kickoff))} · our chance ${pc(s.p)}</small></span>
     <span class="pr-right">${badgeHtml(st)}<small>${s.key === "sot" ? "Oddset has no market for this" : `${price ? `Oddset ${price.toFixed(2)} · ` : ""}good from ${need}`}</small></span></a>`;
+}
+/* ---------- Oddset price check: the last hand check of Oddset's prices for the strong picks ---------- */
+function priceCheckCard() {
+  if (betBreak()) return "";
+  const A = D.data_as_of || {};
+  const rows = [];
+  D.fixtures.filter(notStarted).forEach(f => (f.strong || []).filter(s => s.key !== "sot").forEach(s => {
+    const price = oddsetPrice(f, s), fair = pickFair(s, defaultRule(s));
+    rows.push({ f, s, price, fair, need: minOdds(fair), st: statusOf(price, fair) });
+  }));
+  if (!rows.length && !A.oddset_checked) return "";
+  rows.sort((a, b) => a.f.kickoff.localeCompare(b.f.kickoff) || RANK[a.st] - RANK[b.st]);
+  const priced = rows.filter(r => r.st !== "none").sort((a, b) => RANK[a.st] - RANK[b.st] || a.f.kickoff.localeCompare(b.f.kickoff));
+  const waiting = rows.filter(r => r.st === "none");
+  const n = k => rows.filter(r => r.st === k).length;
+  const day = iso => dtf(iso, { weekday: "short", day: "numeric", month: "short" }) + " " + time(iso);
+  const row = r => {
+    const tag = r.st === "none" ? `<span class="badge none">– No price yet</span>` : badgeHtml(r.st);
+    const inner = `<span class="dot"></span>
+      <span><b>${esc(pickLabel(r.s))}</b><small>${esc(r.f.home)} v ${esc(r.f.away)} · ${esc(day(r.f.kickoff))} · our chance ${pc(r.s.key === "corners" ? r.s.p_any : r.s.p)}${r.s.key === "corners" ? " (a tie loses)" : ""}</small></span>
+      <span class="pr-right">${tag}<small>${r.price ? `Oddset <b>${r.price.toFixed(2)}</b> · ` : ""}good from ${r.need}</small></span>`;
+    return r.f.oddset && r.f.oddset.url ? `<a class="pick-row st-${r.st}" href="${esc(r.f.oddset.url)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="pick-row st-${r.st}">${inner}</div>`;
+  };
+  return `<div class="gw-head"><h2>Oddset price check</h2><span class="sub">${A.oddset_checked ? `Prices read on Oddset ${esc(when(A.oddset_checked))}. Prices move, so check before you bet.` : "No Oddset prices checked yet."}</span></div>
+  <div class="card overview">
+    <div class="pc-sum" style="padding:12px 14px 0">${n("good") ? `<span class="badge good">✓ ${n("good")} good</span>` : ""}${n("meh") ? `<span class="badge meh">≈ ${n("meh")} borderline</span>` : ""}${n("bad") ? `<span class="badge bad">✗ ${n("bad")} not worth it</span>` : ""}${n("none") ? `<span class="badge none">– ${n("none")} without a price yet</span>` : ""}</div>
+    ${priced.length ? priced.map(row).join("") : `<p class="small" style="padding:0 14px">No strong pick has an Oddset price yet.</p>`}
+    ${waiting.length ? `<details><summary class="small" style="cursor:pointer;font-weight:600;padding:10px 14px">– ${waiting.length} pick${waiting.length > 1 ? "s" : ""} without an Oddset price yet</summary>${waiting.map(row).join("")}</details>` : ""}
+    <div style="padding:4px 14px 12px">
+    ${(A.oddset_notes || []).length ? `<ul class="pc-notes">${A.oddset_notes.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
+    <p class="small" style="margin-bottom:0">Good from = fair odds (1 ÷ our chance) + 5%. Tap a pick to open its match on Oddset. These are prices Claude read by hand; nothing checks Oddset automatically. Type a newer price into the bet slip to update the colours. Not betting advice.</p></div>
+  </div>`;
 }
 function strongCard() {
   if (betBreak()) return "";
@@ -1329,7 +1368,7 @@ async function initBets() {
 
 function renderFixtures() {
   const el = $("#v-fixtures");
-  let h = strongCard() + betSlip();
+  let h = priceCheckCard() + strongCard() + betSlip();
   const byGw = {};
   D.fixtures.forEach(f => (byGw[f.gw] ||= []).push(f));
   Object.keys(byGw).sort((a, b) => a - b).forEach((gw, idx) => {
