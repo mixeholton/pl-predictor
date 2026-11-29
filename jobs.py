@@ -9,6 +9,8 @@ Reads the owner's saved data from Supabase through the token-protected `feed` fu
   python jobs.py failed     after a failed refresh: mark the request failed
   python jobs.py matchday   on a day with a Premier League match, notify today's strong picks
                             (unless on a break or past a limit)
+  python jobs.py odds-pending           (Claude on the PC) is a "Check Oddset prices" request waiting?
+  python jobs.py odds-done "<summary>"  / odds-failed "<summary>": answer it
 
 Never logs in to, reads or bets on any bookmaker.
 """
@@ -28,6 +30,14 @@ LOCAL = ZoneInfo("Europe/Copenhagen")
 STALE = timedelta(minutes=20)
 MARGIN = 1.05
 DEF_LIMITS = {"weekly_budget": 200, "monthly_loss_limit": 300}
+
+
+CLOUD_CONF = os.path.join(HERE, "cloud_config.json")
+if os.path.exists(CLOUD_CONF):   # on the PC: settings for Claude's Oddset check (never committed)
+    with open(CLOUD_CONF, encoding="utf-8") as fh:
+        for k, v in json.load(fh).items():
+            if k.isupper():
+                os.environ.setdefault(k, v)
 
 
 def rpc(name, body):
@@ -215,5 +225,26 @@ def cmd_matchday():
     print("Sent:", msg)
 
 
+# ----------------------------------------------------------------------- Oddset check (Claude on the PC)
+def cmd_odds_pending():
+    """Prints "waiting" (and marks the request as being checked) or "none"."""
+    req = (feed() or {}).get("odds_request")
+    if req:
+        st, t = req.get("status"), parse(req.get("checking_at") or req.get("requested_at"))
+        if st == "waiting" or (st == "checking" and t and datetime.now(timezone.utc) - t > STALE):
+            update("odds_request", {"status": "checking", "checking_at": now_iso()})
+            print("waiting")
+            return
+    print("none")
+
+
+def cmd_odds_finish(status):
+    summary = " ".join(sys.argv[2:])[:200]
+    update("odds_request", {"status": status, "done_at": now_iso(), "summary": summary})
+    print(status, summary)
+
+
 if __name__ == "__main__":
-    {"check": cmd_check, "done": cmd_done, "failed": cmd_failed, "matchday": cmd_matchday}[sys.argv[1]]()
+    {"check": cmd_check, "done": cmd_done, "failed": cmd_failed, "matchday": cmd_matchday,
+     "odds-pending": cmd_odds_pending, "odds-done": lambda: cmd_odds_finish("done"),
+     "odds-failed": lambda: cmd_odds_finish("failed")}[sys.argv[1]]()

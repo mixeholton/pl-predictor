@@ -7,3 +7,4 @@ __pycache__/
 # private: your phone-notification topic and local folders
 notify_config.json
 local_copies.json
+cloud_config.json

@@ -760,6 +760,7 @@ function priceCheckCard() {
   return `<div class="gw-head"><h2>Oddset price check</h2><span class="sub">${A.oddset_checked ? `Prices read on Oddset ${esc(when(A.oddset_checked))}. Prices move, so check before you bet.` : "No Oddset prices checked yet."}</span></div>
   <div class="card overview">
     <div class="pc-sum" style="padding:12px 14px 0">${n("good") ? `<span class="badge good">✓ ${n("good")} good</span>` : ""}${n("meh") ? `<span class="badge meh">≈ ${n("meh")} borderline</span>` : ""}${n("bad") ? `<span class="badge bad">✗ ${n("bad")} not worth it</span>` : ""}${n("none") ? `<span class="badge none">– ${n("none")} without a price yet</span>` : ""}</div>
+    <div class="refresh-row" style="padding:10px 14px 2px"><button type="button" class="btn" id="req-odds">↻ Check Oddset prices</button><span class="small" id="req-status">${reqText()}</span></div>
     ${priced.length ? priced.map(row).join("") : `<p class="small" style="padding:0 14px">No strong pick has an Oddset price yet.</p>`}
     ${waiting.length ? `<details><summary class="small" style="cursor:pointer;font-weight:600;padding:10px 14px">– ${waiting.length} pick${waiting.length > 1 ? "s" : ""} without an Oddset price yet</summary>${waiting.map(row).join("")}</details>` : ""}
     <div style="padding:4px 14px 12px">
@@ -776,7 +777,6 @@ function strongCard() {
   if (!L.length) return h + `<div class="card"><p class="small" style="margin:0">No strong pick in the next two gameweeks. That's normal in an even round. No pick is better than a weak one.</p></div>`;
   L.sort((a, b) => RANK[pickStatus(a.f, a.s)] - RANK[pickStatus(b.f, b.s)] || a.f.kickoff.localeCompare(b.f.kickoff));
   return h + `<div class="card overview" id="overview">
-    <div class="refresh-row"><span class="small" id="req-status">${reqText()}</span></div>
     <div class="legend-st"><span class="st-good">Good bet: price above what it needs</span><span class="st-meh">Borderline</span><span class="st-bad">Not worth it</span><span class="st-none">No price yet</span></div>
     ${L.map(({ f, s }) => overviewRow(f, s)).join("")}
     <p class="small" style="padding:8px 14px 12px;margin:0">How often each kind of pick came in, last season / this season: ${rules.map(r => `${esc(r.market.toLowerCase())} ${P(r.last_hits, r.last_n)} / ${P(r.this_hits, r.this_n)}`).join(" · ")}. Coming in often isn't the same as a good bet: the colour says whether Oddset pays enough. Not betting advice.</p></div>`;
@@ -864,9 +864,9 @@ function lastChecked() {
 function reqText() {
   const lc = lastChecked();
   const base = lc ? `Oddset prices last checked ${esc(when(lc))}.` : "No Oddset prices checked yet.";
-  if (BET_STATE === "off" || !REQREF) return `${base} Type the price you see on Oddset into the bet slip if it has changed.`;
+  if (BET_STATE === "off" || !REQREF) return `${base} <a href="#bets">Sign in on My bets</a> to use the button.`;
   if (!REQ || !REQ.status) return base;
-  if (REQ.status === "waiting") return `Requested ${esc(when(REQ.requested_at))}. Claude checks within ${REQ_WAIT_MIN} minutes (09–22), refreshes the page and sends you a notification.`;
+  if (REQ.status === "waiting") return `Requested ${esc(when(REQ.requested_at))}. Claude on your PC checks within 30 minutes (09:00–22:30, PC on with the Claude app open), updates the prices here and sends you a notification.`;
   if (REQ.status === "checking") return reqStale() ? `${base} The last check got stuck. Press the button to try again.` : `Claude is checking Oddset now…`;
   if (REQ.status === "done") return `${base}${REQ.summary ? " " + esc(REQ.summary) : ""} Reload the page if the prices look old.`;
   if (REQ.status === "failed") return `${base} The last check didn't work${REQ.summary ? `: ${esc(REQ.summary)}` : ""}. Try again later.`;
