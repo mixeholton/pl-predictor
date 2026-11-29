@@ -50,7 +50,7 @@
   "home": "Espanol",
   "away": "Getafe",
   "kickoff": "2026-11-30T20:00:00Z",
-  "made_at": "2026-11-29T19:43:46.542948Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
   "model": "dc-2",
   "probs": [
    0.439,
@@ -84,6 +84,1146 @@
     "side": "home",
     "fair": 1.38,
     "fair_any": 1.59,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261206-osasuna-elche": {
+  "fpl_id": "laliga-20261206-osasuna-elche",
+  "gw": 15,
+  "home": "Osasuna",
+  "away": "Elche",
+  "kickoff": "2026-12-06T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.447,
+   0.267,
+   0.286
+  ],
+  "model_probs": [
+   0.447,
+   0.267,
+   0.286
+  ],
+  "blend": false,
+  "pick_score": "1-0",
+  "top3": [
+   "1-1",
+   "1-0",
+   "2-1"
+  ],
+  "safe": {
+   "label": "Osasuna win or draw",
+   "p": 0.714
+  },
+  "strong": [
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Osasuna",
+    "p": 0.689,
+    "p_any": 0.599,
+    "tie": 0.13,
+    "side": "home",
+    "fair": 1.45,
+    "fair_any": 1.67,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261206-sevilla-malaga": {
+  "fpl_id": "laliga-20261206-sevilla-malaga",
+  "gw": 15,
+  "home": "Sevilla",
+  "away": "Malaga",
+  "kickoff": "2026-12-06T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.58,
+   0.245,
+   0.175
+  ],
+  "model_probs": [
+   0.58,
+   0.245,
+   0.175
+  ],
+  "blend": false,
+  "pick_score": "1-0",
+  "top3": [
+   "1-0",
+   "1-1",
+   "2-0"
+  ],
+  "safe": {
+   "label": "Sevilla win or draw",
+   "p": 0.825
+  },
+  "strong": [
+   {
+    "key": "result",
+    "market": "Result",
+    "pick": "Sevilla win",
+    "p": 0.58,
+    "p_any": 0.58,
+    "tie": null,
+    "side": null,
+    "fair": 1.72,
+    "fair_any": 1.72,
+    "early": true
+   },
+   {
+    "key": "dc",
+    "market": "Double chance",
+    "pick": "Sevilla or draw",
+    "p": 0.825,
+    "p_any": 0.825,
+    "tie": null,
+    "side": null,
+    "fair": 1.21,
+    "fair_any": 1.21,
+    "early": true
+   },
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Sevilla",
+    "p": 0.84,
+    "p_any": 0.758,
+    "tie": 0.097,
+    "side": "home",
+    "fair": 1.19,
+    "fair_any": 1.32,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Sevilla",
+    "p": 0.747,
+    "p_any": 0.667,
+    "tie": 0.107,
+    "side": "home",
+    "fair": 1.34,
+    "fair_any": 1.5,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261206-alaves-espanol": {
+  "fpl_id": "laliga-20261206-alaves-espanol",
+  "gw": 15,
+  "home": "Alaves",
+  "away": "Espanol",
+  "kickoff": "2026-12-06T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.461,
+   0.285,
+   0.254
+  ],
+  "model_probs": [
+   0.461,
+   0.285,
+   0.254
+  ],
+  "blend": false,
+  "pick_score": "1-0",
+  "top3": [
+   "1-1",
+   "1-0",
+   "0-0"
+  ],
+  "safe": {
+   "label": "Alaves win or draw",
+   "p": 0.746
+  },
+  "strong": [
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Alaves",
+    "p": 0.834,
+    "p_any": 0.753,
+    "tie": 0.097,
+    "side": "home",
+    "fair": 1.2,
+    "fair_any": 1.33,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Alaves",
+    "p": 0.779,
+    "p_any": 0.706,
+    "tie": 0.094,
+    "side": "home",
+    "fair": 1.28,
+    "fair_any": 1.42,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261206-ath-madrid-betis": {
+  "fpl_id": "laliga-20261206-ath-madrid-betis",
+  "gw": 15,
+  "home": "Ath Madrid",
+  "away": "Betis",
+  "kickoff": "2026-12-06T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.563,
+   0.228,
+   0.208
+  ],
+  "model_probs": [
+   0.563,
+   0.228,
+   0.208
+  ],
+  "blend": false,
+  "pick_score": "2-1",
+  "top3": [
+   "1-1",
+   "2-1",
+   "2-0"
+  ],
+  "safe": {
+   "label": "Ath Madrid win or draw",
+   "p": 0.792
+  },
+  "strong": [
+   {
+    "key": "result",
+    "market": "Result",
+    "pick": "Ath Madrid win",
+    "p": 0.563,
+    "p_any": 0.563,
+    "tie": null,
+    "side": null,
+    "fair": 1.78,
+    "fair_any": 1.78,
+    "early": true
+   },
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Ath Madrid",
+    "p": 0.844,
+    "p_any": 0.775,
+    "tie": 0.082,
+    "side": "home",
+    "fair": 1.18,
+    "fair_any": 1.29,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Ath Madrid",
+    "p": 0.878,
+    "p_any": 0.822,
+    "tie": 0.064,
+    "side": "home",
+    "fair": 1.14,
+    "fair_any": 1.22,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261206-santander-la-coruna": {
+  "fpl_id": "laliga-20261206-santander-la-coruna",
+  "gw": 15,
+  "home": "Santander",
+  "away": "La Coruna",
+  "kickoff": "2026-12-06T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.41,
+   0.243,
+   0.347
+  ],
+  "model_probs": [
+   0.41,
+   0.243,
+   0.347
+  ],
+  "blend": false,
+  "pick_score": "2-1",
+  "top3": [
+   "1-1",
+   "2-1",
+   "1-2"
+  ],
+  "safe": {
+   "label": "Santander win or draw",
+   "p": 0.653
+  },
+  "strong": [],
+  "result": null
+ },
+ "laliga-20261206-barcelona-celta": {
+  "fpl_id": "laliga-20261206-barcelona-celta",
+  "gw": 15,
+  "home": "Barcelona",
+  "away": "Celta",
+  "kickoff": "2026-12-06T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.761,
+   0.148,
+   0.091
+  ],
+  "model_probs": [
+   0.761,
+   0.148,
+   0.091
+  ],
+  "blend": false,
+  "pick_score": "2-0",
+  "top3": [
+   "2-0",
+   "3-0",
+   "2-1"
+  ],
+  "safe": null,
+  "strong": [
+   {
+    "key": "result",
+    "market": "Result",
+    "pick": "Barcelona win",
+    "p": 0.761,
+    "p_any": 0.761,
+    "tie": null,
+    "side": null,
+    "fair": 1.31,
+    "fair_any": 1.31,
+    "early": true
+   },
+   {
+    "key": "dc",
+    "market": "Double chance",
+    "pick": "Barcelona or draw",
+    "p": 0.909,
+    "p_any": 0.909,
+    "tie": null,
+    "side": null,
+    "fair": 1.1,
+    "fair_any": 1.1,
+    "early": true
+   },
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Barcelona",
+    "p": 0.951,
+    "p_any": 0.91,
+    "tie": 0.043,
+    "side": "home",
+    "fair": 1.05,
+    "fair_any": 1.1,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Barcelona",
+    "p": 0.924,
+    "p_any": 0.874,
+    "tie": 0.054,
+    "side": "home",
+    "fair": 1.08,
+    "fair_any": 1.14,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261206-getafe-valencia": {
+  "fpl_id": "laliga-20261206-getafe-valencia",
+  "gw": 15,
+  "home": "Getafe",
+  "away": "Valencia",
+  "kickoff": "2026-12-06T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.364,
+   0.328,
+   0.308
+  ],
+  "model_probs": [
+   0.364,
+   0.328,
+   0.308
+  ],
+  "blend": false,
+  "pick_score": "1-0",
+  "top3": [
+   "0-0",
+   "1-1",
+   "1-0"
+  ],
+  "safe": {
+   "label": "Getafe win or draw",
+   "p": 0.692
+  },
+  "strong": [],
+  "result": null
+ },
+ "laliga-20261206-ath-bilbao-real-madrid": {
+  "fpl_id": "laliga-20261206-ath-bilbao-real-madrid",
+  "gw": 15,
+  "home": "Ath Bilbao",
+  "away": "Real Madrid",
+  "kickoff": "2026-12-06T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.249,
+   0.252,
+   0.499
+  ],
+  "model_probs": [
+   0.249,
+   0.252,
+   0.499
+  ],
+  "blend": false,
+  "pick_score": "1-2",
+  "top3": [
+   "1-1",
+   "1-2",
+   "0-1"
+  ],
+  "safe": {
+   "label": "Real Madrid win or draw",
+   "p": 0.751
+  },
+  "strong": [
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Real Madrid",
+    "p": 0.657,
+    "p_any": 0.576,
+    "tie": 0.123,
+    "side": "away",
+    "fair": 1.52,
+    "fair_any": 1.74,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261206-villarreal-sociedad": {
+  "fpl_id": "laliga-20261206-villarreal-sociedad",
+  "gw": 15,
+  "home": "Villarreal",
+  "away": "Sociedad",
+  "kickoff": "2026-12-06T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.616,
+   0.198,
+   0.186
+  ],
+  "model_probs": [
+   0.616,
+   0.198,
+   0.186
+  ],
+  "blend": false,
+  "pick_score": "2-1",
+  "top3": [
+   "2-1",
+   "1-1",
+   "2-0"
+  ],
+  "safe": null,
+  "strong": [
+   {
+    "key": "result",
+    "market": "Result",
+    "pick": "Villarreal win",
+    "p": 0.616,
+    "p_any": 0.616,
+    "tie": null,
+    "side": null,
+    "fair": 1.62,
+    "fair_any": 1.62,
+    "early": true
+   },
+   {
+    "key": "dc",
+    "market": "Double chance",
+    "pick": "Villarreal or draw",
+    "p": 0.814,
+    "p_any": 0.814,
+    "tie": null,
+    "side": null,
+    "fair": 1.23,
+    "fair_any": 1.23,
+    "early": true
+   },
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Villarreal",
+    "p": 0.811,
+    "p_any": 0.732,
+    "tie": 0.097,
+    "side": "home",
+    "fair": 1.23,
+    "fair_any": 1.37,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261206-vallecano-levante": {
+  "fpl_id": "laliga-20261206-vallecano-levante",
+  "gw": 15,
+  "home": "Vallecano",
+  "away": "Levante",
+  "kickoff": "2026-12-06T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.486,
+   0.262,
+   0.251
+  ],
+  "model_probs": [
+   0.486,
+   0.262,
+   0.251
+  ],
+  "blend": false,
+  "pick_score": "1-0",
+  "top3": [
+   "1-1",
+   "1-0",
+   "2-1"
+  ],
+  "safe": {
+   "label": "Vallecano win or draw",
+   "p": 0.749
+  },
+  "strong": [
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Vallecano",
+    "p": 0.822,
+    "p_any": 0.745,
+    "tie": 0.094,
+    "side": "home",
+    "fair": 1.22,
+    "fair_any": 1.34,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Vallecano",
+    "p": 0.736,
+    "p_any": 0.665,
+    "tie": 0.096,
+    "side": "home",
+    "fair": 1.36,
+    "fair_any": 1.5,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261213-espanol-celta": {
+  "fpl_id": "laliga-20261213-espanol-celta",
+  "gw": 16,
+  "home": "Espanol",
+  "away": "Celta",
+  "kickoff": "2026-12-13T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.371,
+   0.304,
+   0.325
+  ],
+  "model_probs": [
+   0.371,
+   0.304,
+   0.325
+  ],
+  "blend": false,
+  "pick_score": "1-0",
+  "top3": [
+   "1-1",
+   "1-0",
+   "0-0"
+  ],
+  "safe": {
+   "label": "Espanol win or draw",
+   "p": 0.675
+  },
+  "strong": [],
+  "result": null
+ },
+ "laliga-20261213-malaga-barcelona": {
+  "fpl_id": "laliga-20261213-malaga-barcelona",
+  "gw": 16,
+  "home": "Malaga",
+  "away": "Barcelona",
+  "kickoff": "2026-12-13T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.084,
+   0.142,
+   0.774
+  ],
+  "model_probs": [
+   0.084,
+   0.142,
+   0.774
+  ],
+  "blend": false,
+  "pick_score": "0-2",
+  "top3": [
+   "0-2",
+   "0-3",
+   "1-2"
+  ],
+  "safe": null,
+  "strong": [
+   {
+    "key": "result",
+    "market": "Result",
+    "pick": "Barcelona win",
+    "p": 0.774,
+    "p_any": 0.774,
+    "tie": null,
+    "side": null,
+    "fair": 1.29,
+    "fair_any": 1.29,
+    "early": true
+   },
+   {
+    "key": "dc",
+    "market": "Double chance",
+    "pick": "Barcelona or draw",
+    "p": 0.916,
+    "p_any": 0.916,
+    "tie": null,
+    "side": null,
+    "fair": 1.09,
+    "fair_any": 1.09,
+    "early": true
+   },
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Barcelona",
+    "p": 0.895,
+    "p_any": 0.832,
+    "tie": 0.07,
+    "side": "away",
+    "fair": 1.12,
+    "fair_any": 1.2,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Barcelona",
+    "p": 0.737,
+    "p_any": 0.664,
+    "tie": 0.099,
+    "side": "away",
+    "fair": 1.36,
+    "fair_any": 1.51,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261213-real-madrid-osasuna": {
+  "fpl_id": "laliga-20261213-real-madrid-osasuna",
+  "gw": 16,
+  "home": "Real Madrid",
+  "away": "Osasuna",
+  "kickoff": "2026-12-13T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.741,
+   0.164,
+   0.095
+  ],
+  "model_probs": [
+   0.741,
+   0.164,
+   0.095
+  ],
+  "blend": false,
+  "pick_score": "2-0",
+  "top3": [
+   "2-0",
+   "3-0",
+   "2-1"
+  ],
+  "safe": null,
+  "strong": [
+   {
+    "key": "result",
+    "market": "Result",
+    "pick": "Real Madrid win",
+    "p": 0.741,
+    "p_any": 0.741,
+    "tie": null,
+    "side": null,
+    "fair": 1.35,
+    "fair_any": 1.35,
+    "early": true
+   },
+   {
+    "key": "dc",
+    "market": "Double chance",
+    "pick": "Real Madrid or draw",
+    "p": 0.905,
+    "p_any": 0.905,
+    "tie": null,
+    "side": null,
+    "fair": 1.1,
+    "fair_any": 1.1,
+    "early": true
+   },
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Real Madrid",
+    "p": 0.942,
+    "p_any": 0.898,
+    "tie": 0.047,
+    "side": "home",
+    "fair": 1.06,
+    "fair_any": 1.11,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Real Madrid",
+    "p": 0.908,
+    "p_any": 0.855,
+    "tie": 0.058,
+    "side": "home",
+    "fair": 1.1,
+    "fair_any": 1.17,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261213-la-coruna-ath-bilbao": {
+  "fpl_id": "laliga-20261213-la-coruna-ath-bilbao",
+  "gw": 16,
+  "home": "La Coruna",
+  "away": "Ath Bilbao",
+  "kickoff": "2026-12-13T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.34,
+   0.287,
+   0.373
+  ],
+  "model_probs": [
+   0.34,
+   0.287,
+   0.373
+  ],
+  "blend": false,
+  "pick_score": "0-1",
+  "top3": [
+   "1-1",
+   "0-1",
+   "1-0"
+  ],
+  "safe": {
+   "label": "Ath Bilbao win or draw",
+   "p": 0.66
+  },
+  "strong": [],
+  "result": null
+ },
+ "laliga-20261213-levante-alaves": {
+  "fpl_id": "laliga-20261213-levante-alaves",
+  "gw": 16,
+  "home": "Levante",
+  "away": "Alaves",
+  "kickoff": "2026-12-13T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.411,
+   0.265,
+   0.324
+  ],
+  "model_probs": [
+   0.411,
+   0.265,
+   0.324
+  ],
+  "blend": false,
+  "pick_score": "2-1",
+  "top3": [
+   "1-1",
+   "2-1",
+   "1-0"
+  ],
+  "safe": {
+   "label": "Levante win or draw",
+   "p": 0.676
+  },
+  "strong": [],
+  "result": null
+ },
+ "laliga-20261213-elche-sevilla": {
+  "fpl_id": "laliga-20261213-elche-sevilla",
+  "gw": 16,
+  "home": "Elche",
+  "away": "Sevilla",
+  "kickoff": "2026-12-13T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.432,
+   0.271,
+   0.297
+  ],
+  "model_probs": [
+   0.432,
+   0.271,
+   0.297
+  ],
+  "blend": false,
+  "pick_score": "1-0",
+  "top3": [
+   "1-1",
+   "1-0",
+   "2-1"
+  ],
+  "safe": {
+   "label": "Elche win or draw",
+   "p": 0.703
+  },
+  "strong": [],
+  "result": null
+ },
+ "laliga-20261213-villarreal-vallecano": {
+  "fpl_id": "laliga-20261213-villarreal-vallecano",
+  "gw": 16,
+  "home": "Villarreal",
+  "away": "Vallecano",
+  "kickoff": "2026-12-13T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.583,
+   0.232,
+   0.185
+  ],
+  "model_probs": [
+   0.583,
+   0.232,
+   0.185
+  ],
+  "blend": false,
+  "pick_score": "1-0",
+  "top3": [
+   "1-1",
+   "1-0",
+   "2-0"
+  ],
+  "safe": {
+   "label": "Villarreal win or draw",
+   "p": 0.815
+  },
+  "strong": [
+   {
+    "key": "result",
+    "market": "Result",
+    "pick": "Villarreal win",
+    "p": 0.583,
+    "p_any": 0.583,
+    "tie": null,
+    "side": null,
+    "fair": 1.72,
+    "fair_any": 1.72,
+    "early": true
+   },
+   {
+    "key": "dc",
+    "market": "Double chance",
+    "pick": "Villarreal or draw",
+    "p": 0.815,
+    "p_any": 0.815,
+    "tie": null,
+    "side": null,
+    "fair": 1.23,
+    "fair_any": 1.23,
+    "early": true
+   },
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Villarreal",
+    "p": 0.745,
+    "p_any": 0.662,
+    "tie": 0.112,
+    "side": "home",
+    "fair": 1.34,
+    "fair_any": 1.51,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Villarreal",
+    "p": 0.702,
+    "p_any": 0.635,
+    "tie": 0.095,
+    "side": "home",
+    "fair": 1.43,
+    "fair_any": 1.57,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261213-betis-santander": {
+  "fpl_id": "laliga-20261213-betis-santander",
+  "gw": 16,
+  "home": "Betis",
+  "away": "Santander",
+  "kickoff": "2026-12-13T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.694,
+   0.165,
+   0.141
+  ],
+  "model_probs": [
+   0.694,
+   0.165,
+   0.141
+  ],
+  "blend": false,
+  "pick_score": "2-1",
+  "top3": [
+   "2-1",
+   "3-1",
+   "2-0"
+  ],
+  "safe": null,
+  "strong": [
+   {
+    "key": "result",
+    "market": "Result",
+    "pick": "Betis win",
+    "p": 0.694,
+    "p_any": 0.694,
+    "tie": null,
+    "side": null,
+    "fair": 1.44,
+    "fair_any": 1.44,
+    "early": true
+   },
+   {
+    "key": "dc",
+    "market": "Double chance",
+    "pick": "Betis or draw",
+    "p": 0.859,
+    "p_any": 0.859,
+    "tie": null,
+    "side": null,
+    "fair": 1.16,
+    "fair_any": 1.16,
+    "early": true
+   },
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Betis",
+    "p": 0.855,
+    "p_any": 0.794,
+    "tie": 0.071,
+    "side": "home",
+    "fair": 1.17,
+    "fair_any": 1.26,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Betis",
+    "p": 0.834,
+    "p_any": 0.777,
+    "tie": 0.068,
+    "side": "home",
+    "fair": 1.2,
+    "fair_any": 1.29,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261213-sociedad-getafe": {
+  "fpl_id": "laliga-20261213-sociedad-getafe",
+  "gw": 16,
+  "home": "Sociedad",
+  "away": "Getafe",
+  "kickoff": "2026-12-13T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.518,
+   0.264,
+   0.217
+  ],
+  "model_probs": [
+   0.518,
+   0.264,
+   0.217
+  ],
+  "blend": false,
+  "pick_score": "1-0",
+  "top3": [
+   "1-1",
+   "1-0",
+   "2-0"
+  ],
+  "safe": {
+   "label": "Sociedad win or draw",
+   "p": 0.783
+  },
+  "strong": [
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Sociedad",
+    "p": 0.836,
+    "p_any": 0.752,
+    "tie": 0.1,
+    "side": "home",
+    "fair": 1.2,
+    "fair_any": 1.33,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Sociedad",
+    "p": 0.849,
+    "p_any": 0.785,
+    "tie": 0.075,
+    "side": "home",
+    "fair": 1.18,
+    "fair_any": 1.27,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "laliga-20261213-ath-madrid-valencia": {
+  "fpl_id": "laliga-20261213-ath-madrid-valencia",
+  "gw": 16,
+  "home": "Ath Madrid",
+  "away": "Valencia",
+  "kickoff": "2026-12-13T11:00:59Z",
+  "made_at": "2026-11-29T20:11:36.595681Z",
+  "model": "dc-2",
+  "probs": [
+   0.62,
+   0.226,
+   0.154
+  ],
+  "model_probs": [
+   0.62,
+   0.226,
+   0.154
+  ],
+  "blend": false,
+  "pick_score": "1-0",
+  "top3": [
+   "1-0",
+   "2-0",
+   "1-1"
+  ],
+  "safe": null,
+  "strong": [
+   {
+    "key": "result",
+    "market": "Result",
+    "pick": "Ath Madrid win",
+    "p": 0.62,
+    "p_any": 0.62,
+    "tie": null,
+    "side": null,
+    "fair": 1.61,
+    "fair_any": 1.61,
+    "early": true
+   },
+   {
+    "key": "dc",
+    "market": "Double chance",
+    "pick": "Ath Madrid or draw",
+    "p": 0.846,
+    "p_any": 0.846,
+    "tie": null,
+    "side": null,
+    "fair": 1.18,
+    "fair_any": 1.18,
+    "early": true
+   },
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Ath Madrid",
+    "p": 0.924,
+    "p_any": 0.866,
+    "tie": 0.063,
+    "side": "home",
+    "fair": 1.08,
+    "fair_any": 1.15,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Ath Madrid",
+    "p": 0.872,
+    "p_any": 0.812,
+    "tie": 0.069,
+    "side": "home",
+    "fair": 1.15,
+    "fair_any": 1.23,
     "early": false
    }
   ],
