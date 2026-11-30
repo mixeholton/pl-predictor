@@ -1,6 +1,6 @@
 {
  "about": "Oddset odds and match links, read by hand on danskespil.dk when the user asked. A snapshot: prices change and nothing updates this file automatically (Danske Spil's terms forbid robots). Corners markets ('Hjørne' tab) only open on match day; Oddset has no 'which team gets more shots on target' market.",
- "checked_at": "2026-11-29T23:04:20Z",
+ "checked_at": "2026-11-30T21:53:53Z",
  "competition_url": "https://danskespil.dk/oddset/sports/competition/14853/fodbold/england/england-premier-league/matches",
  "events": {
   "Liverpool|Man United": {
@@ -64,185 +64,310 @@
   },
   "Coventry|Ipswich": {
    "url": "https://danskespil.dk/oddset/sports/event/10505264/fodbold/england/england-premier-league/coventry-ipswich",
-   "corners": {
-    "1": 1.73,
-    "X": 6.75,
-    "2": 2.54
+   "result": {
+    "1": 2.37,
+    "X": 3.5,
+    "2": 2.9
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "dc": {
+    "1X": 1.43,
+    "X2": 1.57,
+    "12": 1.31
+   },
+   "corners": {
+    "1": 1.78,
+    "X": 6.75,
+    "2": 2.43
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Hull|Nott'm Forest": {
-   "url": "https://danskespil.dk/oddset/sports/event/10505251/fodbold/england/england-premier-league/hull-nottingham-forest"
+   "url": "https://danskespil.dk/oddset/sports/event/10505251/fodbold/england/england-premier-league/hull-nottingham-forest",
+   "result": {
+    "1": 3.95,
+    "X": 3.55,
+    "2": 1.93
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Liverpool|Sunderland": {
    "url": "https://danskespil.dk/oddset/sports/event/10505252/fodbold/england/england-premier-league/liverpool-sunderland",
    "result": {
-    "1": 1.32,
+    "1": 1.31,
     "X": 5.5,
-    "2": 8.5
+    "2": 8.75
    },
    "dc": {
     "1X": 1.08,
-    "X2": 3.25,
-    "12": 1.16
+    "X2": 3.4,
+    "12": 1.14
    },
    "corners": {
     "1": 1.25,
-    "X": 8.5,
+    "X": 8.75,
     "2": 4.75
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Chelsea|Crystal Palace": {
    "url": "https://danskespil.dk/oddset/sports/event/10505248/fodbold/england/england-premier-league/chelsea-crystal-palace",
-   "corners": {
-    "1": 1.37,
-    "X": 7.75,
-    "2": 3.85
+   "result": {
+    "1": 1.59,
+    "X": 4.5,
+    "2": 5.0
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "dc": {
+    "1X": 1.18,
+    "X2": 2.35,
+    "12": 1.22
+   },
+   "corners": {
+    "1": 1.34,
+    "X": 8.0,
+    "2": 4.0
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Man City|Leeds": {
    "url": "https://danskespil.dk/oddset/sports/event/10505247/fodbold/england/england-premier-league/manchester-city-leeds",
    "result": {
-    "1": 1.67,
+    "1": 1.65,
     "X": 4.25,
     "2": 4.75
    },
    "dc": {
-    "1X": 1.2,
+    "1X": 1.18,
     "X2": 2.2,
     "12": 1.23
    },
    "corners": {
-    "1": 1.36,
+    "1": 1.37,
     "X": 7.75,
-    "2": 3.95
+    "2": 3.8
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Brentford|Arsenal": {
    "url": "https://danskespil.dk/oddset/sports/event/10505394/fodbold/england/england-premier-league/brentford-arsenal",
+   "result": {
+    "1": 3.75,
+    "X": 3.65,
+    "2": 1.96
+   },
+   "dc": {
+    "1X": 1.83,
+    "X2": 1.29,
+    "12": 1.29
+   },
    "corners": {
     "1": 2.7,
-    "X": 6.75,
+    "X": 7.0,
     "2": 1.65
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Newcastle|Man United": {
-   "url": "https://danskespil.dk/oddset/sports/event/10505254/fodbold/england/england-premier-league/newcastle-manchester-united"
+   "url": "https://danskespil.dk/oddset/sports/event/10505254/fodbold/england/england-premier-league/newcastle-manchester-united",
+   "result": {
+    "1": 2.3,
+    "X": 3.85,
+    "2": 2.8
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Bournemouth|Brighton": {
    "url": "https://danskespil.dk/oddset/sports/event/10505253/fodbold/england/england-premier-league/bournemouth-brighton",
+   "result": {
+    "1": 2.19,
+    "X": 3.55,
+    "2": 3.15
+   },
+   "dc": {
+    "1X": 1.36,
+    "X2": 1.67,
+    "12": 1.31
+   },
    "corners": {
     "1": 1.81,
     "X": 6.75,
     "2": 2.39
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Aston Villa|Everton": {
    "url": "https://danskespil.dk/oddset/sports/event/10505249/fodbold/england/england-premier-league/aston-villa-everton",
+   "result": {
+    "1": 1.98,
+    "X": 3.7,
+    "2": 3.6
+   },
+   "dc": {
+    "1X": 1.29,
+    "X2": 1.83,
+    "12": 1.29
+   },
    "corners": {
-    "1": 1.57,
+    "1": 1.56,
     "X": 7.0,
     "2": 2.95
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Tottenham|Fulham": {
-   "url": "https://danskespil.dk/oddset/sports/event/10505250/fodbold/england/england-premier-league/tottenham-fulham"
+   "url": "https://danskespil.dk/oddset/sports/event/10505250/fodbold/england/england-premier-league/tottenham-fulham",
+   "result": {
+    "1": 1.73,
+    "X": 3.85,
+    "2": 4.75
+   },
+   "dc": {
+    "1X": 1.2,
+    "X2": 2.1,
+    "12": 1.26
+   },
+   "corners": {
+    "1": 1.49,
+    "X": 7.75,
+    "2": 3.15
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Chelsea|Liverpool": {
-   "url": "https://danskespil.dk/oddset/sports/event/10545418/fodbold/england/england-premier-league/chelsea-liverpool"
+   "url": "https://danskespil.dk/oddset/sports/event/10545418/fodbold/england/england-premier-league/chelsea-liverpool",
+   "result": {
+    "1": 3.05,
+    "X": 3.8,
+    "2": 2.16
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Leeds|Ipswich": {
    "url": "https://danskespil.dk/oddset/sports/event/10546612/fodbold/england/england-premier-league/leeds-ipswich",
    "result": {
-    "1": 1.55,
+    "1": 1.51,
     "X": 4.5,
-    "2": 5.5
+    "2": 6.0
    },
    "dc": {
     "1X": 1.12,
-    "X2": 2.35,
-    "12": 1.2
+    "X2": 2.45,
+    "12": 1.18
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Aston Villa|Crystal Palace": {
    "url": "https://danskespil.dk/oddset/sports/event/10524933/fodbold/england/england-premier-league/aston-villa-crystal-palace",
    "result": {
-    "1": 1.62,
+    "1": 1.63,
     "X": 4.25,
     "2": 5.0
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Man United|Coventry": {
    "url": "https://danskespil.dk/oddset/sports/event/10524931/fodbold/england/england-premier-league/manchester-united-coventry",
    "result": {
-    "1": 1.57,
-    "X": 4.5,
-    "2": 5.25
+    "1": 1.49,
+    "X": 4.75,
+    "2": 5.75
    },
    "dc": {
-    "1X": 1.14,
-    "X2": 2.3,
-    "12": 1.18
+    "1X": 1.12,
+    "X2": 2.5,
+    "12": 1.16
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Bournemouth|Hull": {
    "url": "https://danskespil.dk/oddset/sports/event/10548848/fodbold/england/england-premier-league/bournemouth-hull",
    "result": {
-    "1": 1.4,
+    "1": 1.39,
     "X": 5.0,
-    "2": 7.5
+    "2": 7.25
    },
    "dc": {
     "1X": 1.08,
     "X2": 2.8,
     "12": 1.16
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Nott'm Forest|Brighton": {
-   "url": "https://danskespil.dk/oddset/sports/event/10524921/fodbold/england/england-premier-league/nottingham-forest-brighton"
+   "url": "https://danskespil.dk/oddset/sports/event/10524921/fodbold/england/england-premier-league/nottingham-forest-brighton",
+   "result": {
+    "1": 2.8,
+    "X": 3.5,
+    "2": 2.47
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Brentford|Man City": {
-   "url": "https://danskespil.dk/oddset/sports/event/10545467/fodbold/england/england-premier-league/brentford-manchester-city"
+   "url": "https://danskespil.dk/oddset/sports/event/10545467/fodbold/england/england-premier-league/brentford-manchester-city",
+   "result": {
+    "1": 3.5,
+    "X": 3.9,
+    "2": 1.97
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Newcastle|Sunderland": {
-   "url": "https://danskespil.dk/oddset/sports/event/10524924/fodbold/england/england-premier-league/newcastle-sunderland"
+   "url": "https://danskespil.dk/oddset/sports/event/10524924/fodbold/england/england-premier-league/newcastle-sunderland",
+   "result": {
+    "1": 1.87,
+    "X": 3.7,
+    "2": 4.0
+   },
+   "dc": {
+    "1X": 1.22,
+    "X2": 1.87,
+    "12": 1.26
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Everton|Fulham": {
-   "url": "https://danskespil.dk/oddset/sports/event/10524922/fodbold/england/england-premier-league/everton-fulham"
+   "url": "https://danskespil.dk/oddset/sports/event/10524922/fodbold/england/england-premier-league/everton-fulham",
+   "result": {
+    "1": 2.39,
+    "X": 3.4,
+    "2": 2.95
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Tottenham|Arsenal": {
-   "url": "https://danskespil.dk/oddset/sports/event/10524927/fodbold/england/england-premier-league/tottenham-arsenal"
+   "url": "https://danskespil.dk/oddset/sports/event/10524927/fodbold/england/england-premier-league/tottenham-arsenal",
+   "result": {
+    "1": 3.45,
+    "X": 3.5,
+    "2": 2.11
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Sevilla|Malaga": {
    "url": "https://danskespil.dk/oddset/sports/event/10234023/fodbold/spanien/spanien-la-liga/sevilla-malaga",
    "result": {
-    "1": 1.45,
-    "X": 4.25,
-    "2": 6.25
+    "1": 1.44,
+    "X": 4.5,
+    "2": 6.5
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Alaves|Espanol": {
-   "url": "https://danskespil.dk/oddset/sports/event/10234032/fodbold/spanien/spanien-la-liga/alaves-espanyol"
+   "url": "https://danskespil.dk/oddset/sports/event/10234032/fodbold/spanien/spanien-la-liga/alaves-espanyol",
+   "result": {
+    "1": 1.97,
+    "X": 3.4,
+    "2": 3.95
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Ath Madrid|Betis": {
    "url": "https://danskespil.dk/oddset/sports/event/10234024/fodbold/spanien/spanien-la-liga/atletico-madrid-real-betis",
    "result": {
     "1": 1.6,
     "X": 4.25,
-    "2": 4.75
+    "2": 5.0
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Barcelona|Celta": {
    "url": "https://danskespil.dk/oddset/sports/event/10234031/fodbold/spanien/spanien-la-liga/barcelona-celta-vigo",
@@ -251,59 +376,254 @@
     "X": 10.0,
     "2": 18.0
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Villarreal|Sociedad": {
    "url": "https://danskespil.dk/oddset/sports/event/10234028/fodbold/spanien/spanien-la-liga/villarreal-real-sociedad",
    "result": {
-    "1": 1.76,
+    "1": 1.77,
     "X": 4.25,
     "2": 4.0
    },
    "dc": {
-    "1X": 1.22,
+    "1X": 1.23,
     "X2": 1.98,
     "12": 1.21
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Vallecano|Levante": {
-   "url": "https://danskespil.dk/oddset/sports/event/10234025/fodbold/spanien/spanien-la-liga/rayo-vallecano-levante"
+   "url": "https://danskespil.dk/oddset/sports/event/10234025/fodbold/spanien/spanien-la-liga/rayo-vallecano-levante",
+   "result": {
+    "1": 1.83,
+    "X": 3.8,
+    "2": 4.0
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Osasuna|Elche": {
+   "url": "https://danskespil.dk/oddset/sports/event/10234026/fodbold/spanien/spanien-la-liga/osasuna-elche",
+   "result": {
+    "1": 2.13,
+    "X": 3.45,
+    "2": 3.4
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Santander|La Coruna": {
+   "url": "https://danskespil.dk/oddset/sports/event/10234030/fodbold/spanien/spanien-la-liga/racing-santander-dep-la-coruna",
+   "result": {
+    "1": 2.32,
+    "X": 3.7,
+    "2": 2.85
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Getafe|Valencia": {
+   "url": "https://danskespil.dk/oddset/sports/event/10234027/fodbold/spanien/spanien-la-liga/getafe-valencia",
+   "result": {
+    "1": 2.44,
+    "X": 3.0,
+    "2": 3.25
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Ath Bilbao|Real Madrid": {
+   "url": "https://danskespil.dk/oddset/sports/event/10234029/fodbold/spanien/spanien-la-liga/athletic-bilbao-real-madrid",
+   "result": {
+    "1": 4.75,
+    "X": 4.25,
+    "2": 1.65
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Union Berlin|Hamburg": {
+   "url": "https://danskespil.dk/oddset/sports/event/10452312/fodbold/tyskland/tyskland-1-bundesliga/union-berlin-hamburger-sv",
+   "result": {
+    "1": 2.42,
+    "X": 3.5,
+    "2": 2.85
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Schalke 04|Dortmund": {
+   "url": "https://danskespil.dk/oddset/sports/event/10452352/fodbold/tyskland/tyskland-1-bundesliga/schalke-04-dortmund",
+   "result": {
+    "1": 4.5,
+    "X": 4.0,
+    "2": 1.71
+   },
+   "dc": {
+    "1X": 2.05,
+    "X2": 1.18,
+    "12": 1.22
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Leverkusen|M'gladbach": {
+   "url": "https://danskespil.dk/oddset/sports/event/10452310/fodbold/tyskland/tyskland-1-bundesliga/leverkusen-bmgladbach",
+   "result": {
+    "1": 1.31,
+    "X": 6.25,
+    "2": 7.75
+   },
+   "dc": {
+    "1X": 1.06,
+    "X2": 3.25,
+    "12": 1.11
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Ein Frankfurt|Werder Bremen": {
+   "url": "https://danskespil.dk/oddset/sports/event/10452311/fodbold/tyskland/tyskland-1-bundesliga/frankfurt-werder-bremen",
+   "result": {
+    "1": 2.15,
+    "X": 3.85,
+    "2": 3.05
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "RB Leipzig|Mainz": {
+   "url": "https://danskespil.dk/oddset/sports/event/10452308/fodbold/tyskland/tyskland-1-bundesliga/rb-leipzig-mainz",
+   "result": {
+    "1": 1.58,
+    "X": 4.75,
+    "2": 4.75
+   },
+   "dc": {
+    "1X": 1.16,
+    "X2": 2.3,
+    "12": 1.18
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Elversberg|Stuttgart": {
+   "url": "https://danskespil.dk/oddset/sports/event/10523449/fodbold/tyskland/tyskland-1-bundesliga/sv-07-elversberg-stuttgart",
+   "result": {
+    "1": 3.55,
+    "X": 4.25,
+    "2": 1.88
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Freiburg|Hoffenheim": {
+   "url": "https://danskespil.dk/oddset/sports/event/10452309/fodbold/tyskland/tyskland-1-bundesliga/freiburg-hoffenheim",
+   "result": {
+    "1": 1.89,
+    "X": 3.95,
+    "2": 3.7
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Bayern Munich|Paderborn": {
+   "url": "https://danskespil.dk/oddset/sports/event/10452307/fodbold/tyskland/tyskland-1-bundesliga/bayern-munchen-paderborn",
+   "result": {
+    "1": 1.22,
+    "X": 7.5,
+    "2": 10.0
+   },
+   "dc": {
+    "1X": 1.03,
+    "X2": 4.0,
+    "12": 1.08
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Augsburg|FC Koln": {
+   "url": "https://danskespil.dk/oddset/sports/event/10452313/fodbold/tyskland/tyskland-1-bundesliga/augsburg-fc-koln",
+   "result": {
+    "1": 2.11,
+    "X": 3.85,
+    "2": 3.1
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Genoa|Torino": {
+   "url": "https://danskespil.dk/oddset/sports/event/10522512/fodbold/italien/italien-serie-a/genoa-torino",
+   "result": {
+    "1": 2.3,
+    "X": 3.15,
+    "2": 3.3
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Juventus|Udinese": {
    "url": "https://danskespil.dk/oddset/sports/event/10522584/fodbold/italien/italien-serie-a/juventus-udinese",
    "result": {
-    "1": 1.44,
-    "X": 4.75,
-    "2": 6.75
+    "1": 1.47,
+    "X": 4.5,
+    "2": 6.5
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "dc": {
+    "1X": 1.1,
+    "X2": 2.6,
+    "12": 1.18
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Frosinone|Inter": {
    "url": "https://danskespil.dk/oddset/sports/event/10522511/fodbold/italien/italien-serie-a/frosinone-inter",
    "result": {
     "1": 5.0,
     "X": 5.0,
-    "2": 1.53
+    "2": 1.54
    },
    "dc": {
     "1X": 2.4,
     "X2": 1.16,
     "12": 1.16
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Bologna|Roma": {
+   "url": "https://danskespil.dk/oddset/sports/event/10522517/fodbold/italien/italien-serie-a/bologna-roma",
+   "result": {
+    "1": 4.5,
+    "X": 4.0,
+    "2": 1.72
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Fiorentina|Cagliari": {
-   "url": "https://danskespil.dk/oddset/sports/event/10522523/fodbold/italien/italien-serie-a/fiorentina-cagliari"
+   "url": "https://danskespil.dk/oddset/sports/event/10522523/fodbold/italien/italien-serie-a/fiorentina-cagliari",
+   "result": {
+    "1": 1.66,
+    "X": 4.0,
+    "2": 5.0
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Lazio|Atalanta": {
+   "url": "https://danskespil.dk/oddset/sports/event/10522509/fodbold/italien/italien-serie-a/lazio-atalanta",
+   "result": {
+    "1": 2.04,
+    "X": 3.75,
+    "2": 3.35
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Milan|Parma": {
    "url": "https://danskespil.dk/oddset/sports/event/10522516/fodbold/italien/italien-serie-a/milan-parma",
    "result": {
-    "1": 1.24,
+    "1": 1.23,
     "X": 6.5,
-    "2": 11.0
+    "2": 11.5
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "dc": {
+    "1X": 1.02,
+    "X2": 3.85,
+    "12": 1.1
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
+  },
+  "Venezia|Sassuolo": {
+   "url": "https://danskespil.dk/oddset/sports/event/10522583/fodbold/italien/italien-serie-a/venezia-sassuolo",
+   "result": {
+    "1": 2.29,
+    "X": 3.5,
+    "2": 3.05
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Monza|Como": {
    "url": "https://danskespil.dk/oddset/sports/event/10522508/fodbold/italien/italien-serie-a/monza-como",
@@ -312,49 +632,54 @@
     "X": 5.0,
     "2": 1.42
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "dc": {
+    "1X": 2.75,
+    "X2": 1.1,
+    "12": 1.16
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Napoli|Lecce": {
    "url": "https://danskespil.dk/oddset/sports/event/10522520/fodbold/italien/italien-serie-a/napoli-lecce",
    "result": {
-    "1": 1.37,
+    "1": 1.36,
     "X": 5.25,
     "2": 7.75
    },
    "dc": {
     "1X": 1.06,
-    "X2": 2.9,
+    "X2": 3.0,
     "12": 1.14
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Monaco|Angers": {
    "url": "https://danskespil.dk/oddset/sports/event/10522612/fodbold/frankrig/frankrig-ligue-1/monaco-angers",
    "result": {
-    "1": 1.32,
-    "X": 5.75,
-    "2": 8.5
+    "1": 1.29,
+    "X": 6.0,
+    "2": 9.0
    },
    "dc": {
     "1X": 1.05,
-    "X2": 3.25,
-    "12": 1.12
+    "X2": 3.4,
+    "12": 1.11
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Lens|Le Havre": {
    "url": "https://danskespil.dk/oddset/sports/event/10522615/fodbold/frankrig/frankrig-ligue-1/lens-le-havre",
    "result": {
-    "1": 1.45,
+    "1": 1.41,
     "X": 5.0,
-    "2": 6.25
+    "2": 6.75
    },
    "dc": {
-    "1X": 1.1,
-    "X2": 2.6,
+    "1X": 1.08,
+    "X2": 2.75,
     "12": 1.16
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Paris FC|Le Mans": {
    "url": "https://danskespil.dk/oddset/sports/event/10522614/fodbold/frankrig/frankrig-ligue-1/paris-fc-le-mans-fc",
@@ -368,32 +693,66 @@
     "X2": 2.6,
     "12": 1.16
    },
-   "checked_at": "2026-11-29T23:04:20Z"
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Troyes|Lyon": {
-   "url": "https://danskespil.dk/oddset/sports/event/10522621/fodbold/frankrig/frankrig-ligue-1/troyes-lyon"
+   "url": "https://danskespil.dk/oddset/sports/event/10522621/fodbold/frankrig/frankrig-ligue-1/troyes-lyon",
+   "result": {
+    "1": 3.85,
+    "X": 3.6,
+    "2": 1.93
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Rennes|Brest": {
-   "url": "https://danskespil.dk/oddset/sports/event/10522616/fodbold/frankrig/frankrig-ligue-1/rennes-brest"
+   "url": "https://danskespil.dk/oddset/sports/event/10522616/fodbold/frankrig/frankrig-ligue-1/rennes-brest",
+   "result": {
+    "1": 2.1,
+    "X": 3.6,
+    "2": 3.35
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Lille|Auxerre": {
-   "url": "https://danskespil.dk/oddset/sports/event/10522613/fodbold/frankrig/frankrig-ligue-1/lille-aj-auxerre"
+   "url": "https://danskespil.dk/oddset/sports/event/10522613/fodbold/frankrig/frankrig-ligue-1/lille-aj-auxerre",
+   "result": {
+    "1": 1.56,
+    "X": 4.25,
+    "2": 5.75
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Marseille|Nice": {
-   "url": "https://danskespil.dk/oddset/sports/event/10522617/fodbold/frankrig/frankrig-ligue-1/marseille-nice"
+   "url": "https://danskespil.dk/oddset/sports/event/10522617/fodbold/frankrig/frankrig-ligue-1/marseille-nice",
+   "result": {
+    "1": 1.98,
+    "X": 3.75,
+    "2": 3.55
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Toulouse|Paris SG": {
-   "url": "https://danskespil.dk/oddset/sports/event/10522610/fodbold/frankrig/frankrig-ligue-1/toulouse-paris-sg"
+   "url": "https://danskespil.dk/oddset/sports/event/10522610/fodbold/frankrig/frankrig-ligue-1/toulouse-paris-sg",
+   "result": {
+    "1": 5.5,
+    "X": 4.75,
+    "2": 1.5
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   },
   "Strasbourg|Lorient": {
-   "url": "https://danskespil.dk/oddset/sports/event/10522622/fodbold/frankrig/frankrig-ligue-1/strasbourg-lorient"
+   "url": "https://danskespil.dk/oddset/sports/event/10522622/fodbold/frankrig/frankrig-ligue-1/strasbourg-lorient",
+   "result": {
+    "1": 2.11,
+    "X": 3.4,
+    "2": 3.5
+   },
+   "checked_at": "2026-11-30T21:53:53Z"
   }
  },
  "notes": {
   "pl": [
-   "Tottenham v Fulham (Thursday): Oddset hadn't opened \"Hvem får flest hjørnespark\" yet.",
-   "Saturday's and Sunday's corners picks (incl. Brentford v Man City): Oddset hadn't opened those corners markets yet.",
-   "Newcastle v Sunderland double chance: Oddset only shows the main markets for that game so far.",
+   "Weekend corners picks (Aston Villa, Bournemouth, Leeds, Man United, Man City, Newcastle): Oddset hasn't opened those corners markets yet.",
    "\"More shots on target\" picks: Oddset has no such market."
   ],
   "laliga": [
@@ -402,17 +761,16 @@
    "Barcelona or draw: Oddset doesn't offer that double chance (1X is closed)."
   ],
   "bundesliga": [
-   "Oddset doesn't list next weekend's Bundesliga games yet, so nothing could be read."
+   "Corners picks: Oddset hasn't opened \"most corners\" markets for the weekend yet (Bayern v Paderborn only has corner totals)."
   ],
   "seriea": [
-   "Corners picks: Oddset hasn't opened corners markets for the weekend yet.",
-   "Juventus v Udinese and Milan v Parma double chance: Oddset only shows the main markets for those games so far."
+   "Corners picks: Oddset hasn't opened corners markets for the weekend yet."
   ],
   "ligue1": [
    "Corners picks: Oddset hasn't opened corners markets for the weekend yet."
   ],
   "superliga": [
-   "No strong result, double chance or corners picks in the next 8 days."
+   "No Superliga fixtures in the next 8 days."
   ]
  },
  "competitions": {
@@ -420,7 +778,7 @@
   "laliga": "https://danskespil.dk/oddset/sports/competition/16752/fodbold/spanien/spanien-la-liga/matches",
   "seriea": "https://danskespil.dk/oddset/sports/competition/17167/fodbold/italien/italien-serie-a/matches",
   "superliga": "https://danskespil.dk/oddset/sports/competition/23746/fodbold/danmark/danmark-superligaen/matches",
-  "bundesliga": null,
+  "bundesliga": "https://danskespil.dk/oddset/sports/competition/14971/fodbold/tyskland/tyskland-1-bundesliga/matches",
   "ligue1": "https://danskespil.dk/oddset/sports/competition/16618/fodbold/frankrig/frankrig-ligue-1/matches"
  }
 }
