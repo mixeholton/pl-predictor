@@ -943,7 +943,7 @@
   "home": "Coventry",
   "away": "Ipswich",
   "kickoff": "2026-12-01T20:00:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.418,
@@ -988,17 +988,17 @@
   "home": "Chelsea",
   "away": "Crystal Palace",
   "kickoff": "2026-12-02T19:30:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
-   0.516,
+   0.518,
    0.237,
-   0.246
+   0.245
   ],
   "model_probs": [
-   0.516,
+   0.518,
    0.237,
-   0.246
+   0.245
   ],
   "blend": false,
   "pick_score": "2-1",
@@ -1009,7 +1009,7 @@
   ],
   "safe": {
    "label": "Chelsea win or draw",
-   "p": 0.754
+   "p": 0.755
   },
   "strong": [
    {
@@ -1045,7 +1045,7 @@
   "home": "Hull",
   "away": "Nott'm Forest",
   "kickoff": "2026-12-02T19:30:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.281,
@@ -1090,7 +1090,7 @@
   "home": "Liverpool",
   "away": "Sunderland",
   "kickoff": "2026-12-02T19:30:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.65,
@@ -1168,7 +1168,7 @@
   "home": "Man City",
   "away": "Leeds",
   "kickoff": "2026-12-02T19:30:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.572,
@@ -1249,7 +1249,7 @@
   "home": "Aston Villa",
   "away": "Everton",
   "kickoff": "2026-12-02T20:15:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.497,
@@ -1294,7 +1294,7 @@
   "home": "Bournemouth",
   "away": "Brighton",
   "kickoff": "2026-12-02T20:15:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.45,
@@ -1339,7 +1339,7 @@
   "home": "Brentford",
   "away": "Arsenal",
   "kickoff": "2026-12-02T20:15:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.279,
@@ -1396,7 +1396,7 @@
   "home": "Newcastle",
   "away": "Man United",
   "kickoff": "2026-12-02T20:15:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.465,
@@ -1428,7 +1428,7 @@
   "home": "Tottenham",
   "away": "Fulham",
   "kickoff": "2026-12-03T20:00:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.416,
@@ -1485,7 +1485,7 @@
   "home": "Chelsea",
   "away": "Liverpool",
   "kickoff": "2026-12-05T12:30:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.304,
@@ -1517,7 +1517,7 @@
   "home": "Aston Villa",
   "away": "Crystal Palace",
   "kickoff": "2026-12-05T15:00:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.561,
@@ -1586,7 +1586,7 @@
   "home": "Bournemouth",
   "away": "Hull",
   "kickoff": "2026-12-05T15:00:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.605,
@@ -1664,7 +1664,7 @@
   "home": "Leeds",
   "away": "Ipswich",
   "kickoff": "2026-12-05T15:00:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.64,
@@ -1742,7 +1742,7 @@
   "home": "Man United",
   "away": "Coventry",
   "kickoff": "2026-12-05T15:00:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.62,
@@ -1820,7 +1820,7 @@
   "home": "Nott'm Forest",
   "away": "Brighton",
   "kickoff": "2026-12-05T17:30:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.404,
@@ -1852,7 +1852,7 @@
   "home": "Brentford",
   "away": "Man City",
   "kickoff": "2026-12-05T20:00:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.324,
@@ -1909,7 +1909,7 @@
   "home": "Everton",
   "away": "Fulham",
   "kickoff": "2026-12-06T14:00:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.401,
@@ -1941,7 +1941,7 @@
   "home": "Newcastle",
   "away": "Sunderland",
   "kickoff": "2026-12-06T14:00:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.541,
@@ -2010,7 +2010,7 @@
   "home": "Tottenham",
   "away": "Arsenal",
   "kickoff": "2026-12-06T16:30:00Z",
-  "made_at": "2026-11-30T20:34:09.931846Z",
+  "made_at": "2026-11-30T22:04:35.349817Z",
   "model": "dc-2",
   "probs": [
    0.241,
