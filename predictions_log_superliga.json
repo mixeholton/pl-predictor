@@ -29,6 +29,15 @@
    "p": 0.733
   },
   "strong": [],
-  "result": null
+  "result": {
+   "score": "2-1",
+   "outcome": 0,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.379,
+   "provisional": false,
+   "strong": []
+  }
  }
 }
