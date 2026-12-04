@@ -143,7 +143,7 @@
   "home": "Osasuna",
   "away": "Elche",
   "kickoff": "2026-12-06T13:00:00Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.463,
@@ -326,7 +326,7 @@
   "home": "Ath Madrid",
   "away": "Betis",
   "kickoff": "2026-12-06T20:00:00Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.574,
@@ -530,7 +530,7 @@
   "home": "Getafe",
   "away": "Valencia",
   "kickoff": "2026-12-06T17:30:00Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.37,
@@ -562,7 +562,7 @@
   "home": "Ath Bilbao",
   "away": "Real Madrid",
   "kickoff": "2026-12-06T15:15:00Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.204,
@@ -572,7 +572,7 @@
   "model_probs": [
    0.246,
    0.247,
-   0.508
+   0.507
   ],
   "blend": true,
   "pick_score": "1-2",
@@ -742,7 +742,7 @@
   "home": "Espanol",
   "away": "Celta",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.366,
@@ -774,7 +774,7 @@
   "home": "Malaga",
   "away": "Barcelona",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.072,
@@ -852,7 +852,7 @@
   "home": "Real Madrid",
   "away": "Osasuna",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.725,
@@ -930,7 +930,7 @@
   "home": "La Coruna",
   "away": "Ath Bilbao",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.322,
@@ -962,7 +962,7 @@
   "home": "Levante",
   "away": "Alaves",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.378,
@@ -994,7 +994,7 @@
   "home": "Elche",
   "away": "Sevilla",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.411,
@@ -1026,7 +1026,7 @@
   "home": "Villarreal",
   "away": "Vallecano",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.565,
@@ -1107,7 +1107,7 @@
   "home": "Betis",
   "away": "Santander",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.652,
@@ -1185,7 +1185,7 @@
   "home": "Sociedad",
   "away": "Getafe",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.495,
@@ -1242,7 +1242,7 @@
   "home": "Ath Madrid",
   "away": "Valencia",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.616,
@@ -1582,7 +1582,7 @@
   "home": "Alaves",
   "away": "Espanol",
   "kickoff": "2026-12-04T20:00:00Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.473,
@@ -1639,7 +1639,7 @@
   "home": "Santander",
   "away": "La Coruna",
   "kickoff": "2026-12-05T13:00:00Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.424,
@@ -1684,7 +1684,7 @@
   "home": "Vallecano",
   "away": "Levante",
   "kickoff": "2026-12-05T15:15:00Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.515,
@@ -1741,7 +1741,7 @@
   "home": "Villarreal",
   "away": "Sociedad",
   "kickoff": "2026-12-05T17:30:00Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.569,
@@ -1798,7 +1798,7 @@
   "home": "Barcelona",
   "away": "Celta",
   "kickoff": "2026-12-05T20:00:00Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.79,
@@ -1876,7 +1876,7 @@
   "home": "Sevilla",
   "away": "Malaga",
   "kickoff": "2026-12-07T20:00:00Z",
-  "made_at": "2026-12-04T15:11:18.768666Z",
+  "made_at": "2026-12-04T16:29:50.246616Z",
   "model": "dc-2",
   "probs": [
    0.634,
