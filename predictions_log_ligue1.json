@@ -118,20 +118,20 @@
   "gw": 13,
   "home": "Monaco",
   "away": "Angers",
-  "kickoff": "2026-12-05T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "kickoff": "2026-12-05T19:45:00Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
-   0.636,
-   0.209,
-   0.155
+   0.699,
+   0.187,
+   0.114
   ],
   "model_probs": [
    0.636,
    0.209,
    0.155
   ],
-  "blend": false,
+  "blend": true,
   "pick_score": "2-0",
   "top3": [
    "2-0",
@@ -144,25 +144,25 @@
     "key": "result",
     "market": "Result",
     "pick": "Monaco win",
-    "p": 0.636,
-    "p_any": 0.636,
+    "p": 0.699,
+    "p_any": 0.699,
     "tie": null,
     "side": null,
-    "fair": 1.57,
-    "fair_any": 1.57,
-    "early": true
+    "fair": 1.43,
+    "fair_any": 1.43,
+    "early": false
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Monaco or draw",
-    "p": 0.845,
-    "p_any": 0.845,
+    "p": 0.886,
+    "p_any": 0.886,
     "tie": null,
     "side": null,
-    "fair": 1.18,
-    "fair_any": 1.18,
-    "early": true
+    "fair": 1.13,
+    "fair_any": 1.13,
+    "early": false
    },
    {
     "key": "sot",
@@ -196,25 +196,25 @@
   "gw": 13,
   "home": "Lens",
   "away": "Le Havre",
-  "kickoff": "2026-12-05T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "kickoff": "2026-12-05T19:45:00Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
-   0.661,
-   0.191,
-   0.148
+   0.691,
+   0.181,
+   0.127
   ],
   "model_probs": [
    0.661,
    0.191,
    0.148
   ],
-  "blend": false,
+  "blend": true,
   "pick_score": "2-0",
   "top3": [
    "2-0",
    "2-1",
-   "1-1"
+   "1-0"
   ],
   "safe": null,
   "strong": [
@@ -222,25 +222,25 @@
     "key": "result",
     "market": "Result",
     "pick": "Lens win",
-    "p": 0.661,
-    "p_any": 0.661,
+    "p": 0.691,
+    "p_any": 0.691,
     "tie": null,
     "side": null,
-    "fair": 1.51,
-    "fair_any": 1.51,
-    "early": true
+    "fair": 1.45,
+    "fair_any": 1.45,
+    "early": false
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Lens or draw",
-    "p": 0.852,
-    "p_any": 0.852,
+    "p": 0.872,
+    "p_any": 0.872,
     "tie": null,
     "side": null,
-    "fair": 1.17,
-    "fair_any": 1.17,
-    "early": true
+    "fair": 1.15,
+    "fair_any": 1.15,
+    "early": false
    },
    {
     "key": "sot",
@@ -274,31 +274,55 @@
   "gw": 13,
   "home": "Lille",
   "away": "Auxerre",
-  "kickoff": "2026-12-05T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "kickoff": "2026-12-05T16:15:00Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
-   0.534,
-   0.261,
-   0.204
+   0.594,
+   0.245,
+   0.16
   ],
   "model_probs": [
    0.534,
    0.261,
-   0.204
+   0.205
   ],
-  "blend": false,
+  "blend": true,
   "pick_score": "1-0",
   "top3": [
    "1-0",
-   "1-1",
-   "2-0"
+   "2-0",
+   "1-1"
   ],
   "safe": {
    "label": "Lille win or draw",
-   "p": 0.796
+   "p": 0.84
   },
   "strong": [
+   {
+    "key": "result",
+    "market": "Result",
+    "pick": "Lille win",
+    "p": 0.594,
+    "p_any": 0.594,
+    "tie": null,
+    "side": null,
+    "fair": 1.68,
+    "fair_any": 1.68,
+    "early": false
+   },
+   {
+    "key": "dc",
+    "market": "Double chance",
+    "pick": "Lille or draw",
+    "p": 0.839,
+    "p_any": 0.839,
+    "tie": null,
+    "side": null,
+    "fair": 1.19,
+    "fair_any": 1.19,
+    "early": false
+   },
    {
     "key": "sot",
     "market": "More shots on target",
@@ -502,20 +526,20 @@
   "gw": 13,
   "home": "Strasbourg",
   "away": "Lorient",
-  "kickoff": "2026-12-05T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "kickoff": "2026-12-05T19:45:00Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
-   0.46,
-   0.256,
-   0.284
+   0.468,
+   0.255,
+   0.277
   ],
   "model_probs": [
    0.46,
    0.256,
    0.284
   ],
-  "blend": false,
+  "blend": true,
   "pick_score": "1-0",
   "top3": [
    "1-1",
@@ -524,7 +548,7 @@
   ],
   "safe": {
    "label": "Strasbourg win or draw",
-   "p": 0.716
+   "p": 0.723
   },
   "strong": [
    {
@@ -559,54 +583,51 @@
   "gw": 13,
   "home": "Paris FC",
   "away": "Le Mans",
-  "kickoff": "2026-12-05T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "kickoff": "2026-12-05T19:45:00Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
-   0.595,
-   0.214,
-   0.19
+   0.629,
+   0.205,
+   0.166
   ],
   "model_probs": [
    0.595,
    0.214,
    0.19
   ],
-  "blend": false,
+  "blend": true,
   "pick_score": "2-1",
   "top3": [
-   "1-1",
    "2-1",
-   "2-0"
+   "2-0",
+   "1-1"
   ],
-  "safe": {
-   "label": "Paris FC win or draw",
-   "p": 0.81
-  },
+  "safe": null,
   "strong": [
    {
     "key": "result",
     "market": "Result",
     "pick": "Paris FC win",
-    "p": 0.595,
-    "p_any": 0.595,
+    "p": 0.629,
+    "p_any": 0.629,
     "tie": null,
     "side": null,
-    "fair": 1.68,
-    "fair_any": 1.68,
-    "early": true
+    "fair": 1.59,
+    "fair_any": 1.59,
+    "early": false
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Paris FC or draw",
-    "p": 0.809,
-    "p_any": 0.809,
+    "p": 0.834,
+    "p_any": 0.834,
     "tie": null,
     "side": null,
-    "fair": 1.24,
-    "fair_any": 1.24,
-    "early": true
+    "fair": 1.2,
+    "fair_any": 1.2,
+    "early": false
    },
    {
     "key": "sot",
@@ -641,7 +662,7 @@
   "home": "Nice",
   "away": "Lens",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
    0.312,
@@ -673,7 +694,7 @@
   "home": "Paris SG",
   "away": "Paris FC",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
    0.592,
@@ -754,7 +775,7 @@
   "home": "Angers",
   "away": "Strasbourg",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
    0.264,
@@ -783,11 +804,11 @@
     "market": "More shots on target",
     "pick": "Strasbourg",
     "p": 0.761,
-    "p_any": 0.683,
+    "p_any": 0.682,
     "tie": 0.103,
     "side": "away",
     "fair": 1.31,
-    "fair_any": 1.46,
+    "fair_any": 1.47,
     "early": false
    }
   ],
@@ -799,7 +820,7 @@
   "home": "Brest",
   "away": "Troyes",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
    0.562,
@@ -868,7 +889,7 @@
   "home": "Le Havre",
   "away": "Le Mans",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
    0.395,
@@ -913,7 +934,7 @@
   "home": "Rennes",
   "away": "Monaco",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
    0.424,
@@ -958,7 +979,7 @@
   "home": "Lorient",
   "away": "Lille",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
    0.368,
@@ -990,7 +1011,7 @@
   "home": "Auxerre",
   "away": "Toulouse",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
    0.329,
@@ -1022,7 +1043,7 @@
   "home": "Lyon",
   "away": "Marseille",
   "kickoff": "2026-12-13T19:45:00Z",
-  "made_at": "2026-12-03T09:32:03.665016Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
   "model": "dc-2",
   "probs": [
    0.489,
@@ -1046,6 +1067,246 @@
    "p": 0.721
   },
   "strong": [],
+  "result": null
+ },
+ "ligue1-20261204-toulouse-paris-sg": {
+  "fpl_id": "ligue1-20261204-toulouse-paris-sg",
+  "gw": 13,
+  "home": "Toulouse",
+  "away": "Paris SG",
+  "kickoff": "2026-12-04T19:45:00Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
+  "model": "dc-2",
+  "probs": [
+   0.184,
+   0.216,
+   0.6
+  ],
+  "model_probs": [
+   0.255,
+   0.236,
+   0.51
+  ],
+  "blend": true,
+  "pick_score": "1-2",
+  "top3": [
+   "1-1",
+   "1-2",
+   "0-2"
+  ],
+  "safe": {
+   "label": "Paris SG win or draw",
+   "p": 0.816
+  },
+  "strong": [
+   {
+    "key": "result",
+    "market": "Result",
+    "pick": "Paris SG win",
+    "p": 0.6,
+    "p_any": 0.6,
+    "tie": null,
+    "side": null,
+    "fair": 1.67,
+    "fair_any": 1.67,
+    "early": false
+   },
+   {
+    "key": "dc",
+    "market": "Double chance",
+    "pick": "Paris SG or draw",
+    "p": 0.816,
+    "p_any": 0.816,
+    "tie": null,
+    "side": null,
+    "fair": 1.23,
+    "fair_any": 1.23,
+    "early": false
+   },
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Paris SG",
+    "p": 0.729,
+    "p_any": 0.651,
+    "tie": 0.107,
+    "side": "away",
+    "fair": 1.37,
+    "fair_any": 1.54,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Paris SG",
+    "p": 0.755,
+    "p_any": 0.679,
+    "tie": 0.101,
+    "side": "away",
+    "fair": 1.32,
+    "fair_any": 1.47,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "ligue1-20261206-troyes-lyon": {
+  "fpl_id": "ligue1-20261206-troyes-lyon",
+  "gw": 13,
+  "home": "Troyes",
+  "away": "Lyon",
+  "kickoff": "2026-12-06T14:00:00Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
+  "model": "dc-2",
+  "probs": [
+   0.264,
+   0.259,
+   0.477
+  ],
+  "model_probs": [
+   0.274,
+   0.261,
+   0.465
+  ],
+  "blend": true,
+  "pick_score": "0-1",
+  "top3": [
+   "1-1",
+   "0-1",
+   "1-2"
+  ],
+  "safe": {
+   "label": "Lyon win or draw",
+   "p": 0.736
+  },
+  "strong": [
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Troyes",
+    "p": 0.844,
+    "p_any": 0.782,
+    "tie": 0.074,
+    "side": "home",
+    "fair": 1.18,
+    "fair_any": 1.28,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "ligue1-20261206-rennes-brest": {
+  "fpl_id": "ligue1-20261206-rennes-brest",
+  "gw": 13,
+  "home": "Rennes",
+  "away": "Brest",
+  "kickoff": "2026-12-06T16:15:00Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
+  "model": "dc-2",
+  "probs": [
+   0.48,
+   0.22,
+   0.3
+  ],
+  "model_probs": [
+   0.469,
+   0.221,
+   0.31
+  ],
+  "blend": true,
+  "pick_score": "2-1",
+  "top3": [
+   "1-1",
+   "2-1",
+   "2-2"
+  ],
+  "safe": {
+   "label": "Rennes win or draw",
+   "p": 0.7
+  },
+  "strong": [
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Rennes",
+    "p": 0.713,
+    "p_any": 0.634,
+    "tie": 0.111,
+    "side": "home",
+    "fair": 1.4,
+    "fair_any": 1.58,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Rennes",
+    "p": 0.89,
+    "p_any": 0.839,
+    "tie": 0.057,
+    "side": "home",
+    "fair": 1.12,
+    "fair_any": 1.19,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "ligue1-20261206-marseille-nice": {
+  "fpl_id": "ligue1-20261206-marseille-nice",
+  "gw": 13,
+  "home": "Marseille",
+  "away": "Nice",
+  "kickoff": "2026-12-06T19:45:00Z",
+  "made_at": "2026-12-04T15:11:18.768666Z",
+  "model": "dc-2",
+  "probs": [
+   0.502,
+   0.222,
+   0.276
+  ],
+  "model_probs": [
+   0.523,
+   0.219,
+   0.258
+  ],
+  "blend": true,
+  "pick_score": "2-1",
+  "top3": [
+   "1-1",
+   "2-1",
+   "1-2"
+  ],
+  "safe": {
+   "label": "Marseille win or draw",
+   "p": 0.724
+  },
+  "strong": [
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Marseille",
+    "p": 0.754,
+    "p_any": 0.678,
+    "tie": 0.101,
+    "side": "home",
+    "fair": 1.33,
+    "fair_any": 1.47,
+    "early": false
+   },
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Marseille",
+    "p": 0.717,
+    "p_any": 0.645,
+    "tie": 0.1,
+    "side": "home",
+    "fair": 1.4,
+    "fair_any": 1.55,
+    "early": false
+   }
+  ],
   "result": null
  }
 }
