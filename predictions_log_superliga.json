@@ -103,7 +103,7 @@
   "home": "Midtjylland",
   "away": "Silkeborg",
   "kickoff": "2026-12-06T13:00:00Z",
-  "made_at": "2026-12-04T20:46:22.348881Z",
+  "made_at": "2026-12-05T16:39:01.711319Z",
   "model": "dc-2",
   "probs": [
    0.722,
@@ -157,7 +157,7 @@
   "home": "Nordsjaelland",
   "away": "Lyngby",
   "kickoff": "2026-12-06T13:00:00Z",
-  "made_at": "2026-12-04T20:46:22.348881Z",
+  "made_at": "2026-12-05T16:39:01.711319Z",
   "model": "dc-2",
   "probs": [
    0.679,
@@ -211,7 +211,7 @@
   "home": "Brondby",
   "away": "Odense",
   "kickoff": "2026-12-06T15:00:00Z",
-  "made_at": "2026-12-04T20:46:22.348881Z",
+  "made_at": "2026-12-05T16:39:01.711319Z",
   "model": "dc-2",
   "probs": [
    0.493,
@@ -243,7 +243,7 @@
   "home": "Horsens",
   "away": "FC Copenhagen",
   "kickoff": "2026-12-06T17:00:00Z",
-  "made_at": "2026-12-04T20:46:22.348881Z",
+  "made_at": "2026-12-05T16:39:01.711319Z",
   "model": "dc-2",
   "probs": [
    0.202,
@@ -288,7 +288,7 @@
   "home": "Viborg",
   "away": "Sonderjyske",
   "kickoff": "2026-12-07T18:00:00Z",
-  "made_at": "2026-12-04T20:46:22.348881Z",
+  "made_at": "2026-12-05T16:39:01.711319Z",
   "model": "dc-2",
   "probs": [
    0.612,
@@ -296,7 +296,7 @@
    0.163
   ],
   "model_probs": [
-   0.575,
+   0.574,
    0.235,
    0.19
   ],
