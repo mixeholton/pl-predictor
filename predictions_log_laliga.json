@@ -326,7 +326,7 @@
   "home": "Ath Madrid",
   "away": "Betis",
   "kickoff": "2026-12-06T20:00:00Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.574,
@@ -378,7 +378,7 @@
     "key": "sot",
     "market": "More shots on target",
     "pick": "Ath Madrid",
-    "p": 0.831,
+    "p": 0.832,
     "p_any": 0.76,
     "tie": 0.086,
     "side": "home",
@@ -742,15 +742,15 @@
   "home": "Espanol",
   "away": "Celta",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
-   0.366,
+   0.367,
    0.306,
    0.327
   ],
   "model_probs": [
-   0.366,
+   0.367,
    0.306,
    0.327
   ],
@@ -774,7 +774,7 @@
   "home": "Malaga",
   "away": "Barcelona",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.072,
@@ -852,7 +852,7 @@
   "home": "Real Madrid",
   "away": "Osasuna",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.725,
@@ -930,7 +930,7 @@
   "home": "La Coruna",
   "away": "Ath Bilbao",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.322,
@@ -962,7 +962,7 @@
   "home": "Levante",
   "away": "Alaves",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.378,
@@ -994,7 +994,7 @@
   "home": "Elche",
   "away": "Sevilla",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.411,
@@ -1026,7 +1026,7 @@
   "home": "Villarreal",
   "away": "Vallecano",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.565,
@@ -1107,7 +1107,7 @@
   "home": "Betis",
   "away": "Santander",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.652,
@@ -1156,7 +1156,7 @@
     "key": "sot",
     "market": "More shots on target",
     "pick": "Betis",
-    "p": 0.805,
+    "p": 0.804,
     "p_any": 0.737,
     "tie": 0.084,
     "side": "home",
@@ -1168,12 +1168,12 @@
     "key": "corners",
     "market": "More corners",
     "pick": "Betis",
-    "p": 0.857,
-    "p_any": 0.804,
+    "p": 0.856,
+    "p_any": 0.803,
     "tie": 0.062,
     "side": "home",
     "fair": 1.17,
-    "fair_any": 1.24,
+    "fair_any": 1.25,
     "early": false
    }
   ],
@@ -1185,7 +1185,7 @@
   "home": "Sociedad",
   "away": "Getafe",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.495,
@@ -1225,7 +1225,7 @@
     "key": "corners",
     "market": "More corners",
     "pick": "Sociedad",
-    "p": 0.831,
+    "p": 0.83,
     "p_any": 0.764,
     "tie": 0.08,
     "side": "home",
@@ -1242,7 +1242,7 @@
   "home": "Ath Madrid",
   "away": "Valencia",
   "kickoff": "2026-12-13T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.616,
@@ -1876,7 +1876,7 @@
   "home": "Sevilla",
   "away": "Malaga",
   "kickoff": "2026-12-07T20:00:00Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.633,
@@ -1954,7 +1954,7 @@
   "home": "Ath Bilbao",
   "away": "Betis",
   "kickoff": "2026-12-20T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.442,
@@ -1982,7 +1982,7 @@
     "key": "sot",
     "market": "More shots on target",
     "pick": "Ath Bilbao",
-    "p": 0.674,
+    "p": 0.675,
     "p_any": 0.595,
     "tie": 0.118,
     "side": "home",
@@ -2011,7 +2011,7 @@
   "home": "Getafe",
   "away": "Levante",
   "kickoff": "2026-12-20T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.392,
@@ -2043,7 +2043,7 @@
   "home": "Alaves",
   "away": "Elche",
   "kickoff": "2026-12-20T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.484,
@@ -2088,15 +2088,15 @@
   "home": "Valencia",
   "away": "Espanol",
   "kickoff": "2026-12-20T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
-   0.413,
+   0.412,
    0.305,
    0.282
   ],
   "model_probs": [
-   0.413,
+   0.412,
    0.305,
    0.282
   ],
@@ -2116,12 +2116,12 @@
     "key": "sot",
     "market": "More shots on target",
     "pick": "Valencia",
-    "p": 0.652,
+    "p": 0.651,
     "p_any": 0.56,
     "tie": 0.14,
     "side": "home",
-    "fair": 1.53,
-    "fair_any": 1.78,
+    "fair": 1.54,
+    "fair_any": 1.79,
     "early": false
    },
    {
@@ -2145,7 +2145,7 @@
   "home": "Osasuna",
   "away": "Villarreal",
   "kickoff": "2026-12-20T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.294,
@@ -2177,7 +2177,7 @@
   "home": "Barcelona",
   "away": "Sociedad",
   "kickoff": "2026-12-20T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.831,
@@ -2255,7 +2255,7 @@
   "home": "Celta",
   "away": "Ath Madrid",
   "kickoff": "2026-12-20T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.31,
@@ -2300,7 +2300,7 @@
   "home": "Vallecano",
   "away": "Malaga",
   "kickoff": "2026-12-20T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.6,
@@ -2381,7 +2381,7 @@
   "home": "La Coruna",
   "away": "Real Madrid",
   "kickoff": "2026-12-20T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
    0.158,
@@ -2430,7 +2430,7 @@
     "key": "sot",
     "market": "More shots on target",
     "pick": "Real Madrid",
-    "p": 0.811,
+    "p": 0.81,
     "p_any": 0.736,
     "tie": 0.092,
     "side": "away",
@@ -2459,15 +2459,15 @@
   "home": "Sevilla",
   "away": "Santander",
   "kickoff": "2026-12-20T11:00:59Z",
-  "made_at": "2026-12-06T16:39:29.211612Z",
+  "made_at": "2026-12-06T18:29:47.761834Z",
   "model": "dc-2",
   "probs": [
-   0.574,
+   0.575,
    0.211,
    0.214
   ],
   "model_probs": [
-   0.574,
+   0.575,
    0.211,
    0.214
   ],
@@ -2487,8 +2487,8 @@
     "key": "result",
     "market": "Result",
     "pick": "Sevilla win",
-    "p": 0.574,
-    "p_any": 0.574,
+    "p": 0.575,
+    "p_any": 0.575,
     "tie": null,
     "side": null,
     "fair": 1.74,
