@@ -528,7 +528,7 @@
   "home": "Paderborn",
   "away": "Elversberg",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.475,
@@ -560,7 +560,7 @@
   "home": "Werder Bremen",
   "away": "Leverkusen",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.304,
@@ -588,8 +588,8 @@
     "key": "corners",
     "market": "More corners",
     "pick": "Leverkusen",
-    "p": 0.73,
-    "p_any": 0.653,
+    "p": 0.729,
+    "p_any": 0.652,
     "tie": 0.106,
     "side": "away",
     "fair": 1.37,
@@ -605,7 +605,7 @@
   "home": "Stuttgart",
   "away": "Union Berlin",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.659,
@@ -683,7 +683,7 @@
   "home": "Dortmund",
   "away": "Augsburg",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.594,
@@ -764,7 +764,7 @@
   "home": "Hamburg",
   "away": "Schalke 04",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.553,
@@ -816,11 +816,11 @@
     "key": "corners",
     "market": "More corners",
     "pick": "Hamburg",
-    "p": 0.697,
-    "p_any": 0.617,
+    "p": 0.696,
+    "p_any": 0.616,
     "tie": 0.115,
     "side": "home",
-    "fair": 1.43,
+    "fair": 1.44,
     "fair_any": 1.62,
     "early": false
    }
@@ -833,7 +833,7 @@
   "home": "Mainz",
   "away": "Freiburg",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.394,
@@ -865,7 +865,7 @@
   "home": "FC Koln",
   "away": "RB Leipzig",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.295,
@@ -897,7 +897,7 @@
   "home": "Hoffenheim",
   "away": "Bayern Munich",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.173,
@@ -975,7 +975,7 @@
   "home": "M'gladbach",
   "away": "Ein Frankfurt",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.412,
@@ -1198,7 +1198,7 @@
   "home": "Schalke 04",
   "away": "M'gladbach",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.297,
@@ -1230,7 +1230,7 @@
   "home": "Bayern Munich",
   "away": "Werder Bremen",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.802,
@@ -1308,7 +1308,7 @@
   "home": "Elversberg",
   "away": "Hamburg",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.403,
@@ -1365,7 +1365,7 @@
   "home": "Leverkusen",
   "away": "Ein Frankfurt",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.604,
@@ -1431,7 +1431,7 @@
   "home": "Freiburg",
   "away": "Stuttgart",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.416,
@@ -1463,7 +1463,7 @@
   "home": "RB Leipzig",
   "away": "Dortmund",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.454,
@@ -1508,7 +1508,7 @@
   "home": "Mainz",
   "away": "FC Koln",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.458,
@@ -1553,7 +1553,7 @@
   "home": "Union Berlin",
   "away": "Hoffenheim",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.306,
@@ -1585,7 +1585,7 @@
   "home": "Augsburg",
   "away": "Paderborn",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-06T21:54:30.156305Z",
+  "made_at": "2026-12-07T02:12:27.132372Z",
   "model": "dc-2",
   "probs": [
    0.54,
