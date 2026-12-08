@@ -95,7 +95,45 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "2-2",
+   "outcome": 1,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.189,
+   "provisional": false,
+   "strong": [
+    {
+     "key": "result",
+     "market": "Result",
+     "pick": "Aarhus win",
+     "p": 0.595,
+     "p_any": 0.595,
+     "tie": null,
+     "side": null,
+     "fair": 1.68,
+     "fair_any": 1.68,
+     "early": false,
+     "status": "lost",
+     "hit": false
+    },
+    {
+     "key": "dc",
+     "market": "Double chance",
+     "pick": "Aarhus or draw",
+     "p": 0.843,
+     "p_any": 0.843,
+     "tie": null,
+     "side": null,
+     "fair": 1.19,
+     "fair_any": 1.19,
+     "early": false,
+     "status": "won",
+     "hit": true
+    }
+   ]
+  }
  },
  "superliga-20261206-midtjylland-silkeborg": {
   "fpl_id": "superliga-20261206-midtjylland-silkeborg",
@@ -149,7 +187,45 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "3-1",
+   "outcome": 0,
+   "correct": true,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.044,
+   "provisional": false,
+   "strong": [
+    {
+     "key": "result",
+     "market": "Result",
+     "pick": "Midtjylland win",
+     "p": 0.722,
+     "p_any": 0.722,
+     "tie": null,
+     "side": null,
+     "fair": 1.39,
+     "fair_any": 1.39,
+     "early": false,
+     "status": "won",
+     "hit": true
+    },
+    {
+     "key": "dc",
+     "market": "Double chance",
+     "pick": "Midtjylland or draw",
+     "p": 0.897,
+     "p_any": 0.897,
+     "tie": null,
+     "side": null,
+     "fair": 1.11,
+     "fair_any": 1.11,
+     "early": false,
+     "status": "won",
+     "hit": true
+    }
+   ]
+  }
  },
  "superliga-20261206-nordsjaelland-lyngby": {
   "fpl_id": "superliga-20261206-nordsjaelland-lyngby",
@@ -203,7 +279,45 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "0-0",
+   "outcome": 1,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.24,
+   "provisional": false,
+   "strong": [
+    {
+     "key": "result",
+     "market": "Result",
+     "pick": "Nordsjaelland win",
+     "p": 0.679,
+     "p_any": 0.679,
+     "tie": null,
+     "side": null,
+     "fair": 1.47,
+     "fair_any": 1.47,
+     "early": false,
+     "status": "lost",
+     "hit": false
+    },
+    {
+     "key": "dc",
+     "market": "Double chance",
+     "pick": "Nordsjaelland or draw",
+     "p": 0.863,
+     "p_any": 0.863,
+     "tie": null,
+     "side": null,
+     "fair": 1.16,
+     "fair_any": 1.16,
+     "early": false,
+     "status": "won",
+     "hit": true
+    }
+   ]
+  }
  },
  "superliga-20261206-brondby-odense": {
   "fpl_id": "superliga-20261206-brondby-odense",
@@ -235,7 +349,16 @@
    "p": 0.769
   },
   "strong": [],
-  "result": null
+  "result": {
+   "score": "2-2",
+   "outcome": 1,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.148,
+   "provisional": false,
+   "strong": []
+  }
  },
  "superliga-20261206-horsens-fc-copenhagen": {
   "fpl_id": "superliga-20261206-horsens-fc-copenhagen",
@@ -280,7 +403,31 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "2-2",
+   "outcome": 1,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.176,
+   "provisional": false,
+   "strong": [
+    {
+     "key": "result",
+     "market": "Result",
+     "pick": "FC Copenhagen win",
+     "p": 0.556,
+     "p_any": 0.556,
+     "tie": null,
+     "side": null,
+     "fair": 1.8,
+     "fair_any": 1.8,
+     "early": false,
+     "status": "lost",
+     "hit": false
+    }
+   ]
+  }
  },
  "superliga-20261207-viborg-sonderjyske": {
   "fpl_id": "superliga-20261207-viborg-sonderjyske",
@@ -334,6 +481,44 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "2-0",
+   "outcome": 0,
+   "correct": true,
+   "exact": false,
+   "in_top3": true,
+   "rps": 0.089,
+   "provisional": false,
+   "strong": [
+    {
+     "key": "result",
+     "market": "Result",
+     "pick": "Viborg win",
+     "p": 0.612,
+     "p_any": 0.612,
+     "tie": null,
+     "side": null,
+     "fair": 1.63,
+     "fair_any": 1.63,
+     "early": false,
+     "status": "won",
+     "hit": true
+    },
+    {
+     "key": "dc",
+     "market": "Double chance",
+     "pick": "Viborg or draw",
+     "p": 0.837,
+     "p_any": 0.837,
+     "tie": null,
+     "side": null,
+     "fair": 1.19,
+     "fair_any": 1.19,
+     "early": false,
+     "status": "won",
+     "hit": true
+    }
+   ]
+  }
  }
 }
