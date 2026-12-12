@@ -895,29 +895,29 @@
   "gw": 13,
   "home": "Paderborn",
   "away": "Elversberg",
-  "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "kickoff": "2026-12-12T14:30:00Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
-   0.474,
-   0.222,
-   0.304
+   0.444,
+   0.225,
+   0.332
   ],
   "model_probs": [
    0.474,
    0.222,
    0.304
   ],
-  "blend": false,
+  "blend": true,
   "pick_score": "2-1",
   "top3": [
    "1-1",
    "2-1",
-   "2-2"
+   "1-2"
   ],
   "safe": {
    "label": "Paderborn win or draw",
-   "p": 0.696
+   "p": 0.668
   },
   "strong": [
    {
@@ -985,20 +985,20 @@
   "gw": 13,
   "home": "Stuttgart",
   "away": "Union Berlin",
-  "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "kickoff": "2026-12-12T14:30:00Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
-   0.66,
-   0.183,
-   0.157
+   0.672,
+   0.179,
+   0.149
   ],
   "model_probs": [
    0.66,
    0.183,
-   0.157
+   0.158
   ],
-  "blend": false,
+  "blend": true,
   "pick_score": "2-1",
   "top3": [
    "2-1",
@@ -1011,25 +1011,25 @@
     "key": "result",
     "market": "Result",
     "pick": "Stuttgart win",
-    "p": 0.66,
-    "p_any": 0.66,
+    "p": 0.672,
+    "p_any": 0.672,
     "tie": null,
     "side": null,
-    "fair": 1.52,
-    "fair_any": 1.52,
-    "early": true
+    "fair": 1.49,
+    "fair_any": 1.49,
+    "early": false
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Stuttgart or draw",
-    "p": 0.843,
-    "p_any": 0.843,
+    "p": 0.851,
+    "p_any": 0.851,
     "tie": null,
     "side": null,
-    "fair": 1.19,
-    "fair_any": 1.19,
-    "early": true
+    "fair": 1.18,
+    "fair_any": 1.18,
+    "early": false
    },
    {
     "key": "sot",
@@ -1063,54 +1063,54 @@
   "gw": 13,
   "home": "Dortmund",
   "away": "Augsburg",
-  "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "kickoff": "2026-12-12T14:30:00Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
-   0.586,
-   0.217,
-   0.197
+   0.599,
+   0.214,
+   0.187
   ],
   "model_probs": [
-   0.586,
+   0.585,
    0.217,
    0.197
   ],
-  "blend": false,
+  "blend": true,
   "pick_score": "2-1",
   "top3": [
-   "1-1",
    "2-1",
+   "1-1",
    "2-0"
   ],
   "safe": {
    "label": "Dortmund win or draw",
-   "p": 0.803
+   "p": 0.813
   },
   "strong": [
    {
     "key": "result",
     "market": "Result",
     "pick": "Dortmund win",
-    "p": 0.586,
-    "p_any": 0.586,
+    "p": 0.599,
+    "p_any": 0.599,
     "tie": null,
     "side": null,
-    "fair": 1.71,
-    "fair_any": 1.71,
-    "early": true
+    "fair": 1.67,
+    "fair_any": 1.67,
+    "early": false
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Dortmund or draw",
-    "p": 0.803,
-    "p_any": 0.803,
+    "p": 0.813,
+    "p_any": 0.813,
     "tie": null,
     "side": null,
-    "fair": 1.25,
-    "fair_any": 1.25,
-    "early": true
+    "fair": 1.23,
+    "fair_any": 1.23,
+    "early": false
    },
    {
     "key": "sot",
@@ -1145,7 +1145,7 @@
   "home": "Hamburg",
   "away": "Schalke 04",
   "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
    0.565,
@@ -1209,11 +1209,11 @@
     "key": "corners",
     "market": "More corners",
     "pick": "Hamburg",
-    "p": 0.718,
-    "p_any": 0.636,
+    "p": 0.717,
+    "p_any": 0.635,
     "tie": 0.114,
     "side": "home",
-    "fair": 1.39,
+    "fair": 1.4,
     "fair_any": 1.57,
     "early": false
    }
@@ -1270,20 +1270,20 @@
   "gw": 13,
   "home": "FC Koln",
   "away": "RB Leipzig",
-  "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "kickoff": "2026-12-12T14:30:00Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
-   0.31,
-   0.23,
-   0.46
+   0.285,
+   0.227,
+   0.488
   ],
   "model_probs": [
    0.31,
    0.23,
    0.46
   ],
-  "blend": false,
+  "blend": true,
   "pick_score": "1-2",
   "top3": [
    "1-1",
@@ -1292,7 +1292,7 @@
   ],
   "safe": {
    "label": "RB Leipzig win or draw",
-   "p": 0.69
+   "p": 0.715
   },
   "strong": [],
   "result": null
@@ -1368,29 +1368,29 @@
   "gw": 13,
   "home": "M'gladbach",
   "away": "Ein Frankfurt",
-  "kickoff": "2026-12-12T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "kickoff": "2026-12-12T17:30:00Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
-   0.397,
-   0.233,
-   0.371
+   0.358,
+   0.232,
+   0.41
   ],
   "model_probs": [
    0.397,
    0.233,
    0.371
   ],
-  "blend": false,
-  "pick_score": "2-1",
+  "blend": true,
+  "pick_score": "1-2",
   "top3": [
    "1-1",
-   "2-1",
-   "1-2"
+   "1-2",
+   "2-1"
   ],
   "safe": {
-   "label": "M'gladbach win or draw",
-   "p": 0.629
+   "label": "Ein Frankfurt win or draw",
+   "p": 0.642
   },
   "strong": [],
   "result": null
@@ -1733,7 +1733,7 @@
   "home": "Schalke 04",
   "away": "M'gladbach",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
    0.313,
@@ -1765,7 +1765,7 @@
   "home": "Bayern Munich",
   "away": "Werder Bremen",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
    0.796,
@@ -1814,8 +1814,8 @@
     "key": "sot",
     "market": "More shots on target",
     "pick": "Bayern Munich",
-    "p": 0.952,
-    "p_any": 0.916,
+    "p": 0.951,
+    "p_any": 0.915,
     "tie": 0.038,
     "side": "home",
     "fair": 1.05,
@@ -1843,7 +1843,7 @@
   "home": "Elversberg",
   "away": "Hamburg",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
    0.439,
@@ -1900,7 +1900,7 @@
   "home": "Leverkusen",
   "away": "Ein Frankfurt",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
    0.613,
@@ -1978,7 +1978,7 @@
   "home": "Freiburg",
   "away": "Stuttgart",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
    0.438,
@@ -2023,7 +2023,7 @@
   "home": "RB Leipzig",
   "away": "Dortmund",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
    0.438,
@@ -2068,16 +2068,16 @@
   "home": "Mainz",
   "away": "FC Koln",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
    0.478,
-   0.244,
+   0.243,
    0.279
   ],
   "model_probs": [
    0.478,
-   0.244,
+   0.243,
    0.279
   ],
   "blend": false,
@@ -2125,7 +2125,7 @@
   "home": "Union Berlin",
   "away": "Hoffenheim",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
    0.303,
@@ -2157,15 +2157,15 @@
   "home": "Augsburg",
   "away": "Paderborn",
   "kickoff": "2026-12-19T11:00:59Z",
-  "made_at": "2026-12-11T00:47:45.085687Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
   "model": "dc-2",
   "probs": [
-   0.509,
+   0.51,
    0.225,
    0.266
   ],
   "model_probs": [
-   0.509,
+   0.51,
    0.225,
    0.266
   ],
@@ -2203,6 +2203,153 @@
     "side": "home",
     "fair": 1.37,
     "fair_any": 1.53,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "bundesliga-20261213-mainz-freiburg": {
+  "fpl_id": "bundesliga-20261213-mainz-freiburg",
+  "gw": 13,
+  "home": "Mainz",
+  "away": "Freiburg",
+  "kickoff": "2026-12-13T14:30:00Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
+  "model": "dc-2",
+  "probs": [
+   0.408,
+   0.255,
+   0.337
+  ],
+  "model_probs": [
+   0.412,
+   0.255,
+   0.333
+  ],
+  "blend": true,
+  "pick_score": "2-1",
+  "top3": [
+   "1-1",
+   "2-1",
+   "1-2"
+  ],
+  "safe": {
+   "label": "Mainz win or draw",
+   "p": 0.663
+  },
+  "strong": [
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Mainz",
+    "p": 0.664,
+    "p_any": 0.582,
+    "tie": 0.123,
+    "side": "home",
+    "fair": 1.51,
+    "fair_any": 1.72,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "bundesliga-20261213-hoffenheim-bayern-munich": {
+  "fpl_id": "bundesliga-20261213-hoffenheim-bayern-munich",
+  "gw": 13,
+  "home": "Hoffenheim",
+  "away": "Bayern Munich",
+  "kickoff": "2026-12-13T16:30:00Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
+  "model": "dc-2",
+  "probs": [
+   0.225,
+   0.194,
+   0.581
+  ],
+  "model_probs": [
+   0.184,
+   0.182,
+   0.635
+  ],
+  "blend": true,
+  "pick_score": "1-2",
+  "top3": [
+   "1-2",
+   "1-1",
+   "1-3"
+  ],
+  "safe": {
+   "label": "Bayern Munich win or draw",
+   "p": 0.775
+  },
+  "strong": [
+   {
+    "key": "result",
+    "market": "Result",
+    "pick": "Bayern Munich win",
+    "p": 0.581,
+    "p_any": 0.581,
+    "tie": null,
+    "side": null,
+    "fair": 1.72,
+    "fair_any": 1.72,
+    "early": false
+   },
+   {
+    "key": "sot",
+    "market": "More shots on target",
+    "pick": "Bayern Munich",
+    "p": 0.782,
+    "p_any": 0.706,
+    "tie": 0.097,
+    "side": "away",
+    "fair": 1.28,
+    "fair_any": 1.42,
+    "early": false
+   }
+  ],
+  "result": null
+ },
+ "bundesliga-20261213-werder-bremen-leverkusen": {
+  "fpl_id": "bundesliga-20261213-werder-bremen-leverkusen",
+  "gw": 13,
+  "home": "Werder Bremen",
+  "away": "Leverkusen",
+  "kickoff": "2026-12-13T18:30:00Z",
+  "made_at": "2026-12-12T00:54:40.787275Z",
+  "model": "dc-2",
+  "probs": [
+   0.271,
+   0.231,
+   0.498
+  ],
+  "model_probs": [
+   0.289,
+   0.234,
+   0.477
+  ],
+  "blend": true,
+  "pick_score": "1-2",
+  "top3": [
+   "1-1",
+   "1-2",
+   "0-2"
+  ],
+  "safe": {
+   "label": "Leverkusen win or draw",
+   "p": 0.729
+  },
+  "strong": [
+   {
+    "key": "corners",
+    "market": "More corners",
+    "pick": "Leverkusen",
+    "p": 0.788,
+    "p_any": 0.714,
+    "tie": 0.094,
+    "side": "away",
+    "fair": 1.27,
+    "fair_any": 1.4,
     "early": false
    }
   ],
