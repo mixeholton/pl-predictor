@@ -1480,7 +1480,7 @@
   "home": "Lyon",
   "away": "Marseille",
   "kickoff": "2026-12-13T19:45:00Z",
-  "made_at": "2026-12-12T05:51:35.802867Z",
+  "made_at": "2026-12-12T23:26:57.185289Z",
   "model": "dc-2",
   "probs": [
    0.462,
@@ -1918,7 +1918,7 @@
   "home": "Le Mans",
   "away": "Lyon",
   "kickoff": "2027-01-02T11:00:59Z",
-  "made_at": "2026-12-12T05:51:35.802867Z",
+  "made_at": "2026-12-12T23:26:57.185289Z",
   "model": "dc-2",
   "probs": [
    0.311,
@@ -1950,7 +1950,7 @@
   "home": "Brest",
   "away": "Marseille",
   "kickoff": "2027-01-02T11:00:59Z",
-  "made_at": "2026-12-12T05:51:35.802867Z",
+  "made_at": "2026-12-12T23:26:57.185289Z",
   "model": "dc-2",
   "probs": [
    0.442,
@@ -1995,7 +1995,7 @@
   "home": "Troyes",
   "away": "Rennes",
   "kickoff": "2027-01-02T11:00:59Z",
-  "made_at": "2026-12-12T05:51:35.802867Z",
+  "made_at": "2026-12-12T23:26:57.185289Z",
   "model": "dc-2",
   "probs": [
    0.319,
@@ -2040,15 +2040,15 @@
   "home": "Toulouse",
   "away": "Angers",
   "kickoff": "2027-01-02T11:00:59Z",
-  "made_at": "2026-12-12T05:51:35.802867Z",
+  "made_at": "2026-12-12T23:26:57.185289Z",
   "model": "dc-2",
   "probs": [
-   0.587,
+   0.586,
    0.233,
    0.181
   ],
   "model_probs": [
-   0.587,
+   0.586,
    0.233,
    0.181
   ],
@@ -2068,20 +2068,20 @@
     "key": "result",
     "market": "Result",
     "pick": "Toulouse win",
-    "p": 0.587,
-    "p_any": 0.587,
+    "p": 0.586,
+    "p_any": 0.586,
     "tie": null,
     "side": null,
-    "fair": 1.7,
-    "fair_any": 1.7,
+    "fair": 1.71,
+    "fair_any": 1.71,
     "early": true
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Toulouse or draw",
-    "p": 0.82,
-    "p_any": 0.82,
+    "p": 0.819,
+    "p_any": 0.819,
     "tie": null,
     "side": null,
     "fair": 1.22,
@@ -2121,7 +2121,7 @@
   "home": "Monaco",
   "away": "Nice",
   "kickoff": "2027-01-02T11:00:59Z",
-  "made_at": "2026-12-12T05:51:35.802867Z",
+  "made_at": "2026-12-12T23:26:57.185289Z",
   "model": "dc-2",
   "probs": [
    0.528,
@@ -2178,7 +2178,7 @@
   "home": "Paris FC",
   "away": "Le Havre",
   "kickoff": "2027-01-02T11:00:59Z",
-  "made_at": "2026-12-12T05:51:35.802867Z",
+  "made_at": "2026-12-12T23:26:57.185289Z",
   "model": "dc-2",
   "probs": [
    0.62,
@@ -2256,7 +2256,7 @@
   "home": "Lorient",
   "away": "Auxerre",
   "kickoff": "2027-01-02T11:00:59Z",
-  "made_at": "2026-12-12T05:51:35.802867Z",
+  "made_at": "2026-12-12T23:26:57.185289Z",
   "model": "dc-2",
   "probs": [
    0.524,
@@ -2288,7 +2288,7 @@
   "home": "Lille",
   "away": "Strasbourg",
   "kickoff": "2027-01-02T11:00:59Z",
-  "made_at": "2026-12-12T05:51:35.802867Z",
+  "made_at": "2026-12-12T23:26:57.185289Z",
   "model": "dc-2",
   "probs": [
    0.468,
@@ -2345,7 +2345,7 @@
   "home": "Lens",
   "away": "Paris SG",
   "kickoff": "2027-01-03T19:45:00Z",
-  "made_at": "2026-12-12T05:51:35.802867Z",
+  "made_at": "2026-12-12T23:26:57.185289Z",
   "model": "dc-2",
   "probs": [
    0.307,
@@ -2377,7 +2377,7 @@
   "home": "Lorient",
   "away": "Lille",
   "kickoff": "2026-12-13T14:00:00Z",
-  "made_at": "2026-12-12T05:51:35.802867Z",
+  "made_at": "2026-12-12T23:26:57.185289Z",
   "model": "dc-2",
   "probs": [
    0.343,
@@ -2385,7 +2385,7 @@
    0.365
   ],
   "model_probs": [
-   0.375,
+   0.376,
    0.291,
    0.333
   ],
@@ -2409,7 +2409,7 @@
   "home": "Rennes",
   "away": "Monaco",
   "kickoff": "2026-12-13T16:15:00Z",
-  "made_at": "2026-12-12T05:51:35.802867Z",
+  "made_at": "2026-12-12T23:26:57.185289Z",
   "model": "dc-2",
   "probs": [
    0.423,
