@@ -2551,7 +2551,16 @@
    "p": 0.631
   },
   "strong": [],
-  "result": null
+  "result": {
+   "score": "1-1",
+   "outcome": 1,
+   "correct": false,
+   "exact": false,
+   "in_top3": true,
+   "rps": 0.138,
+   "provisional": false,
+   "strong": []
+  }
  },
  "seriea-20261220-sassuolo-parma": {
   "fpl_id": "seriea-20261220-sassuolo-parma",
@@ -2608,7 +2617,45 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "4-1",
+   "outcome": 0,
+   "correct": true,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.189,
+   "provisional": false,
+   "strong": [
+    {
+     "key": "sot",
+     "market": "More shots on target",
+     "pick": "Sassuolo",
+     "p": 0.651,
+     "p_any": 0.565,
+     "tie": 0.132,
+     "side": "home",
+     "fair": 1.54,
+     "fair_any": 1.77,
+     "early": false,
+     "status": "won",
+     "hit": true
+    },
+    {
+     "key": "corners",
+     "market": "More corners",
+     "pick": "Sassuolo",
+     "p": 0.658,
+     "p_any": 0.586,
+     "tie": 0.11,
+     "side": "home",
+     "fair": 1.52,
+     "fair_any": 1.71,
+     "early": false,
+     "status": "won",
+     "hit": true
+    }
+   ]
+  }
  },
  "seriea-20261220-roma-juventus": {
   "fpl_id": "seriea-20261220-roma-juventus",
@@ -2640,7 +2687,16 @@
    "p": 0.714
   },
   "strong": [],
-  "result": null
+  "result": {
+   "score": "0-3",
+   "outcome": 2,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.367,
+   "provisional": false,
+   "strong": []
+  }
  },
  "seriea-20261220-frosinone-lazio": {
   "fpl_id": "seriea-20261220-frosinone-lazio",
@@ -2697,7 +2753,45 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "2-6",
+   "outcome": 2,
+   "correct": true,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.22,
+   "provisional": false,
+   "strong": [
+    {
+     "key": "sot",
+     "market": "More shots on target",
+     "pick": "Frosinone",
+     "p": 0.707,
+     "p_any": 0.636,
+     "tie": 0.101,
+     "side": "home",
+     "fair": 1.41,
+     "fair_any": 1.57,
+     "early": false,
+     "status": "lost",
+     "hit": false
+    },
+    {
+     "key": "corners",
+     "market": "More corners",
+     "pick": "Frosinone",
+     "p": 0.694,
+     "p_any": 0.631,
+     "tie": 0.091,
+     "side": "home",
+     "fair": 1.44,
+     "fair_any": 1.58,
+     "early": false,
+     "status": "won",
+     "hit": true
+    }
+   ]
+  }
  },
  "seriea-20261220-atalanta-napoli": {
   "fpl_id": "seriea-20261220-atalanta-napoli",
@@ -2729,7 +2823,16 @@
    "p": 0.629
   },
   "strong": [],
-  "result": null
+  "result": {
+   "score": "2-2",
+   "outcome": 1,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.144,
+   "provisional": false,
+   "strong": []
+  }
  },
  "seriea-20261220-fiorentina-bologna": {
   "fpl_id": "seriea-20261220-fiorentina-bologna",
@@ -2761,7 +2864,16 @@
    "p": 0.668
   },
   "strong": [],
-  "result": null
+  "result": {
+   "score": "1-3",
+   "outcome": 2,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.315,
+   "provisional": false,
+   "strong": []
+  }
  },
  "seriea-20261220-genoa-udinese": {
   "fpl_id": "seriea-20261220-genoa-udinese",
@@ -2793,7 +2905,16 @@
    "p": 0.69
   },
   "strong": [],
-  "result": null
+  "result": {
+   "score": "0-2",
+   "outcome": 2,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.334,
+   "provisional": false,
+   "strong": []
+  }
  },
  "seriea-20261220-lecce-inter": {
   "fpl_id": "seriea-20261220-lecce-inter",
@@ -2871,7 +2992,73 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "1-5",
+   "outcome": 2,
+   "correct": true,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.057,
+   "provisional": false,
+   "strong": [
+    {
+     "key": "result",
+     "market": "Result",
+     "pick": "Inter win",
+     "p": 0.694,
+     "p_any": 0.694,
+     "tie": null,
+     "side": null,
+     "fair": 1.44,
+     "fair_any": 1.44,
+     "early": true,
+     "status": "won",
+     "hit": true
+    },
+    {
+     "key": "dc",
+     "market": "Double chance",
+     "pick": "Inter or draw",
+     "p": 0.86,
+     "p_any": 0.86,
+     "tie": null,
+     "side": null,
+     "fair": 1.16,
+     "fair_any": 1.16,
+     "early": true,
+     "status": "won",
+     "hit": true
+    },
+    {
+     "key": "sot",
+     "market": "More shots on target",
+     "pick": "Inter",
+     "p": 0.812,
+     "p_any": 0.732,
+     "tie": 0.099,
+     "side": "away",
+     "fair": 1.23,
+     "fair_any": 1.37,
+     "early": false,
+     "status": "lost",
+     "hit": false
+    },
+    {
+     "key": "corners",
+     "market": "More corners",
+     "pick": "Inter",
+     "p": 0.741,
+     "p_any": 0.669,
+     "tie": 0.097,
+     "side": "away",
+     "fair": 1.35,
+     "fair_any": 1.49,
+     "early": false,
+     "status": "lost",
+     "hit": false
+    }
+   ]
+  }
  },
  "seriea-20261220-torino-cagliari": {
   "fpl_id": "seriea-20261220-torino-cagliari",
@@ -2916,7 +3103,31 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "1-0",
+   "outcome": 0,
+   "correct": true,
+   "exact": true,
+   "in_top3": true,
+   "rps": 0.18,
+   "provisional": false,
+   "strong": [
+    {
+     "key": "sot",
+     "market": "More shots on target",
+     "pick": "Torino",
+     "p": 0.665,
+     "p_any": 0.577,
+     "tie": 0.132,
+     "side": "home",
+     "fair": 1.5,
+     "fair_any": 1.73,
+     "early": false,
+     "status": "void",
+     "hit": null
+    }
+   ]
+  }
  },
  "seriea-20261220-venezia-monza": {
   "fpl_id": "seriea-20261220-venezia-monza",
@@ -2948,7 +3159,16 @@
    "p": 0.658
   },
   "strong": [],
-  "result": null
+  "result": {
+   "score": "1-2",
+   "outcome": 2,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.308,
+   "provisional": false,
+   "strong": []
+  }
  },
  "seriea-20261212-cagliari-venezia": {
   "fpl_id": "seriea-20261212-cagliari-venezia",
@@ -3452,17 +3672,17 @@
   "home": "Udinese",
   "away": "Atalanta",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.286,
-   0.226,
-   0.488
+   0.293,
+   0.227,
+   0.479
   ],
   "model_probs": [
-   0.286,
-   0.226,
-   0.488
+   0.293,
+   0.227,
+   0.479
   ],
   "blend": false,
   "pick_score": "0-1",
@@ -3473,7 +3693,7 @@
   ],
   "safe": {
    "label": "Atalanta win or draw",
-   "p": 0.714
+   "p": 0.707
   },
   "strong": [],
   "result": null
@@ -3484,17 +3704,17 @@
   "home": "Como",
   "away": "Lecce",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.632,
-   0.211,
-   0.157
+   0.627,
+   0.212,
+   0.161
   ],
   "model_probs": [
-   0.632,
-   0.211,
-   0.157
+   0.627,
+   0.212,
+   0.161
   ],
   "blend": false,
   "pick_score": "1-0",
@@ -3509,20 +3729,20 @@
     "key": "result",
     "market": "Result",
     "pick": "Como win",
-    "p": 0.632,
-    "p_any": 0.632,
+    "p": 0.627,
+    "p_any": 0.627,
     "tie": null,
     "side": null,
-    "fair": 1.58,
-    "fair_any": 1.58,
+    "fair": 1.59,
+    "fair_any": 1.59,
     "early": true
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Como or draw",
-    "p": 0.843,
-    "p_any": 0.843,
+    "p": 0.839,
+    "p_any": 0.839,
     "tie": null,
     "side": null,
     "fair": 1.19,
@@ -3533,24 +3753,24 @@
     "key": "sot",
     "market": "More shots on target",
     "pick": "Como",
-    "p": 0.903,
-    "p_any": 0.835,
-    "tie": 0.075,
+    "p": 0.89,
+    "p_any": 0.819,
+    "tie": 0.08,
     "side": "home",
-    "fair": 1.11,
-    "fair_any": 1.2,
+    "fair": 1.12,
+    "fair_any": 1.22,
     "early": false
    },
    {
     "key": "corners",
     "market": "More corners",
     "pick": "Como",
-    "p": 0.835,
-    "p_any": 0.768,
-    "tie": 0.08,
+    "p": 0.806,
+    "p_any": 0.737,
+    "tie": 0.086,
     "side": "home",
-    "fair": 1.2,
-    "fair_any": 1.3,
+    "fair": 1.24,
+    "fair_any": 1.36,
     "early": false
    }
   ],
@@ -3562,24 +3782,24 @@
   "home": "Roma",
   "away": "Frosinone",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.683,
-   0.155,
-   0.163
+   0.679,
+   0.153,
+   0.169
   ],
   "model_probs": [
-   0.683,
-   0.155,
-   0.163
+   0.679,
+   0.153,
+   0.169
   ],
   "blend": false,
   "pick_score": "2-1",
   "top3": [
    "2-1",
    "3-1",
-   "2-0"
+   "2-2"
   ],
   "safe": null,
   "strong": [
@@ -3587,48 +3807,48 @@
     "key": "result",
     "market": "Result",
     "pick": "Roma win",
-    "p": 0.683,
-    "p_any": 0.683,
+    "p": 0.679,
+    "p_any": 0.679,
     "tie": null,
     "side": null,
-    "fair": 1.46,
-    "fair_any": 1.46,
+    "fair": 1.47,
+    "fair_any": 1.47,
     "early": true
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Roma or draw",
-    "p": 0.838,
-    "p_any": 0.838,
+    "p": 0.832,
+    "p_any": 0.832,
     "tie": null,
     "side": null,
-    "fair": 1.19,
-    "fair_any": 1.19,
+    "fair": 1.2,
+    "fair_any": 1.2,
     "early": true
    },
    {
     "key": "sot",
     "market": "More shots on target",
     "pick": "Roma",
-    "p": 0.701,
-    "p_any": 0.632,
-    "tie": 0.098,
+    "p": 0.693,
+    "p_any": 0.626,
+    "tie": 0.097,
     "side": "home",
-    "fair": 1.43,
-    "fair_any": 1.58,
+    "fair": 1.44,
+    "fair_any": 1.6,
     "early": false
    },
    {
     "key": "corners",
     "market": "More corners",
     "pick": "Roma",
-    "p": 0.774,
-    "p_any": 0.713,
-    "tie": 0.079,
+    "p": 0.794,
+    "p_any": 0.734,
+    "tie": 0.076,
     "side": "home",
-    "fair": 1.29,
-    "fair_any": 1.4,
+    "fair": 1.26,
+    "fair_any": 1.36,
     "early": false
    }
   ],
@@ -3640,17 +3860,17 @@
   "home": "Parma",
   "away": "Napoli",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.195,
-   0.24,
-   0.565
+   0.184,
+   0.231,
+   0.586
   ],
   "model_probs": [
-   0.195,
-   0.24,
-   0.565
+   0.184,
+   0.231,
+   0.586
   ],
   "blend": false,
   "pick_score": "0-1",
@@ -3661,55 +3881,55 @@
   ],
   "safe": {
    "label": "Napoli win or draw",
-   "p": 0.805
+   "p": 0.816
   },
   "strong": [
    {
     "key": "result",
     "market": "Result",
     "pick": "Napoli win",
-    "p": 0.565,
-    "p_any": 0.565,
+    "p": 0.586,
+    "p_any": 0.586,
     "tie": null,
     "side": null,
-    "fair": 1.77,
-    "fair_any": 1.77,
+    "fair": 1.71,
+    "fair_any": 1.71,
     "early": true
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Napoli or draw",
-    "p": 0.805,
-    "p_any": 0.805,
+    "p": 0.817,
+    "p_any": 0.817,
     "tie": null,
     "side": null,
-    "fair": 1.24,
-    "fair_any": 1.24,
+    "fair": 1.22,
+    "fair_any": 1.22,
     "early": true
    },
    {
     "key": "sot",
     "market": "More shots on target",
     "pick": "Napoli",
-    "p": 0.834,
-    "p_any": 0.751,
-    "tie": 0.1,
+    "p": 0.851,
+    "p_any": 0.77,
+    "tie": 0.095,
     "side": "away",
-    "fair": 1.2,
-    "fair_any": 1.33,
+    "fair": 1.18,
+    "fair_any": 1.3,
     "early": false
    },
    {
     "key": "corners",
     "market": "More corners",
     "pick": "Napoli",
-    "p": 0.823,
-    "p_any": 0.757,
-    "tie": 0.08,
+    "p": 0.846,
+    "p_any": 0.783,
+    "tie": 0.074,
     "side": "away",
-    "fair": 1.22,
-    "fair_any": 1.32,
+    "fair": 1.18,
+    "fair_any": 1.28,
     "early": false
    }
   ],
@@ -3721,28 +3941,28 @@
   "home": "Cagliari",
   "away": "Genoa",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.373,
-   0.271,
-   0.357
+   0.378,
+   0.274,
+   0.348
   ],
   "model_probs": [
-   0.373,
-   0.271,
-   0.357
+   0.378,
+   0.274,
+   0.348
   ],
   "blend": false,
   "pick_score": "1-0",
   "top3": [
    "1-0",
-   "1-1",
-   "0-1"
+   "0-1",
+   "1-1"
   ],
   "safe": {
    "label": "Cagliari win or draw",
-   "p": 0.643
+   "p": 0.652
   },
   "strong": [],
   "result": null
@@ -3753,17 +3973,17 @@
   "home": "Torino",
   "away": "Venezia",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.448,
-   0.239,
-   0.313
+   0.449,
+   0.241,
+   0.31
   ],
   "model_probs": [
-   0.448,
-   0.239,
-   0.313
+   0.449,
+   0.241,
+   0.31
   ],
   "blend": false,
   "pick_score": "1-0",
@@ -3774,19 +3994,19 @@
   ],
   "safe": {
    "label": "Torino win or draw",
-   "p": 0.687
+   "p": 0.69
   },
   "strong": [
    {
     "key": "sot",
     "market": "More shots on target",
     "pick": "Torino",
-    "p": 0.666,
-    "p_any": 0.582,
-    "tie": 0.127,
+    "p": 0.664,
+    "p_any": 0.578,
+    "tie": 0.129,
     "side": "home",
-    "fair": 1.5,
-    "fair_any": 1.72,
+    "fair": 1.51,
+    "fair_any": 1.73,
     "early": false
    }
   ],
@@ -3798,17 +4018,17 @@
   "home": "Monza",
   "away": "Milan",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.259,
+   0.263,
    0.225,
-   0.516
+   0.512
   ],
   "model_probs": [
-   0.259,
+   0.263,
    0.225,
-   0.516
+   0.512
   ],
   "blend": false,
   "pick_score": "0-1",
@@ -3819,7 +4039,7 @@
   ],
   "safe": {
    "label": "Milan win or draw",
-   "p": 0.741
+   "p": 0.737
   },
   "strong": [],
   "result": null
@@ -3830,17 +4050,17 @@
   "home": "Inter",
   "away": "Sassuolo",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.762,
-   0.132,
-   0.107
+   0.742,
+   0.138,
+   0.12
   ],
   "model_probs": [
-   0.762,
-   0.132,
-   0.107
+   0.742,
+   0.138,
+   0.12
   ],
   "blend": false,
   "pick_score": "2-1",
@@ -3855,48 +4075,48 @@
     "key": "result",
     "market": "Result",
     "pick": "Inter win",
-    "p": 0.762,
-    "p_any": 0.762,
+    "p": 0.742,
+    "p_any": 0.742,
     "tie": null,
     "side": null,
-    "fair": 1.31,
-    "fair_any": 1.31,
+    "fair": 1.35,
+    "fair_any": 1.35,
     "early": true
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Inter or draw",
-    "p": 0.894,
-    "p_any": 0.894,
+    "p": 0.88,
+    "p_any": 0.88,
     "tie": null,
     "side": null,
-    "fair": 1.12,
-    "fair_any": 1.12,
+    "fair": 1.14,
+    "fair_any": 1.14,
     "early": true
    },
    {
     "key": "sot",
     "market": "More shots on target",
     "pick": "Inter",
-    "p": 0.952,
-    "p_any": 0.915,
-    "tie": 0.039,
+    "p": 0.939,
+    "p_any": 0.896,
+    "tie": 0.046,
     "side": "home",
-    "fair": 1.05,
-    "fair_any": 1.09,
+    "fair": 1.06,
+    "fair_any": 1.12,
     "early": false
    },
    {
     "key": "corners",
     "market": "More corners",
     "pick": "Inter",
-    "p": 0.917,
-    "p_any": 0.869,
-    "tie": 0.052,
+    "p": 0.895,
+    "p_any": 0.841,
+    "tie": 0.06,
     "side": "home",
-    "fair": 1.09,
-    "fair_any": 1.15,
+    "fair": 1.12,
+    "fair_any": 1.19,
     "early": false
    }
   ],
@@ -3908,17 +4128,17 @@
   "home": "Bologna",
   "away": "Juventus",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.319,
-   0.256,
-   0.424
+   0.309,
+   0.255,
+   0.437
   ],
   "model_probs": [
-   0.319,
-   0.256,
-   0.424
+   0.309,
+   0.255,
+   0.437
   ],
   "blend": false,
   "pick_score": "0-1",
@@ -3929,7 +4149,7 @@
   ],
   "safe": {
    "label": "Juventus win or draw",
-   "p": 0.681
+   "p": 0.691
   },
   "strong": [],
   "result": null
@@ -3940,17 +4160,17 @@
   "home": "Fiorentina",
   "away": "Lazio",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.365,
-   0.247,
-   0.388
+   0.349,
+   0.242,
+   0.409
   ],
   "model_probs": [
-   0.365,
-   0.247,
-   0.388
+   0.349,
+   0.242,
+   0.409
   ],
   "blend": false,
   "pick_score": "0-1",
@@ -3961,7 +4181,7 @@
   ],
   "safe": {
    "label": "Lazio win or draw",
-   "p": 0.635
+   "p": 0.651
   },
   "strong": [],
   "result": null
@@ -4042,7 +4262,73 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "1-5",
+   "outcome": 2,
+   "correct": true,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.045,
+   "provisional": false,
+   "strong": [
+    {
+     "key": "result",
+     "market": "Result",
+     "pick": "Inter win",
+     "p": 0.724,
+     "p_any": 0.724,
+     "tie": null,
+     "side": null,
+     "fair": 1.38,
+     "fair_any": 1.38,
+     "early": false,
+     "status": "won",
+     "hit": true
+    },
+    {
+     "key": "dc",
+     "market": "Double chance",
+     "pick": "Inter or draw",
+     "p": 0.88,
+     "p_any": 0.88,
+     "tie": null,
+     "side": null,
+     "fair": 1.14,
+     "fair_any": 1.14,
+     "early": false,
+     "status": "won",
+     "hit": true
+    },
+    {
+     "key": "sot",
+     "market": "More shots on target",
+     "pick": "Inter",
+     "p": 0.812,
+     "p_any": 0.732,
+     "tie": 0.099,
+     "side": "away",
+     "fair": 1.23,
+     "fair_any": 1.37,
+     "early": false,
+     "status": "lost",
+     "hit": false
+    },
+    {
+     "key": "corners",
+     "market": "More corners",
+     "pick": "Inter",
+     "p": 0.741,
+     "p_any": 0.669,
+     "tie": 0.097,
+     "side": "away",
+     "fair": 1.35,
+     "fair_any": 1.49,
+     "early": false,
+     "status": "lost",
+     "hit": false
+    }
+   ]
+  }
  },
  "seriea-20261219-sassuolo-parma": {
   "fpl_id": "seriea-20261219-sassuolo-parma",
@@ -4099,7 +4385,45 @@
     "early": false
    }
   ],
-  "result": null
+  "result": {
+   "score": "4-1",
+   "outcome": 0,
+   "correct": true,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.166,
+   "provisional": false,
+   "strong": [
+    {
+     "key": "sot",
+     "market": "More shots on target",
+     "pick": "Sassuolo",
+     "p": 0.65,
+     "p_any": 0.564,
+     "tie": 0.132,
+     "side": "home",
+     "fair": 1.54,
+     "fair_any": 1.77,
+     "early": false,
+     "status": "won",
+     "hit": true
+    },
+    {
+     "key": "corners",
+     "market": "More corners",
+     "pick": "Sassuolo",
+     "p": 0.658,
+     "p_any": 0.586,
+     "tie": 0.11,
+     "side": "home",
+     "fair": 1.52,
+     "fair_any": 1.71,
+     "early": false,
+     "status": "won",
+     "hit": true
+    }
+   ]
+  }
  },
  "seriea-20261219-milan-como": {
   "fpl_id": "seriea-20261219-milan-como",
@@ -4131,7 +4455,16 @@
    "p": 0.635
   },
   "strong": [],
-  "result": null
+  "result": {
+   "score": "1-1",
+   "outcome": 1,
+   "correct": false,
+   "exact": false,
+   "in_top3": true,
+   "rps": 0.138,
+   "provisional": false,
+   "strong": []
+  }
  },
  "seriea-20261219-roma-juventus": {
   "fpl_id": "seriea-20261219-roma-juventus",
@@ -4163,7 +4496,16 @@
    "p": 0.729
   },
   "strong": [],
-  "result": null
+  "result": {
+   "score": "0-3",
+   "outcome": 2,
+   "correct": false,
+   "exact": false,
+   "in_top3": false,
+   "rps": 0.387,
+   "provisional": false,
+   "strong": []
+  }
  },
  "seriea-20270106-frosinone-bologna": {
   "fpl_id": "seriea-20270106-frosinone-bologna",
@@ -4171,40 +4513,40 @@
   "home": "Frosinone",
   "away": "Bologna",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.389,
-   0.211,
-   0.4
+   0.366,
+   0.206,
+   0.428
   ],
   "model_probs": [
-   0.389,
-   0.211,
-   0.4
+   0.366,
+   0.206,
+   0.428
   ],
   "blend": false,
   "pick_score": "1-2",
   "top3": [
-   "1-1",
    "1-2",
+   "1-1",
    "2-1"
   ],
   "safe": {
    "label": "Bologna win or draw",
-   "p": 0.611
+   "p": 0.634
   },
   "strong": [
    {
     "key": "corners",
     "market": "More corners",
     "pick": "Frosinone",
-    "p": 0.682,
-    "p_any": 0.619,
-    "tie": 0.092,
+    "p": 0.677,
+    "p_any": 0.614,
+    "tie": 0.093,
     "side": "home",
-    "fair": 1.47,
-    "fair_any": 1.62,
+    "fair": 1.48,
+    "fair_any": 1.63,
     "early": false
    }
   ],
@@ -4216,17 +4558,17 @@
   "home": "Sassuolo",
   "away": "Udinese",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.419,
-   0.236,
-   0.345
+   0.424,
+   0.233,
+   0.343
   ],
   "model_probs": [
-   0.419,
-   0.236,
-   0.345
+   0.424,
+   0.233,
+   0.343
   ],
   "blend": false,
   "pick_score": "1-0",
@@ -4237,7 +4579,7 @@
   ],
   "safe": {
    "label": "Sassuolo win or draw",
-   "p": 0.655
+   "p": 0.657
   },
   "strong": [],
   "result": null
@@ -4248,17 +4590,17 @@
   "home": "Genoa",
   "away": "Monza",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.434,
-   0.244,
-   0.323
+   0.408,
+   0.247,
+   0.345
   ],
   "model_probs": [
-   0.434,
-   0.244,
-   0.323
+   0.408,
+   0.247,
+   0.345
   ],
   "blend": false,
   "pick_score": "1-0",
@@ -4269,7 +4611,7 @@
   ],
   "safe": {
    "label": "Genoa win or draw",
-   "p": 0.677
+   "p": 0.655
   },
   "strong": [],
   "result": null
@@ -4280,17 +4622,17 @@
   "home": "Venezia",
   "away": "Roma",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.177,
-   0.188,
-   0.635
+   0.183,
+   0.19,
+   0.627
   ],
   "model_probs": [
-   0.177,
-   0.188,
-   0.635
+   0.183,
+   0.19,
+   0.627
   ],
   "blend": false,
   "pick_score": "1-2",
@@ -4305,20 +4647,20 @@
     "key": "result",
     "market": "Result",
     "pick": "Roma win",
-    "p": 0.635,
-    "p_any": 0.635,
+    "p": 0.627,
+    "p_any": 0.627,
     "tie": null,
     "side": null,
-    "fair": 1.57,
-    "fair_any": 1.57,
+    "fair": 1.59,
+    "fair_any": 1.59,
     "early": true
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Roma or draw",
-    "p": 0.823,
-    "p_any": 0.823,
+    "p": 0.817,
+    "p_any": 0.817,
     "tie": null,
     "side": null,
     "fair": 1.22,
@@ -4329,24 +4671,24 @@
     "key": "sot",
     "market": "More shots on target",
     "pick": "Roma",
-    "p": 0.732,
-    "p_any": 0.651,
-    "tie": 0.111,
+    "p": 0.723,
+    "p_any": 0.641,
+    "tie": 0.113,
     "side": "away",
-    "fair": 1.37,
-    "fair_any": 1.54,
+    "fair": 1.38,
+    "fair_any": 1.56,
     "early": false
    },
    {
     "key": "corners",
     "market": "More corners",
     "pick": "Roma",
-    "p": 0.758,
-    "p_any": 0.686,
-    "tie": 0.095,
+    "p": 0.773,
+    "p_any": 0.701,
+    "tie": 0.093,
     "side": "away",
-    "fair": 1.32,
-    "fair_any": 1.46,
+    "fair": 1.29,
+    "fair_any": 1.43,
     "early": false
    }
   ],
@@ -4358,17 +4700,17 @@
   "home": "Napoli",
   "away": "Cagliari",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.6,
-   0.222,
-   0.178
+   0.596,
+   0.224,
+   0.18
   ],
   "model_probs": [
-   0.6,
-   0.222,
-   0.178
+   0.596,
+   0.224,
+   0.18
   ],
   "blend": false,
   "pick_score": "1-0",
@@ -4377,26 +4719,29 @@
    "2-0",
    "1-1"
   ],
-  "safe": null,
+  "safe": {
+   "label": "Napoli win or draw",
+   "p": 0.82
+  },
   "strong": [
    {
     "key": "result",
     "market": "Result",
     "pick": "Napoli win",
-    "p": 0.6,
-    "p_any": 0.6,
+    "p": 0.596,
+    "p_any": 0.596,
     "tie": null,
     "side": null,
-    "fair": 1.67,
-    "fair_any": 1.67,
+    "fair": 1.68,
+    "fair_any": 1.68,
     "early": true
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Napoli or draw",
-    "p": 0.822,
-    "p_any": 0.822,
+    "p": 0.82,
+    "p_any": 0.82,
     "tie": null,
     "side": null,
     "fair": 1.22,
@@ -4407,24 +4752,24 @@
     "key": "sot",
     "market": "More shots on target",
     "pick": "Napoli",
-    "p": 0.903,
-    "p_any": 0.839,
-    "tie": 0.071,
+    "p": 0.899,
+    "p_any": 0.833,
+    "tie": 0.073,
     "side": "home",
     "fair": 1.11,
-    "fair_any": 1.19,
+    "fair_any": 1.2,
     "early": false
    },
    {
     "key": "corners",
     "market": "More corners",
     "pick": "Napoli",
-    "p": 0.883,
-    "p_any": 0.828,
-    "tie": 0.062,
+    "p": 0.894,
+    "p_any": 0.841,
+    "tie": 0.059,
     "side": "home",
-    "fair": 1.13,
-    "fair_any": 1.21,
+    "fair": 1.12,
+    "fair_any": 1.19,
     "early": false
    }
   ],
@@ -4436,17 +4781,17 @@
   "home": "Milan",
   "away": "Fiorentina",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.495,
-   0.238,
-   0.268
+   0.499,
+   0.236,
+   0.265
   ],
   "model_probs": [
-   0.495,
-   0.238,
-   0.268
+   0.499,
+   0.236,
+   0.265
   ],
   "blend": false,
   "pick_score": "1-0",
@@ -4457,19 +4802,19 @@
   ],
   "safe": {
    "label": "Milan win or draw",
-   "p": 0.732
+   "p": 0.735
   },
   "strong": [
    {
     "key": "sot",
     "market": "More shots on target",
     "pick": "Milan",
-    "p": 0.689,
-    "p_any": 0.604,
-    "tie": 0.123,
+    "p": 0.694,
+    "p_any": 0.609,
+    "tie": 0.122,
     "side": "home",
-    "fair": 1.45,
-    "fair_any": 1.66,
+    "fair": 1.44,
+    "fair_any": 1.64,
     "early": false
    }
   ],
@@ -4481,17 +4826,17 @@
   "home": "Juventus",
   "away": "Torino",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.581,
-   0.225,
-   0.195
+   0.591,
+   0.223,
+   0.187
   ],
   "model_probs": [
-   0.581,
-   0.225,
-   0.195
+   0.591,
+   0.223,
+   0.187
   ],
   "blend": false,
   "pick_score": "1-0",
@@ -4502,55 +4847,55 @@
   ],
   "safe": {
    "label": "Juventus win or draw",
-   "p": 0.805
+   "p": 0.813
   },
   "strong": [
    {
     "key": "result",
     "market": "Result",
     "pick": "Juventus win",
-    "p": 0.581,
-    "p_any": 0.581,
+    "p": 0.591,
+    "p_any": 0.591,
     "tie": null,
     "side": null,
-    "fair": 1.72,
-    "fair_any": 1.72,
+    "fair": 1.69,
+    "fair_any": 1.69,
     "early": true
    },
    {
     "key": "dc",
     "market": "Double chance",
     "pick": "Juventus or draw",
-    "p": 0.806,
-    "p_any": 0.806,
+    "p": 0.814,
+    "p_any": 0.814,
     "tie": null,
     "side": null,
-    "fair": 1.24,
-    "fair_any": 1.24,
+    "fair": 1.23,
+    "fair_any": 1.23,
     "early": true
    },
    {
     "key": "sot",
     "market": "More shots on target",
     "pick": "Juventus",
-    "p": 0.896,
-    "p_any": 0.827,
-    "tie": 0.077,
+    "p": 0.905,
+    "p_any": 0.84,
+    "tie": 0.072,
     "side": "home",
-    "fair": 1.12,
-    "fair_any": 1.21,
+    "fair": 1.1,
+    "fair_any": 1.19,
     "early": false
    },
    {
     "key": "corners",
     "market": "More corners",
     "pick": "Juventus",
-    "p": 0.88,
-    "p_any": 0.824,
-    "tie": 0.064,
+    "p": 0.878,
+    "p_any": 0.823,
+    "tie": 0.063,
     "side": "home",
     "fair": 1.14,
-    "fair_any": 1.21,
+    "fair_any": 1.22,
     "early": false
    }
   ],
@@ -4562,17 +4907,17 @@
   "home": "Atalanta",
   "away": "Como",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.348,
-   0.241,
-   0.411
+   0.345,
+   0.24,
+   0.415
   ],
   "model_probs": [
-   0.348,
-   0.241,
-   0.411
+   0.345,
+   0.24,
+   0.415
   ],
   "blend": false,
   "pick_score": "0-1",
@@ -4583,27 +4928,15 @@
   ],
   "safe": {
    "label": "Como win or draw",
-   "p": 0.652
+   "p": 0.655
   },
   "strong": [
-   {
-    "key": "sot",
-    "market": "More shots on target",
-    "pick": "Como",
-    "p": 0.65,
-    "p_any": 0.569,
-    "tie": 0.125,
-    "side": "away",
-    "fair": 1.54,
-    "fair_any": 1.76,
-    "early": false
-   },
    {
     "key": "corners",
     "market": "More corners",
     "pick": "Como",
-    "p": 0.657,
-    "p_any": 0.585,
+    "p": 0.656,
+    "p_any": 0.584,
     "tie": 0.11,
     "side": "away",
     "fair": 1.52,
@@ -4619,17 +4952,17 @@
   "home": "Lazio",
   "away": "Inter",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.272,
-   0.21,
-   0.518
+   0.278,
+   0.207,
+   0.516
   ],
   "model_probs": [
-   0.272,
-   0.21,
-   0.518
+   0.278,
+   0.207,
+   0.516
   ],
   "blend": false,
   "pick_score": "1-2",
@@ -4640,31 +4973,19 @@
   ],
   "safe": {
    "label": "Inter win or draw",
-   "p": 0.728
+   "p": 0.722
   },
   "strong": [
    {
     "key": "sot",
     "market": "More shots on target",
     "pick": "Inter",
-    "p": 0.684,
-    "p_any": 0.603,
-    "tie": 0.119,
+    "p": 0.657,
+    "p_any": 0.578,
+    "tie": 0.12,
     "side": "away",
-    "fair": 1.46,
-    "fair_any": 1.66,
-    "early": false
-   },
-   {
-    "key": "corners",
-    "market": "More corners",
-    "pick": "Inter",
-    "p": 0.668,
-    "p_any": 0.595,
-    "tie": 0.109,
-    "side": "away",
-    "fair": 1.5,
-    "fair_any": 1.68,
+    "fair": 1.52,
+    "fair_any": 1.73,
     "early": false
    }
   ],
@@ -4676,17 +4997,17 @@
   "home": "Lecce",
   "away": "Parma",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-21T17:19:48.302863Z",
+  "made_at": "2026-12-22T15:21:52.198113Z",
   "model": "dc-2",
   "probs": [
-   0.412,
-   0.276,
-   0.312
+   0.428,
+   0.27,
+   0.302
   ],
   "model_probs": [
-   0.412,
-   0.276,
-   0.312
+   0.428,
+   0.27,
+   0.302
   ],
   "blend": false,
   "pick_score": "1-0",
@@ -4697,31 +5018,31 @@
   ],
   "safe": {
    "label": "Lecce win or draw",
-   "p": 0.688
+   "p": 0.698
   },
   "strong": [
    {
     "key": "sot",
     "market": "More shots on target",
     "pick": "Lecce",
-    "p": 0.701,
-    "p_any": 0.606,
-    "tie": 0.135,
+    "p": 0.735,
+    "p_any": 0.642,
+    "tie": 0.127,
     "side": "home",
-    "fair": 1.43,
-    "fair_any": 1.65,
+    "fair": 1.36,
+    "fair_any": 1.56,
     "early": false
    },
    {
     "key": "corners",
     "market": "More corners",
     "pick": "Lecce",
-    "p": 0.765,
-    "p_any": 0.694,
-    "tie": 0.093,
+    "p": 0.811,
+    "p_any": 0.744,
+    "tie": 0.083,
     "side": "home",
-    "fair": 1.31,
-    "fair_any": 1.44,
+    "fair": 1.23,
+    "fair_any": 1.34,
     "early": false
    }
   ],
