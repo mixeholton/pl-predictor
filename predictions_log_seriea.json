@@ -3672,7 +3672,7 @@
   "home": "Udinese",
   "away": "Atalanta",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.293,
@@ -3704,7 +3704,7 @@
   "home": "Como",
   "away": "Lecce",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.627,
@@ -3782,7 +3782,7 @@
   "home": "Roma",
   "away": "Frosinone",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.679,
@@ -3860,7 +3860,7 @@
   "home": "Parma",
   "away": "Napoli",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.184,
@@ -3941,7 +3941,7 @@
   "home": "Cagliari",
   "away": "Genoa",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.378,
@@ -3973,7 +3973,7 @@
   "home": "Torino",
   "away": "Venezia",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.449,
@@ -4018,7 +4018,7 @@
   "home": "Monza",
   "away": "Milan",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.263,
@@ -4050,17 +4050,17 @@
   "home": "Inter",
   "away": "Sassuolo",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
-   0.742,
+   0.741,
    0.138,
-   0.12
+   0.121
   ],
   "model_probs": [
-   0.742,
+   0.741,
    0.138,
-   0.12
+   0.121
   ],
   "blend": false,
   "pick_score": "2-1",
@@ -4075,8 +4075,8 @@
     "key": "result",
     "market": "Result",
     "pick": "Inter win",
-    "p": 0.742,
-    "p_any": 0.742,
+    "p": 0.741,
+    "p_any": 0.741,
     "tie": null,
     "side": null,
     "fair": 1.35,
@@ -4087,8 +4087,8 @@
     "key": "dc",
     "market": "Double chance",
     "pick": "Inter or draw",
-    "p": 0.88,
-    "p_any": 0.88,
+    "p": 0.879,
+    "p_any": 0.879,
     "tie": null,
     "side": null,
     "fair": 1.14,
@@ -4128,7 +4128,7 @@
   "home": "Bologna",
   "away": "Juventus",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.309,
@@ -4160,7 +4160,7 @@
   "home": "Fiorentina",
   "away": "Lazio",
   "kickoff": "2027-01-03T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.349,
@@ -4513,7 +4513,7 @@
   "home": "Frosinone",
   "away": "Bologna",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.366,
@@ -4558,7 +4558,7 @@
   "home": "Sassuolo",
   "away": "Udinese",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.424,
@@ -4590,7 +4590,7 @@
   "home": "Genoa",
   "away": "Monza",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.408,
@@ -4622,7 +4622,7 @@
   "home": "Venezia",
   "away": "Roma",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.183,
@@ -4700,7 +4700,7 @@
   "home": "Napoli",
   "away": "Cagliari",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.596,
@@ -4781,7 +4781,7 @@
   "home": "Milan",
   "away": "Fiorentina",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.499,
@@ -4826,7 +4826,7 @@
   "home": "Juventus",
   "away": "Torino",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.591,
@@ -4907,7 +4907,7 @@
   "home": "Atalanta",
   "away": "Como",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.345,
@@ -4952,7 +4952,7 @@
   "home": "Lazio",
   "away": "Inter",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.278,
@@ -4997,7 +4997,7 @@
   "home": "Lecce",
   "away": "Parma",
   "kickoff": "2027-01-06T11:00:59Z",
-  "made_at": "2026-12-22T15:21:52.198113Z",
+  "made_at": "2026-12-22T19:16:28.453799Z",
   "model": "dc-2",
   "probs": [
    0.428,
